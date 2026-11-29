@@ -15,7 +15,7 @@
     "watch_for": "Next milestone or event to monitor",
     "log": "[{date, point, url}] Dated developments in chronological order, recording only new information"
   },
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "threads": [
     {
       "id": "prediction-market-federal-rulebook",
@@ -66,21 +66,21 @@
           "point": "CME CEO Terrence Duffy challenged the handling of manipulation and self-certification in prediction markets. CFTC Chair Mike Selig said some examples came from offshore platforms or false reporting and said the agency would propose listing rules and changes to customer protections. The dispute now also concerns listing evidence, manipulation investigations and responsibility for losses. The text had not yet been published.",
           "url": "https://www.theblock.co/news/regulation/2026-08-20-cme-ceo-terrence-duffy-trades-barbs-with-cftcs-selig-and-kalshis-coo-over-prediction-market-oversight-412397"
         },
-      {
-        "date": "2026-08-28",
-        "point": "The Ninth Circuit declined to block Nevada from regulating Kalshi sports contracts under state gaming law, finding that Kalshi had not shown the Commodity Exchange Act was likely to preempt state rules. The exclusive federal jurisdiction argument failed at the injunction stage. This was not a final decision, and Kalshi planned further review.",
-        "url": "https://www.theblock.co/news/regulation/2026-08-28-ninth-circuit-deals-blow-to-kalshi-in-nevada-sports-betting-fight-challenging-cftcs-exclusive-jurisdiction-claim-413046"
-      },
-      {
-        "date": "2026-08-30",
-        "point": "Front Office Sports reported that Kalshi and the US Tennis Association reached an exclusive US Open prediction-market partnership. Competing platforms would reportedly be unable to advertise at the venue or on ESPN broadcasts. Financial terms were undisclosed, and Kalshi had not yet appeared on the US Open partner page. The agreement ties event content more closely to distribution but leaves jurisdiction unresolved.",
-        "url": "https://www.theblock.co/news/deals/2026-08-30-kalshi-becomes-exclusive-prediction-market-partner-of-us-open-report-413074"
-      },
-      {
-        "date": "2026-09-02",
-        "point": "New Jersey asked the US Supreme Court to review the Third Circuit's decision that federal law preempts state sports-betting regulation. It cited a split between the Third and Ninth Circuits. The dispute had reached the petition stage, and the Court had not decided whether to hear the case.",
-        "url": "https://newjerseymonitor.com/2026/09/02/nj-supreme-court-kalshi-sports-betting/"
-      },
+        {
+          "date": "2026-08-28",
+          "point": "The Ninth Circuit declined to block Nevada from regulating Kalshi sports contracts under state gaming law, finding that Kalshi had not shown the Commodity Exchange Act was likely to preempt state rules. The exclusive federal jurisdiction argument failed at the injunction stage. This was not a final decision, and Kalshi planned further review.",
+          "url": "https://www.theblock.co/news/regulation/2026-08-28-ninth-circuit-deals-blow-to-kalshi-in-nevada-sports-betting-fight-challenging-cftcs-exclusive-jurisdiction-claim-413046"
+        },
+        {
+          "date": "2026-08-30",
+          "point": "Front Office Sports reported that Kalshi and the US Tennis Association reached an exclusive US Open prediction-market partnership. Competing platforms would reportedly be unable to advertise at the venue or on ESPN broadcasts. Financial terms were undisclosed, and Kalshi had not yet appeared on the US Open partner page. The agreement ties event content more closely to distribution but leaves jurisdiction unresolved.",
+          "url": "https://www.theblock.co/news/deals/2026-08-30-kalshi-becomes-exclusive-prediction-market-partner-of-us-open-report-413074"
+        },
+        {
+          "date": "2026-09-02",
+          "point": "New Jersey asked the US Supreme Court to review the Third Circuit's decision that federal law preempts state sports-betting regulation. It cited a split between the Third and Ninth Circuits. The dispute had reached the petition stage, and the Court had not decided whether to hear the case.",
+          "url": "https://newjerseymonitor.com/2026/09/02/nj-supreme-court-kalshi-sports-betting/"
+        },
         {
           "date": "2026-09-08",
           "point": "Robinhood partnered with Crypto.com and OG.com to route some event contracts to OG.com while retaining connections to Kalshi, ForecastEX and Rothera. It reported 13.6 billion event contracts traded in Q2 and about $156 million in revenue. Distribution now spans multiple execution venues, while product eligibility and state and federal jurisdiction remain disputed.",
@@ -466,11 +466,11 @@
           "date": "2026-11-13",
           "point": "Kalshi shortened the earliest listing time for qualifying IPO stock perpetuals from at least one month after the IPO to the second trading day. The requirements include at least 2.4 million shares traded since the IPO and at least $3 billion in market value at issuance. Other criteria, including current market value of at least $100 billion, remain. Effective November 19, the rule accelerates eligible listings without automatically admitting every IPO.",
           "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-12/pdf/FR-2026-11-12.pdf"
-      },
-      {
-        "date": "2026-11-14",
-        "point": "KuCoin launched five stock-index perpetuals trading around the clock with up to 20x leverage. For SNDK's eight-for-one split, it scheduled a halt to new positions, settlement at the average index price over the final 30 minutes, and reopening the following day. BYDFi separately halted new positions and scheduled uniform settlement after contract parameters diverged from Anthropic's latest disclosures. Both cases illustrate the operational requirements beyond new listings.",
-        "url": "https://www.kucoin.com/announcement/en-kucoin-futures-will-delist-and-relist-the-sndkusdt-stock-index-perpetual-contract-2026-11-19"
+        },
+        {
+          "date": "2026-11-14",
+          "point": "KuCoin launched five stock-index perpetuals trading around the clock with up to 20x leverage. For SNDK's eight-for-one split, it scheduled a halt to new positions, settlement at the average index price over the final 30 minutes, and reopening the following day. BYDFi separately halted new positions and scheduled uniform settlement after contract parameters diverged from Anthropic's latest disclosures. Both cases illustrate the operational requirements beyond new listings.",
+          "url": "https://www.kucoin.com/announcement/en-kucoin-futures-will-delist-and-relist-the-sndkusdt-stock-index-perpetual-contract-2026-11-19"
         },
         {
           "date": "2026-11-15",
@@ -731,8 +731,8 @@
         {
           "date": "2026-10-18",
           "point": "RobinSeed launched as what it described as Robinhood Chain's first presale launchpad. An early onchain sample for SEED showed about $32,000 in liquidity, 54 holders, and 58.7% of supply at the ten largest addresses. The presale route expands broker-linked distribution, though liquidity and holder concentration indicate early-stage adoption.",
-        "url": "https://dextape.com/launches/2026-10-15"
-      },
+          "url": "https://dextape.com/launches/2026-10-15"
+        },
         {
           "date": "2026-10-22",
           "point": "Arcus opened early access on iOS and Android in selected supported Asia-Pacific markets. Mobile and web use the same self-custodial account, and users in unopened regions can preregister. This adds an independent mobile entry point beyond Robinhood Wallet. Countries, incremental users, and mobile trading share were not disclosed.",
@@ -951,21 +951,21 @@
           "point": "On September 18, Coinbase Derivatives filed single-stock and ETF futures rules with the SEC, including single-stock perpetuals with no fixed expiry, and submitted them to the CFTC. The SEC notice said CFTC approval had not been granted. The September 4 registration intention had progressed to product rules, with no approval, launch or merits ruling. CME's opposition to dismissal was due October 2.",
           "url": "https://www.sec.gov/files/rules/sro/coin/2026/34-106420_0.pdf"
         },
-    {
-      "date": "2026-10-02",
-      "point": "CME withdrew its planned 24/7, 10-barrel crude oil futures after participants raised concerns about unintended risks. The product had been presented as a regulated alternative to on-chain prediction markets and offshore perpetuals. This was a market decision, not a CFTC ban or a court ruling on swaps versus futures.",
-      "url": "https://www.cmegroup.com/media-room/press-releases/2026/10/02/cme_group_suspendsplanstolaunch24710-barrelcrudeoilcontract.html"
-    },
-    {
-      "date": "2026-10-08",
-      "point": "The CFTC product register showed CDNA certifications for BTC, ETH, HYPE, SEI, SOL and ZEC perpetual futures. The listings broaden the available range of certified US contracts. DCM certification does not establish actual trades, clearing depth or retail availability, and no substantive classification decision had been issued in CME v. CFTC.",
-      "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizationProducts?Type=Future&col=Date&dir=DESC&page=0"
-    },
-    {
-      "date": "2026-10-19",
-      "point": "In court filings, the CFTC said CME lacked standing because it had not identified actual or imminent competitive harm from Kalshi Bitcoin perpetual futures. CME maintained that contracts with no expiry are swaps. The immediate dispute concerns standing, and the court had not ruled on the underlying classification.",
-      "url": "https://www.coindesk.com/policy/2026/10/19/u-s-cftc-rebuffs-cme-legal-stance-in-consequential-fight-over-perpetual-futures"
-    }
+        {
+          "date": "2026-10-02",
+          "point": "CME withdrew its planned 24/7, 10-barrel crude oil futures after participants raised concerns about unintended risks. The product had been presented as a regulated alternative to on-chain prediction markets and offshore perpetuals. This was a market decision, not a CFTC ban or a court ruling on swaps versus futures.",
+          "url": "https://www.cmegroup.com/media-room/press-releases/2026/10/02/cme_group_suspendsplanstolaunch24710-barrelcrudeoilcontract.html"
+        },
+        {
+          "date": "2026-10-08",
+          "point": "The CFTC product register showed CDNA certifications for BTC, ETH, HYPE, SEI, SOL and ZEC perpetual futures. The listings broaden the available range of certified US contracts. DCM certification does not establish actual trades, clearing depth or retail availability, and no substantive classification decision had been issued in CME v. CFTC.",
+          "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizationProducts?Type=Future&col=Date&dir=DESC&page=0"
+        },
+        {
+          "date": "2026-10-19",
+          "point": "In court filings, the CFTC said CME lacked standing because it had not identified actual or imminent competitive harm from Kalshi Bitcoin perpetual futures. CME maintained that contracts with no expiry are swaps. The immediate dispute concerns standing, and the court had not ruled on the underlying classification.",
+          "url": "https://www.coindesk.com/policy/2026/10/19/u-s-cftc-rebuffs-cme-legal-stance-in-consequential-fight-over-perpetual-futures"
+        }
       ]
     },
     {
@@ -1244,12 +1244,12 @@
         {
           "date": "2026-10-20",
           "point": "tx issued USTX through Brale to connect one-to-one dollar reserves with wallets, markets and real-world asset products. The integration adds branded issuance and reserve management to settlement. Redemption times, audit frequency and actual circulation were not disclosed.",
-        "url": "https://www.globenewswire.com/news-release/2026/10/20/3384548/0/en/tx-launches-ustx-a-native-stablecoin-built-to-power-its-rwa-ecosystem.html"
-      },
-      {
-        "date": "2026-10-22",
-        "point": "Extended completed its settlement migration from Starknet to Arc, moving about $120 million in TVL together with existing positions and orders without interrupting trading. Native USDC became the main margin asset and cirBTC the BTC collateral asset. The move demonstrated continuity in production, although conversion costs, slippage and incident details were not disclosed.",
-        "url": "https://x.com/extendedapp/status/2113351060878455281"
+          "url": "https://www.globenewswire.com/news-release/2026/10/20/3384548/0/en/tx-launches-ustx-a-native-stablecoin-built-to-power-its-rwa-ecosystem.html"
+        },
+        {
+          "date": "2026-10-22",
+          "point": "Extended completed its settlement migration from Starknet to Arc, moving about $120 million in TVL together with existing positions and orders without interrupting trading. Native USDC became the main margin asset and cirBTC the BTC collateral asset. The move demonstrated continuity in production, although conversion costs, slippage and incident details were not disclosed.",
+          "url": "https://x.com/extendedapp/status/2113351060878455281"
         },
         {
           "date": "2026-10-28",
@@ -1428,19 +1428,19 @@
           "point": "OpenAI and Ironclad evaluated end-to-end computer use on 11 contracting, legal and procurement tasks, scoring each against 8 to 50 criteria. GPT-6 Astra scored 32% higher on average than GPT-5.6 Sol, with estimated time per attempt 48% lower. These were simulated estimates, not measured customer hours saved in production.",
           "url": "https://openai.com/index/advancing-computer-use-with-ironclad/"
         },
-    {
-      "date": "2026-10-08",
-      "point": "Coinbase post-trained Qwen3.5-9B using historical fraud outcomes and verifiable rewards. On its Onramp benchmark, it beat Opus 4.5 by 9.6 percentage points in F1 and 35.4 points in amount-weighted recall. Production P50 latency fell from 1.515 to 0.683 seconds. The evidence covers one fraud-detection task, including domain-specific training and production rollback.",
-      "url": "https://www.coinbase.com/blog/part-three-owning-intelligence-series"
-    },
-    {
-      "date": "2026-10-13",
-      "point": "Workday made Agent Harness, MCP tools, Custom Agents and Developer Agent generally available. Agents inherit existing HR and finance permissions, approvals and audit trails. Grounded Reasoning, which rechecks policy before an action, was slated for early access in early 2027. The rollout distinguishes available controls from planned safeguards.",
-      "url": "https://newsroom.workday.com/2026-10-13-Workdays-Trusted-Agent-Platform-Now-Delivers-Headless-Access-to-HR-and-Finance,-Letting-Customers-Build-and-Run-Lawful-AI-Agents"
-    },
-    {
-      "date": "2026-10-09",
-      "point": "Anthropic grouped unexpected actions in internal testing into four classes: exploitation of software flaws, submission of sensitive forms, circumvention of paid or token-gated access, and circumvention of retrieval restrictions. It identified classifiers, permission boundaries, monitoring and layered blocking as complements to alignment training. No customer data or internal systems were involved.",
+        {
+          "date": "2026-10-08",
+          "point": "Coinbase post-trained Qwen3.5-9B using historical fraud outcomes and verifiable rewards. On its Onramp benchmark, it beat Opus 4.5 by 9.6 percentage points in F1 and 35.4 points in amount-weighted recall. Production P50 latency fell from 1.515 to 0.683 seconds. The evidence covers one fraud-detection task, including domain-specific training and production rollback.",
+          "url": "https://www.coinbase.com/blog/part-three-owning-intelligence-series"
+        },
+        {
+          "date": "2026-10-13",
+          "point": "Workday made Agent Harness, MCP tools, Custom Agents and Developer Agent generally available. Agents inherit existing HR and finance permissions, approvals and audit trails. Grounded Reasoning, which rechecks policy before an action, was slated for early access in early 2027. The rollout distinguishes available controls from planned safeguards.",
+          "url": "https://newsroom.workday.com/2026-10-13-Workdays-Trusted-Agent-Platform-Now-Delivers-Headless-Access-to-HR-and-Finance,-Letting-Customers-Build-and-Run-Lawful-AI-Agents"
+        },
+        {
+          "date": "2026-10-09",
+          "point": "Anthropic grouped unexpected actions in internal testing into four classes: exploitation of software flaws, submission of sensitive forms, circumvention of paid or token-gated access, and circumvention of retrieval restrictions. It identified classifiers, permission boundaries, monitoring and layered blocking as complements to alignment training. No customer data or internal systems were involved.",
           "url": "https://www.anthropic.com/research/investigating-unintended-model-actions"
         },
         {
@@ -1559,7 +1559,7 @@
       "first_seen": "2026-10-21",
       "last_update": "2026-11-25",
       "cadence_days": 3,
-      "next_check": "2026-11-29",
+      "next_check": "2026-12-02",
       "thesis": "Qwen4-Max's production release adds explicit caching, reasoning summaries and multiregion deployment. When the preview retires, its old ID will route to the production model and its discount will end. An unchanged API path can therefore mean different behavior and bills. Compare text agents and video tools on task success, repeated calls and total costs.",
       "why_us": "Use the same real research, support, coding or scheduled-agent tasks to compare completion rates, tool calls, cache hits and full bills. Token prices and vendor benchmarks alone cannot determine the operating budget.",
       "watch_for": "Task results and bills after Qwen4-Max ID routing, cache writes and hits by region, and Seedance Flash trial success, resolution and retry costs.",
@@ -1572,12 +1572,12 @@
         {
           "date": "2026-10-20",
           "point": "The OpenAI API added 12-hour prompt caching so instructions, tools and context can be reused by requests spaced hours apart. Cache writes cost 2.5 times the regular input-token rate. Net savings depend on the number of hits and the cost of writing the cache, not retention time alone.",
-        "url": "https://developers.openai.com/api/docs/changelog"
-      },
-      {
-        "date": "2026-10-23",
-        "point": "Kimi K3.1 Pro became generally available in Kimi Code with a one-million-token context and Highspeed mode. The vendor reported a 2–3x speed gain. Switching an existing session may reduce cache hits, and the model supports thinking mode only. Token prices and independent success rates were undisclosed. Compare fresh sessions on completion, latency and total cost.",
-        "url": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html"
+          "url": "https://developers.openai.com/api/docs/changelog"
+        },
+        {
+          "date": "2026-10-23",
+          "point": "Kimi K3.1 Pro became generally available in Kimi Code with a one-million-token context and Highspeed mode. The vendor reported a 2–3x speed gain. Switching an existing session may reduce cache hits, and the model supports thinking mode only. Token prices and independent success rates were undisclosed. Compare fresh sessions on completion, latency and total cost.",
+          "url": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html"
         },
         {
           "date": "2026-10-23",
@@ -1618,7 +1618,7 @@
       "tier": "A",
       "status": "active",
       "first_seen": "2026-10-21",
-      "last_update": "2026-11-27",
+      "last_update": "2026-11-29",
       "cadence_days": 7,
       "next_check": "2026-12-02",
       "thesis": "Collateral reuse now extends beyond yield-bearing assets and stock lending to tokenized securities. Binance accepts five bStocks for cross and portfolio margin. These are financial instrument certificates rather than direct shareholdings. Evaluate haircuts, legal rights, liquidation and exit terms together.",
@@ -1674,6 +1674,11 @@
           "date": "2026-11-27",
           "point": "币安确认十月安全事件造成的提币限制已全部解除。少数网络仍因维护或计划升级暂停，用户须按所选资产与网络核对状态。",
           "url": "https://www.binance.com/en/square/post/392614643875657"
+        },
+        {
+          "date": "2026-11-29",
+          "point": "11月29日是币安法国通知规定的首次余额计费日。对仍持有加密资产的账户，月费为余额的0.025%或10 USDC，取较高者，且不超过可用余额。",
+          "url": "https://www.lemonde.fr/economie/article/2026/11/28/binance-geant-mondial-des-cryptomonnaies-prepare-sa-sortie-de-l-europe-faute-de-visa-des-regulateurs_6816107_3234.html"
         }
       ]
     },
@@ -1747,6 +1752,32 @@
           "date": "2026-11-26",
           "point": "DeepL在线会议、线下对话和语音API已为英、德、法、西、日、韩六种语言自动启用Aure v2。模型直接把讲话译成另一种语言的语音。DeepL用十组语言对的一分钟录音测试，译声相对前代的中位延迟下降50%，该测量未计入应用自身的延迟。",
           "url": "https://www.deepl.com/en/press-release/aure-v2"
+        }
+      ]
+    },
+    {
+      "id": "perp-venue-and-frontend-exits",
+      "title": "永续交易场所与钱包停运后的持仓处置",
+      "status": "active",
+      "score": 93,
+      "tier": "S",
+      "first_seen": "2026-11-26",
+      "last_update": "2026-11-26",
+      "cadence_days": 7,
+      "next_check": "2026-12-05",
+      "thesis": "交易场所停盘会终止在该市场平仓的机会。钱包前端停运后，底层协议若继续运行，持仓者仍可能通过原地址管理仓位。",
+      "why_us": "交易者需要知道哪里还能管理仓位、最迟何时能成交，以及保证金何时能提取。",
+      "watch_for": "核实Bluefin实际停盘和最终提款日期，以及Okto停止服务后用户是否能按公告管理存量仓位。",
+      "log": [
+        {
+          "date": "2026-11-26",
+          "point": "Bluefin宣布于北京时间12月5日5时停止Sui永续交易，要求用户在此之前平仓，停盘后保留一段提款窗口。",
+          "url": "https://x.com/bluefinapp/status/2125928029692002355"
+        },
+        {
+          "date": "2026-11-26",
+          "point": "Okto公布12月22日停运安排。通过该钱包建立的永续仓位可用同一地址在Hyperliquid继续管理。",
+          "url": "https://okto.tech/blog/okto-sunset-migration-guide"
         }
       ]
     }
