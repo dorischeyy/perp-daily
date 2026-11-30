@@ -135,7 +135,7 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-07-09",
-      "last_update": "2026-11-27",
+      "last_update": "2026-11-29",
       "cadence_days": 6,
       "next_check": "2026-12-03",
       "thesis": "On-chain TradFi trading now involves regulatory classification, corporate actions, layered leverage and rights to underlying securities. Under temporary SEC relief, OKXICE launched a permissioned AMM for eligible US users with one-to-one securities entitlements. Access, legal rights, execution and the position lifecycle need to be verified together.",
@@ -541,6 +541,16 @@
           "date": "2026-11-27",
           "point": "Extended披露改用Arc结算后首个30天的成交构成。338个市场合计成交60.1亿美元，现实资产市场成交18.3亿美元，占30.5%。该口径涵盖多类现实资产，未披露这一组市场的持仓量。",
           "url": "https://t.me/extended_updates/404"
+        },
+        {
+          "date": "2026-11-27",
+          "point": "Blockstories核对了OKXICE在X Layer上的美股代币交易。按其统计，开市后前四天，185个钱包完成开户，30个客户钱包合计交易14,178美元。另两个钱包交易约940万美元，占总成交额的99.85%，其实际控制者身份尚未确认。",
+          "url": "https://www.blockstories.io/b/derive-bets-on-real-world-assets-to-grow-onchain-options"
+        },
+        {
+          "date": "2026-11-29",
+          "point": "币安计划从12月1日起，让合资格用户在原有账户用USDC买入逾千只香港上市股票及ETF。部分港股还将提供代币化版本bStocks，可全天交易，最低交易额为5美元，并可与对应股票按一比一兑换。该服务不向香港公众提供。",
+          "url": "https://www.prnewswire.com/news-releases/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools-wider-payment-reach-and-a-broader-creator-ecosystem-302952079.html"
         }
       ]
     },
@@ -1169,9 +1179,9 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-08-25",
-      "last_update": "2026-11-21",
+      "last_update": "2026-11-27",
       "cadence_days": 6,
-      "next_check": "2026-11-30",
+      "next_check": "2026-12-01",
       "thesis": "Venues increasingly share matching, clearing, risk, data and settlement services. ATLAS is designed to let multiple frontends use one engine while retaining customer relationships. The CFTC has also said on-chain architecture does not remove US retail derivatives registration requirements. Licensing obligations follow the parties as well as the technical design.",
       "why_us": "For wallet or broker integrations, verify customer ownership, allocation of risk, incident responsibilities and execution compatibility.",
       "watch_for": "Whether ATLAS launches on November 30 and attracts partner frontends and real orders. Formal CFTC registration or partnership rules. Liability for shared Pyth data, production latency, fund returns and incident recovery.",
@@ -1300,6 +1310,11 @@
           "date": "2026-11-21",
           "point": "The CFTC chair said on-chain venues such as Hyperliquid must register as exchanges or connect to a registered exchange to offer derivatives to US retail users. Separating technical services or executing on-chain does not remove the exchange's licensing responsibility.",
           "url": "https://www.theblock.co/news/regulation/2026-11-19-cftc-chair-selig-hyperliquid-onchain-venues-the-us-444106"
+        },
+        {
+          "date": "2026-11-27",
+          "point": "LayerZero公布Zero首批40多家验证方，Flare确认参与。Zero和ATLAS仍按11月30日同启的计划表述，首批真实委托和结算记录待查。",
+          "url": "https://layerzero.network/blog/zero-genesis-validators"
         }
       ]
     },
