@@ -15,7 +15,7 @@
     "watch_for": "Next milestone or event to monitor",
     "log": "[{date, point, url}] Dated developments in chronological order, recording only new information"
   },
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "threads": [
     {
       "id": "prediction-market-federal-rulebook",
@@ -24,12 +24,12 @@
       "tier": "A",
       "status": "active",
       "first_seen": "2026-07-24",
-      "last_update": "2026-11-23",
+      "last_update": "2026-11-30",
       "cadence_days": 7,
-      "next_check": "2026-12-01",
+      "next_check": "2026-12-08",
       "thesis": "The CFTC has moved eligible fully collateralized event contracts from case-by-case no-action relief to final, phased reporting rules. Standardized reporting still leaves open which contracts can list, how disputes are settled and where state or federal jurisdiction applies. Reusable reporting, identification, data sourcing and dispute processes could make on-chain outcome contracts easier to list at scale.",
       "why_us": "Eligibility and settlement depend on the underlying event. Compare reference data, exceptional events, dispute resolution and jurisdiction separately when evaluating event contracts alongside perpetuals.",
-      "watch_for": "Phased compliance with Rule 16.03 and related data guidance. Eligibility and settlement examples by category. Court decisions on state gambling regulation and exclusive federal jurisdiction. Open interest, disputes and settlements for Hyperliquid outcome contracts.",
+      "watch_for": "核对事件合约三批执行日期对应的报送指引，以及各州准入裁定。",
       "log": [
         {
           "date": "2026-07-24",
@@ -125,6 +125,11 @@
           "date": "2026-11-23",
           "point": "The CFTC adopted final reporting rules for fully collateralized event contracts. New Section 16.03 puts relevant markets, futures commission merchants, clearing members and foreign brokers into the Parts 15–18 framework in place of certain swap-reporting and no-action arrangements. Deadlines include 60 days, no later than July 26, 2027, and 12 months. The rule standardizes reporting without resolving jurisdiction or admitting every event contract.",
           "url": "https://www.cftc.gov/PressRoom/PressReleases/9330-26"
+        },
+        {
+          "date": "2026-11-30",
+          "point": "美国商品期货交易委员会针对部分全额抵押事件合约的规则将于2027年1月29日生效，交易场所从当天起要按新规报送交易数据。大户持仓等条款于7月26日执行，收集交易者识别信息的期限是11月30日。",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-30/pdf/2026-24209.pdf"
         }
       ]
     },
@@ -135,12 +140,12 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-07-09",
-      "last_update": "2026-11-29",
+      "last_update": "2026-11-30",
       "cadence_days": 6,
-      "next_check": "2026-12-03",
+      "next_check": "2026-12-04",
       "thesis": "On-chain TradFi trading now involves regulatory classification, corporate actions, layered leverage and rights to underlying securities. Under temporary SEC relief, OKXICE launched a permissioned AMM for eligible US users with one-to-one securities entitlements. Access, legal rights, execution and the position lifecycle need to be verified together.",
       "why_us": "Compare changes in volume and open interest across FX, equity index and precious metals perpetuals to see whether demand persists after listing.",
-      "watch_for": "Formal CFTC rules for single-stock perpetuals. Effective leverage, funding and liquidation examples for AMDL. Open positions and mark-price discrepancies after the SNDK split. Comparable Q4 volumes, open interest and fees.",
+      "watch_for": "核对合资格港股、碎股转换是否有实际成交数据；与股票永续的未平仓量和深度分别跟踪。",
       "log": [
         {
           "date": "2026-07-09",
@@ -551,6 +556,11 @@
           "date": "2026-11-29",
           "point": "币安计划从12月1日起，让合资格用户在原有账户用USDC买入逾千只香港上市股票及ETF。部分港股还将提供代币化版本bStocks，可全天交易，最低交易额为5美元，并可与对应股票按一比一兑换。该服务不向香港公众提供。",
           "url": "https://www.prnewswire.com/news-releases/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools-wider-payment-reach-and-a-broader-creator-ecosystem-302952079.html"
+        },
+        {
+          "date": "2026-11-30",
+          "point": "合资格用户将币安App更新至3.23.3或更高版本，即可买卖逾千只香港上市股票及ETF。港股通常以整手为交易单位，各证券的每手股数不同。首日只有部分证券支持转换为对应的港股代币bStocks，符合条件的证券也支持碎股转换。",
+          "url": "https://www.binance.com/en/support/announcement/detail/bacc7186b9bf46889f081561d8d7ff22"
         }
       ]
     },
@@ -1179,12 +1189,12 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-08-25",
-      "last_update": "2026-11-27",
+      "last_update": "2026-11-30",
       "cadence_days": 6,
-      "next_check": "2026-12-01",
+      "next_check": "2026-12-03",
       "thesis": "Venues increasingly share matching, clearing, risk, data and settlement services. ATLAS is designed to let multiple frontends use one engine while retaining customer relationships. The CFTC has also said on-chain architecture does not remove US retail derivatives registration requirements. Licensing obligations follow the parties as well as the technical design.",
       "why_us": "For wallet or broker integrations, verify customer ownership, allocation of risk, incident responsibilities and execution compatibility.",
-      "watch_for": "Whether ATLAS launches on November 30 and attracts partner frontends and real orders. Formal CFTC registration or partnership rules. Liability for shared Pyth data, production latency, fund returns and incident recovery.",
+      "watch_for": "跟踪北京时间12月3日7时后首批接单平台的实际成交、结算记录及做市深度。",
       "log": [
         {
           "date": "2026-08-25",
@@ -1315,6 +1325,11 @@
           "date": "2026-11-27",
           "point": "LayerZero公布Zero首批40多家验证方，Flare确认参与。Zero和ATLAS仍按11月30日同启的计划表述，首批真实委托和结算记录待查。",
           "url": "https://layerzero.network/blog/zero-genesis-validators"
+        },
+        {
+          "date": "2026-11-30",
+          "point": "LayerZero公布首批十家交易平台后，又宣布推迟开市，给平台和做市商留出准备时间。新时间是北京时间12月3日早上7时。届时用户将通过Based、Defined等平台下单，由ATLAS统一处理撮合、清算和结算。",
+          "url": "https://nitter.cf/LayerZero_Core/status/2127542785196892494"
         }
       ]
     },
@@ -1396,12 +1411,12 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-09-18",
-      "last_update": "2026-11-27",
+      "last_update": "2026-11-30",
       "cadence_days": 6,
-      "next_check": "2026-12-03",
+      "next_check": "2026-12-04",
       "thesis": "Frontier evaluations now cover training progress, capability thresholds, chat behavior and production oversight as well as task scores. GPT-6.2 Chat reported internal measurements for image understanding, complex instructions, web research and safety. Independent cross-lab and real-task evaluations remain necessary.",
       "why_us": "Agents that can call trading or wallet tools have real permissions. Check separation of test and production, emergency stops, incident disclosure and independent evaluation before deployment.",
-      "watch_for": "Standards for evaluator access and reporting, shared measures of automated R&D, triggers for human review, funding independence, production isolation, disclosure of boundary violations and controls on high-risk tool calls.",
+      "watch_for": "跟踪训练等待期、外部评估者能获得的数据，以及新密码学评估是否改变标准迁移建议。",
       "log": [
         {
           "date": "2026-09-20",
@@ -1562,6 +1577,16 @@
           "date": "2026-11-27",
           "point": "欧盟人工智能办公室开始征集驻场评估方案，讨论独立评估人员可接触的内部模型、日志和事故记录，以及厂商推迟披露报告的条件。征集截至12月9日，2027年1月召开研讨会，尚未形成对厂商有约束力的要求。",
           "url": "https://digital-strategy.ec.europa.eu/en/news/call-participants-workshop-embedded-evaluations-gpai-models-systemic-risk"
+        },
+        {
+          "date": "2026-11-30",
+          "point": "Anthropic原计划11月开始下一代模型的预训练，现推迟到最快明年1月，以改善模型权重保护及模型遵循人类意图的能力。公司还将试行14天等待期。突破此前能力上限的模型完成训练后，团队在这段时间内不能用它来增强后续模型。",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        },
+        {
+          "date": "2026-11-30",
+          "point": "密码学事件评审组审阅了Anthropic提交的格密码研究。按现行美国标准的参数估算，新方法所需的量子计算资源远超此前已知方法。小组建议继续迁移，并在应用能够承受的范围内，为密钥交换和数字签名选用最高安全等级。",
+          "url": "https://cirg.org/statements/1/"
         }
       ]
     },
@@ -1572,12 +1597,12 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-10-21",
-      "last_update": "2026-11-25",
+      "last_update": "2026-11-30",
       "cadence_days": 3,
-      "next_check": "2026-12-02",
+      "next_check": "2026-12-07",
       "thesis": "Qwen4-Max's production release adds explicit caching, reasoning summaries and multiregion deployment. When the preview retires, its old ID will route to the production model and its discount will end. An unchanged API path can therefore mean different behavior and bills. Compare text agents and video tools on task success, repeated calls and total costs.",
       "why_us": "Use the same real research, support, coding or scheduled-agent tasks to compare completion rates, tool calls, cache hits and full bills. Token prices and vendor benchmarks alone cannot determine the operating budget.",
-      "watch_for": "Task results and bills after Qwen4-Max ID routing, cache writes and hits by region, and Seedance Flash trial success, resolution and retry costs.",
+      "watch_for": "核实Grok Build第三方模型的计费及会话复用、12月7日协作标签切换，同时跟踪Qwen旧ID改路由后的账单。",
       "log": [
         {
           "date": "2026-10-19",
@@ -1623,6 +1648,11 @@
           "date": "2026-11-25",
           "point": "Alibaba Cloud retired Qwen4-Max-Preview. The old ID continues to accept requests but routes them to qwen4-max. Credits and usage are counted against the production model, and the preview discount ended. Calls may continue uninterrupted while model behavior, version reproducibility and the full bill change.",
           "url": "https://help.aliyun.com/en/model-studio/token-plan-product-updates"
+        },
+        {
+          "date": "2026-11-30",
+          "point": "原Cursor用户可以在更名后的桌面端继续使用原有会话和模型。Grok Build终端现在也能调用Anthropic和Google的模型，并可接续已有的Claude Code或Codex会话。12月7日起，团队在Slack等协作工具中调用编程助手时，要把@Cursor改为@Build。",
+          "url": "https://grok.com/news/cursor-is-now-grok-build"
         }
       ]
     },
@@ -1633,12 +1663,12 @@
       "tier": "A",
       "status": "active",
       "first_seen": "2026-10-21",
-      "last_update": "2026-11-29",
+      "last_update": "2026-11-30",
       "cadence_days": 7,
-      "next_check": "2026-12-02",
+      "next_check": "2026-12-04",
       "thesis": "Collateral reuse now extends beyond yield-bearing assets and stock lending to tokenized securities. Binance accepts five bStocks for cross and portfolio margin. These are financial instrument certificates rather than direct shareholdings. Evaluate haircuts, legal rights, liquidation and exit terms together.",
       "why_us": "Separate trading liquidity, margin risk and withdrawal dependencies. A shared order book does not guarantee cross-market margin efficiency, and lending yield does not guarantee immediate withdrawals. These distinctions affect accounts, risk disclosures and exits.",
-      "watch_for": "Binance bStock haircuts, liquidation order and exit restrictions. Bybit stock lending rates and recall times. DeepBook Margin bad debt and liquidations. Independent evidence of adoption and withdrawals.",
+      "watch_for": "核实stUSDS偿还后可提款流动性、后续赎回及剩余借款，分别跟踪资金归还与用户退出。",
       "log": [
         {
           "date": "2026-10-23",
@@ -1694,6 +1724,11 @@
           "date": "2026-11-29",
           "point": "11月29日是币安法国通知规定的首次余额计费日。对仍持有加密资产的账户，月费为余额的0.025%或10 USDC，取较高者，且不超过可用余额。",
           "url": "https://www.lemonde.fr/economie/article/2026/11/28/binance-geant-mondial-des-cryptomonnaies-prepare-sa-sortie-de-l-europe-faute-de-visa-des-regulateurs_6816107_3234.html"
+        },
+        {
+          "date": "2026-11-30",
+          "point": "Galaxy牵头的投资者以约1.03亿美元买入SKY。按Sky披露，其中约6940万美元用于偿还Calteram在stUSDS池的大部分借款，另约3360万美元还清其欠基金会的另一笔贷款。以太坊记录显示，结算后有一名持有人从池中赎回约1.01万枚USDS。",
+          "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt"
         }
       ]
     },
@@ -1793,6 +1828,27 @@
           "date": "2026-11-26",
           "point": "Okto公布12月22日停运安排。通过该钱包建立的永续仓位可用同一地址在Hyperliquid继续管理。",
           "url": "https://okto.tech/blog/okto-sunset-migration-guide"
+        }
+      ]
+    },
+    {
+      "id": "venue-outage-hedging",
+      "title": "交易所停盘后的基金对冲与索赔",
+      "status": "active",
+      "tier": "A",
+      "score": 88,
+      "cadence_days": 6,
+      "first_seen": "2026-11-30",
+      "last_update": "2026-11-30",
+      "next_check": "2026-12-07",
+      "thesis": "交易和行情连接在下跌期间同时中断，期权策略无法按原定规则对冲。基金管理人已调整场所和仓位约束。",
+      "why_us": "使用单一场所对冲的交易者需能在停盘期间取得风险数据并找到替代成交路径。",
+      "watch_for": "核查Deribit是否回应索赔、Hilbert是否重启交易和后续净值披露。",
+      "log": [
+        {
+          "date": "2026-11-30",
+          "point": "11月20日Deribit交易中断，Hilbert旗下比特币策略基金无法及时调整期权对冲。按基金管理人估算，该策略11月扣费前亏损16.5%，其中约13个百分点来自故障。Hilbert已暂停在该平台交易，免收Basis+投资者11月和12月的管理费，索赔仍待答复。",
+          "url": "https://ir.hilbert.group/pressreleases/hilbert-group-update-deribit-outage-hits-one-strategy-all-other-strategies-positive"
         }
       ]
     }
