@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Perp DEX 日报由 Doris 开发并维护，追踪永续合约交易所、加密市场基础设施与 AI 产品进展。" />
+<title>Perp DEX 日报 · 2026-12-02</title>
+<style>
+  :root{ --ink:#16140f; --paper:#fbfaf6; --muted:#a3987f; }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:#f4f1ea; color:#16140f;
+    font-family:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+    line-height:1.7; padding:48px 16px; -webkit-font-smoothing:antialiased;
+  }
+  .mag{max-width:720px; margin:0 auto; background:#fbfaf6;
+    border:1px solid #e4ded0; padding:56px 56px 64px; }
+
+  .masthead{border-bottom:3px double #16140f; padding-bottom:20px; margin-bottom:8px;}
+  .mast-row{display:flex; justify-content:space-between; align-items:baseline;
+    font-family:-apple-system,sans-serif; font-size:12px;
+    letter-spacing:.08em; color:#6b6655; text-transform:uppercase;}
+  .mast-title{font-size:44px; font-weight:800; letter-spacing:-.01em;
+    margin:14px 0 6px; line-height:1.05;}
+  .mast-sub{font-family:-apple-system,sans-serif; font-size:13px;
+    color:#6b6655; letter-spacing:.03em;}
+
+  .lead{font-size:18px; line-height:1.85; color:#2c2820;
+    padding:28px 0 8px; border-bottom:1px solid #e4ded0; margin-bottom:8px;}
+  .lead::first-letter{font-size:30px; font-weight:700;}
+
+  .threads{margin:22px 0 6px; padding:18px 22px 8px; background:#f7f4ec;
+    border:1px solid #e4ded0; border-left:3px solid #b03a2e; border-radius:6px;}
+  .threads-h{font-family:-apple-system,sans-serif; font-size:11px;
+    letter-spacing:.16em; text-transform:uppercase; color:#b03a2e; font-weight:700; margin-bottom:12px;}
+  .thread{padding:9px 0 11px; border-bottom:1px dotted #ddd6c6;}
+  .thread:last-child{border-bottom:none;}
+  .thread-t{font-size:16px; font-weight:700; color:#16140f; line-height:1.4;}
+  .thread-meta{font-family:-apple-system,sans-serif; font-size:11px;
+    color:#a3987f; letter-spacing:.04em; margin:2px 0 5px;}
+  .thread-u{font-size:14.5px; color:#403a2e; line-height:1.72;}
+  .thread-source{font-family:-apple-system,sans-serif; font-size:11px;
+    color:#a3987f; margin-top:4px;}
+  .thread-src{color:#8a7f66; text-decoration:none;}
+  .thread-src:hover{color:#b03a2e;}
+  .thread-w{font-family:-apple-system,sans-serif; font-size:12px;
+    color:#8a7f66; margin-top:4px;}
+  .thread-w b{color:#6b6655; font-weight:600;}
+
+  .sec{padding:34px 0; border-bottom:1px solid #ece6d8;}
+  .sec:last-child{border-bottom:none; padding-bottom:8px;}
+  .sec-head{display:flex; gap:18px; align-items:flex-start; margin-bottom:18px;}
+  .sec-no{font-family:-apple-system,sans-serif; font-size:13px;
+    font-weight:700; color:#b03a2e; border:1.5px solid #b03a2e; border-radius:50%;
+    width:30px; height:30px; display:flex; align-items:center; justify-content:center;
+    flex:0 0 30px; margin-top:4px;}
+  .sec-title{font-size:27px; font-weight:800; letter-spacing:-.01em; line-height:1.2;}
+  .sec-perpdex .sec-title{color:#b03a2e;}
+  .sec-launchpad .sec-title{color:#1f7a5a;}
+  .item{padding:14px 0 16px; border-bottom:1px dotted #ddd6c6; min-width:0; overflow-wrap:anywhere;}
+  .item:last-child{border-bottom:none;}
+  .item-h{font-size:19px; font-weight:700; line-height:1.45; margin-bottom:6px;}
+  .item-b{font-size:15.5px; color:#403a2e; line-height:1.8;}
+  .item-b + .item-b{margin-top:7px;}
+  .item-b strong{color:#16140f; font-weight:700;}
+  .item-context{margin-top:9px; padding:7px 10px; background:#f7f4ec; border-left:2px solid #b03a2e;
+    color:#6b6655; font-family:-apple-system,sans-serif; font-size:12.5px; line-height:1.65;}
+  .item-context-label{color:#b03a2e; font-weight:700; margin-right:6px;}
+  .item-meta{margin-top:9px; display:flex; align-items:center; flex-wrap:wrap; gap:8px;
+    font-family:-apple-system,sans-serif; font-size:12px; letter-spacing:.03em;}
+  .item-date{color:#b03a2e; font-weight:600; font-variant-numeric:tabular-nums;
+    border:1px solid #e8d6d2; border-radius:3px; padding:1px 6px;}
+  .item-meta.compact-sources{display:inline-flex; flex-wrap:nowrap; gap:8px; max-width:100%;
+    white-space:nowrap; letter-spacing:0; line-height:1.5;}
+  .source-label{color:#a3987f; flex:none;}
+  .source-number{color:#8a7f66; text-decoration:underline; text-underline-offset:2px;
+    min-width:14px; padding:2px 0; text-align:center; flex:none; font-variant-numeric:tabular-nums;}
+  .source-number:hover,.source-number:focus-visible{color:#b03a2e;}
+  .item-src{color:#8a7f66; text-decoration:none; min-width:0; overflow-wrap:anywhere;}
+  .item-ref{color:#a3987f;}
+  a.item-src:hover{color:#b03a2e;}
+  .research-meta{font-family:-apple-system,sans-serif; font-size:11px; color:#b03a2e; margin-top:12px;}
+  .research-project{font-size:15px; font-weight:700; margin:4px 0 8px;}
+  .research-details{border-top:1px solid #e4ded0; font-size:14px; line-height:1.75;}
+  .research-row{padding:8px 0; display:grid; grid-template-columns:104px minmax(0,1fr); gap:12px;}
+  .research-row + .research-row{border-top:1px dotted #e4ded0;}
+  .research-row dt{font-family:-apple-system,sans-serif; font-size:12px; font-weight:600; color:#6b6655;}
+  .research-row dd{min-width:0; color:#403a2e;}
+  .research-inference{background:#f7f4ec; padding:10px;}
+  .research-discussions{list-style:none;}
+  .research-discussions li + li{margin-top:8px;}
+  .discussion-meta{font-family:-apple-system,sans-serif; font-size:11px; color:#8a7f66;}
+  .discussion-meta a{color:#8a7f66; text-decoration:underline; overflow-wrap:anywhere;}
+  .foot{margin-top:40px; padding-top:18px; border-top:3px double #16140f;
+    font-family:-apple-system,sans-serif; font-size:11px;
+    letter-spacing:.06em; color:#6b6655; text-align:center; line-height:1.8;}
+  .foot a{color:inherit; text-underline-offset:.16em;}
+  @media(max-width:560px){ .mag{padding:32px 22px 40px;} .mast-title{font-size:32px;} .research-row{grid-template-columns:minmax(0,1fr); gap:3px;} }
+</style>
+</head>
+<body>
+  <main class="mag">
+    <header class="masthead">
+      <div class="mast-row">
+        <span>永续合约与市场基础设施</span><span>第 149 期</span>
+      </div>
+      <h1 class="mast-title">PERP DEX 日报</h1>
+      <div class="mast-sub">2026年12月2日 · 星期三</div>
+    </header>
+    <p class="lead">Oura未在约定期限内上市，trade.xyz已按48.749美元结清盘前永续仓位。币安将从12月3日起调整传统资产休市时段的永续资金费算法。</p>
+
+
+      <section class="sec sec-perps">
+        <div class="sec-head">
+          <span class="sec-no">01</span>
+          <div>
+            <h2 class="sec-title">永续合约的结算与保证金</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月1日，trade.xyz按48.749美元结清Oura上市前永续合约</h3>
+          <p class="item-b">智能戒指厂商Oura推迟上市，超过盘前合约约定的60天宽限期。trade.xyz于北京时间12月1日22时30分停盘，按合约开市至停盘的时间加权均价结算。当时仍持仓的交易者，均按48.749美元结清。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://x.com/tradexyz/status/2127773302429294641" target="_blank" rel="noopener" title="trade.xyz的Oura合约结算公告 · 发布 2026-12-01 · 核验 2026-12-02" aria-label="来源 1：trade.xyz的Oura合约结算公告 · 发布 2026-12-01 · 核验 2026-12-02">1</a><a class="source-number" href="https://x.com/tradexyz/status/2123254736400883992" target="_blank" rel="noopener" title="trade.xyz关于上市宽限期、停盘时间和均价算法的原公告 · 发布 2026-11-19 · 核验 2026-12-02" aria-label="来源 2：trade.xyz关于上市宽限期、停盘时间和均价算法的原公告 · 发布 2026-11-19 · 核验 2026-12-02">2</a><a class="source-number" href="https://www.odaily.news/zh-CN/newsflash/540989" target="_blank" rel="noopener" title="Odaily星球日报转述trade.xyz的结算公告 · 发布 2026-12-01 · 核验 2026-12-02" aria-label="来源 3：Odaily星球日报转述trade.xyz的结算公告 · 发布 2026-12-01 · 核验 2026-12-02">3</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月1日凌晨，Ondo Perps取消合资格股票代币的单项抵押上限</h3>
+          <p class="item-b">交易者现在可以抵押更多同一种合资格的Ondo股票代币来做永续交易。平台仍会将股票代币市值打折后计入抵押额度。贷款与抵押品价值之比达到95%时，平台会将抵押品自动卖成USDC。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://x.com/OndoPerps/status/2127437077910524079" target="_blank" rel="noopener" title="Ondo Perps关于股票抵押品和自动换币阈值的公告 · 发布 2026-11-30 · 核验 2026-12-02" aria-label="来源 1：Ondo Perps关于股票抵押品和自动换币阈值的公告 · 发布 2026-11-30 · 核验 2026-12-02">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月1日，币安公布传统资产永续合约的休市资金费率新算法</h3>
+          <p class="item-b">北京时间12月3日11时30分起，若标的市场休市、价格指数转为按订单簿加权计算，币安会先把每次观测到的溢价乘以0.5，再求平均值用于计算资金费率。适用时段包括各标的的周末、节假日和午休，切换预计历时90分钟。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.binance.com/en/support/announcement/detail/bdd7d1dc164844eeabcda225b709a9d1" target="_blank" rel="noopener" title="币安合约休市资金费率公告 · 发布 2026-12-01 · 核验 2026-12-02" aria-label="来源 1：币安合约休市资金费率公告 · 发布 2026-12-01 · 核验 2026-12-02">1</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-volume">
+        <div class="sec-head">
+          <span class="sec-no">02</span>
+          <div>
+            <h2 class="sec-title">永续成交与用户活动</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">截至11月30日，去中心化平台在PerpFinder样本中的永续成交占比升至11.94%</h3>
+          <p class="item-b">PerpFinder汇总中心化和去中心化平台上报的永续成交额，去中心化平台占比从10月的10.92%升至11月的11.94%。按其规则剔除部分平台后，占比也从10.68%升至11.84%。两个月均有完整的逐日记录，纳入统计的平台名单会变化。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://perpfinder.com/api/data/volume-ranking?format=csv&amp;view=share-monthly" target="_blank" rel="noopener" title="PerpFinder月度成交额数据表 · 发布 2026-12-02 · 核验 2026-12-02" aria-label="来源 1：PerpFinder月度成交额数据表 · 发布 2026-12-02 · 核验 2026-12-02">1</a><a class="source-number" href="https://perpfinder.com/perp-volume-ranking" target="_blank" rel="noopener" title="PerpFinder成交排名的采样及剔除规则 · 发布 2026-09-25 · 核验 2026-12-02" aria-label="来源 2：PerpFinder成交排名的采样及剔除规则 · 发布 2026-09-25 · 核验 2026-12-02">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月2日凌晨，Variational开放VAR空投登记，首批领取须在发行前完成登记</h3>
+          <p class="item-b">符合资格的用户可在Omni登记并签署条款，在首批截止前完成可于代币发行日收到VAR，错过首批仍可参加后续发放。首批截止时间尚待公布。最终期限为北京时间2027年2月27日早上8时，届时仍未完成登记者将失去分配资格。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://x.com/variational_io/status/2127836109665353740" target="_blank" rel="noopener" title="Variational关于两批空投及登记期限的公告 · 发布 2026-12-01 · 核验 2026-12-02" aria-label="来源 1：Variational关于两批空投及登记期限的公告 · 发布 2026-12-01 · 核验 2026-12-02">1</a><a class="source-number" href="https://www.variational.io/blog/var-tokenomics-and-tge-timing" target="_blank" rel="noopener" title="Variational关于积分资格和初始分配的说明 · 发布 2026-09-24 · 核验 2026-12-02" aria-label="来源 2：Variational关于积分资格和初始分配的说明 · 发布 2026-09-24 · 核验 2026-12-02">2</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-equities">
+        <div class="sec-head">
+          <span class="sec-no">03</span>
+          <div>
+            <h2 class="sec-title">股票与股指衍生品</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">11月30日，Kalshi向美国监管机构提交中国和德国股指永续合约自我认证</h3>
+          <p class="item-b">两份合约分别追踪30家在香港上市的中国公司和30家在德国上市的德国公司，均以美元计算总回报。按条款，现货休市后参考指数沿用最近一次有效点位。美东时间12月1日下午，OptimistFi读取Kalshi接口时，两份合约仍在初始化。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.cftc.gov/filings/ptc/ptc11302660045.pdf" target="_blank" rel="noopener" title="Kalshi提交给CFTC的中国股指合约文件 · 发布 2026-11-30" aria-label="来源 1：Kalshi提交给CFTC的中国股指合约文件 · 发布 2026-11-30">1</a><a class="source-number" href="https://www.cftc.gov/filings/ptc/ptc11302660053.pdf" target="_blank" rel="noopener" title="Kalshi提交给CFTC的德国股指合约文件 · 发布 2026-11-30" aria-label="来源 2：Kalshi提交给CFTC的德国股指合约文件 · 发布 2026-11-30">2</a><a class="source-number" href="https://optimistfi.com/perps/venues/kalshi" target="_blank" rel="noopener" title="OptimistFi于美东时间12月1日14:55读取Kalshi市场状态 · 发布 2026-12-01" aria-label="来源 3：OptimistFi于美东时间12月1日14:55读取Kalshi市场状态 · 发布 2026-12-01">3</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月2日凌晨，Robinhood公布股票代币实物申赎安排，仅向合资格做市商开放</h3>
+          <p class="item-b">完成Alpaca开户并获准的做市商，可以把手里的股票换成Robinhood链上对应的股票代币，也能把代币换回股票，补充报价库存时少了一次卖出换现金的操作。该服务只覆盖部分代币，散户无法使用，遇到公司行动时转换可能暂停。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://x.com/RobinhoodCrypto/status/2127817905492443285" target="_blank" rel="noopener" title="Robinhood Crypto公布股票代币实物申赎安排 · 发布 2026-12-01 · 核验 2026-12-02" aria-label="来源 1：Robinhood Crypto公布股票代币实物申赎安排 · 发布 2026-12-01 · 核验 2026-12-02">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月2日凌晨，芝商所公布Anthropic股票期货计划，GMX已开放同标的永续交易</h3>
+          <p class="item-b">芝商所计划于12月21日推出两种有到期日的Anthropic股票期货，每份标准合约对应100股，微型合约对应10股，上市仍待监管审查。GMX已在Arbitrum开放ANT/USD永续合约，可全天交易，最高杠杆为10倍。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://x.com/CMEGroup/status/2127871214378979608" target="_blank" rel="noopener" title="芝商所公布Anthropic期货上市计划 · 发布 2026-12-01 · 核验 2026-12-02" aria-label="来源 1：芝商所公布Anthropic期货上市计划 · 发布 2026-12-01 · 核验 2026-12-02">1</a><a class="source-number" href="https://x.com/GMX_IO/status/2127454999827341782" target="_blank" rel="noopener" title="GMX公布Arbitrum上的ANT永续合约开市 · 发布 2026-11-30" aria-label="来源 2：GMX公布Arbitrum上的ANT永续合约开市 · 发布 2026-11-30">2</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-ai">
+        <div class="sec-head">
+          <span class="sec-no">04</span>
+          <div>
+            <h2 class="sec-title">AI</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月1日，亚马逊开放编程模型 Ergo 权重，同步上线按量计费的云服务</h3>
+          <p class="item-b">开发者可下载 Ergo，在自己的服务器上运行或用内部数据微调，也可以直接在亚马逊云的 Bedrock 上调用。标准模式每百万输入词元收费1美元，每百万输出词元收费3美元。面向需要更快回复的用户，加速模式已开放限量预览，价格待公布。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.aboutamazon.com/amazon-ergo" target="_blank" rel="noopener" title="亚马逊模型发布说明 · 发布 2026-12-01 · 核验 2026-12-02" aria-label="来源 1：亚马逊模型发布说明 · 发布 2026-12-01 · 核验 2026-12-02">1</a><a class="source-number" href="https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-license.html" target="_blank" rel="noopener" title="亚马逊 Ergo 开放权重许可协议 · 发布 2026-12-01" aria-label="来源 2：亚马逊 Ergo 开放权重许可协议 · 发布 2026-12-01">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月1日，AWS 开放 Greenlight 预览，让客服智能体在退款前核对审批</h3>
+          <p class="item-b">开发者可把退款流程交给 Greenlight，生成规则后，用过去的工具调用记录检验哪些请求会被拦下。团队确认规则并开启强制执行后，网关会在每次调用工具前检查权限。例如公司规定大额退款须经主管同意，缺少审批的请求就会被拒绝。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/" target="_blank" rel="noopener" title="亚马逊云 Greenlight 预览公告 · 发布 2026-12-01 · 核验 2026-12-02" aria-label="来源 1：亚马逊云 Greenlight 预览公告 · 发布 2026-12-01 · 核验 2026-12-02">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月1日，Scale AI 公布协作测试，表现最好的智能体也只在约四成任务上连续三次过关</h3>
+          <p class="item-b">Scale AI 在模拟物业公司设计了75项任务，每项执行三次，期间会出现预算调整、同事换班等变化。智能体要向有权限的同事核实信息并完成工作。在22个参测模型及各自配套工具中，GPT-6.2 Astra 在38.7%的任务上三次全过，Claude Fable 5.2 为36%。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://labs.scale.com/blog/cooperation-bench" target="_blank" rel="noopener" title="Scale AI 实验室协作评测发布说明 · 发布 2026-12-01 · 核验 2026-12-02" aria-label="来源 1：Scale AI 实验室协作评测发布说明 · 发布 2026-12-01 · 核验 2026-12-02">1</a><a class="source-number" href="https://labs.scale.com/papers/cooperation-bench" target="_blank" rel="noopener" title="Scale AI 协作评测论文 · 发布 2026-12-01" aria-label="来源 2：Scale AI 协作评测论文 · 发布 2026-12-01">2</a>
+          </div>
+        </article>
+        </div>
+      </section>
+    <footer class="foot"><a href="https://github.com/dorischeyy/perp-daily">Doris 开发与维护</a> · 自动化编发 · 仅供研究参考，不构成投资建议</footer>
+  </main>
+</body>
+</html>

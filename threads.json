@@ -15,7 +15,7 @@
     "watch_for": "Next milestone or event to monitor",
     "log": "[{date, point, url}] Dated developments in chronological order, recording only new information"
   },
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "threads": [
     {
       "id": "prediction-market-federal-rulebook",
@@ -140,12 +140,12 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-07-09",
-      "last_update": "2026-11-30",
+      "last_update": "2026-12-02",
       "cadence_days": 6,
       "next_check": "2026-12-04",
       "thesis": "On-chain TradFi trading now involves regulatory classification, corporate actions, layered leverage and rights to underlying securities. Under temporary SEC relief, OKXICE launched a permissioned AMM for eligible US users with one-to-one securities entitlements. Access, legal rights, execution and the position lifecycle need to be verified together.",
       "why_us": "Compare changes in volume and open interest across FX, equity index and precious metals perpetuals to see whether demand persists after listing.",
-      "watch_for": "核对合资格港股、碎股转换是否有实际成交数据；与股票永续的未平仓量和深度分别跟踪。",
+      "watch_for": "跟踪中德股指永续首笔成交、币安12月3日切换后的休市资金费，以及股票衍生品计划的实际开市条件。",
       "log": [
         {
           "date": "2026-07-09",
@@ -561,6 +561,31 @@
           "date": "2026-11-30",
           "point": "合资格用户将币安App更新至3.23.3或更高版本，即可买卖逾千只香港上市股票及ETF。港股通常以整手为交易单位，各证券的每手股数不同。首日只有部分证券支持转换为对应的港股代币bStocks，符合条件的证券也支持碎股转换。",
           "url": "https://www.binance.com/en/support/announcement/detail/bacc7186b9bf46889f081561d8d7ff22"
+        },
+        {
+          "date": "2026-11-30",
+          "point": "两份合约分别追踪30家在香港上市的中国公司和30家在德国上市的德国公司，均以美元计算总回报。按条款，现货休市后参考指数沿用最近一次有效点位。美东时间12月1日下午，OptimistFi读取Kalshi接口时，两份合约仍在初始化。",
+          "url": "https://www.cftc.gov/filings/ptc/ptc11302660045.pdf"
+        },
+        {
+          "date": "2026-12-01",
+          "point": "智能戒指厂商Oura推迟上市，超过盘前合约约定的60天宽限期。trade.xyz于北京时间12月1日22时30分停盘，按合约开市至停盘的时间加权均价结算。当时仍持仓的交易者，均按48.749美元结清。",
+          "url": "https://x.com/tradexyz/status/2127773302429294641"
+        },
+        {
+          "date": "2026-12-01",
+          "point": "北京时间12月3日11时30分起，若标的市场休市、价格指数转为按订单簿加权计算，币安会先把每次观测到的溢价乘以0.5，再求平均值用于计算资金费率。适用时段包括各标的的周末、节假日和午休，切换预计历时90分钟。",
+          "url": "https://www.binance.com/en/support/announcement/detail/bdd7d1dc164844eeabcda225b709a9d1"
+        },
+        {
+          "date": "2026-12-02",
+          "point": "完成Alpaca开户并获准的做市商，可以把手里的股票换成Robinhood链上对应的股票代币，也能把代币换回股票，补充报价库存时少了一次卖出换现金的操作。该服务只覆盖部分代币，散户无法使用，遇到公司行动时转换可能暂停。",
+          "url": "https://x.com/RobinhoodCrypto/status/2127817905492443285"
+        },
+        {
+          "date": "2026-12-02",
+          "point": "芝商所计划于12月21日推出两种有到期日的Anthropic股票期货，每份标准合约对应100股，微型合约对应10股，上市仍待监管审查。GMX已在Arbitrum开放ANT/USD永续合约，可全天交易，最高杠杆为10倍。",
+          "url": "https://x.com/CMEGroup/status/2127871214378979608"
         }
       ]
     },
@@ -1411,12 +1436,12 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-09-18",
-      "last_update": "2026-11-30",
+      "last_update": "2026-12-01",
       "cadence_days": 6,
-      "next_check": "2026-12-04",
+      "next_check": "2026-12-07",
       "thesis": "Frontier evaluations now cover training progress, capability thresholds, chat behavior and production oversight as well as task scores. GPT-6.2 Chat reported internal measurements for image understanding, complex instructions, web research and safety. Independent cross-lab and real-task evaluations remain necessary.",
       "why_us": "Agents that can call trading or wallet tools have real permissions. Check separation of test and production, emergency stops, incident disclosure and independent evaluation before deployment.",
-      "watch_for": "跟踪训练等待期、外部评估者能获得的数据，以及新密码学评估是否改变标准迁移建议。",
+      "watch_for": "跟踪不同企业任务及权限设置下的重复成功率，并核实前沿模型独立评估进展。",
       "log": [
         {
           "date": "2026-09-20",
@@ -1587,6 +1612,11 @@
           "date": "2026-11-30",
           "point": "密码学事件评审组审阅了Anthropic提交的格密码研究。按现行美国标准的参数估算，新方法所需的量子计算资源远超此前已知方法。小组建议继续迁移，并在应用能够承受的范围内，为密钥交换和数字签名选用最高安全等级。",
           "url": "https://cirg.org/statements/1/"
+        },
+        {
+          "date": "2026-12-01",
+          "point": "Scale AI 在模拟物业公司设计了75项任务，每项执行三次，期间会出现预算调整、同事换班等变化。智能体要向有权限的同事核实信息并完成工作。在22个参测模型及各自配套工具中，GPT-6.2 Astra 在38.7%的任务上三次全过，Claude Fable 5.2 为36%。",
+          "url": "https://labs.scale.com/blog/cooperation-bench"
         }
       ]
     },
@@ -1597,12 +1627,12 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-10-21",
-      "last_update": "2026-11-30",
+      "last_update": "2026-12-01",
       "cadence_days": 3,
       "next_check": "2026-12-07",
       "thesis": "Qwen4-Max's production release adds explicit caching, reasoning summaries and multiregion deployment. When the preview retires, its old ID will route to the production model and its discount will end. An unchanged API path can therefore mean different behavior and bills. Compare text agents and video tools on task success, repeated calls and total costs.",
       "why_us": "Use the same real research, support, coding or scheduled-agent tasks to compare completion rates, tool calls, cache hits and full bills. Token prices and vendor benchmarks alone cannot determine the operating budget.",
-      "watch_for": "核实Grok Build第三方模型的计费及会话复用、12月7日协作标签切换，同时跟踪Qwen旧ID改路由后的账单。",
+      "watch_for": "比较Ergo自托管和Bedrock按量托管的实际成本，续查加速模式价格及Grok模型计费。",
       "log": [
         {
           "date": "2026-10-19",
@@ -1653,6 +1683,11 @@
           "date": "2026-11-30",
           "point": "原Cursor用户可以在更名后的桌面端继续使用原有会话和模型。Grok Build终端现在也能调用Anthropic和Google的模型，并可接续已有的Claude Code或Codex会话。12月7日起，团队在Slack等协作工具中调用编程助手时，要把@Cursor改为@Build。",
           "url": "https://grok.com/news/cursor-is-now-grok-build"
+        },
+        {
+          "date": "2026-12-01",
+          "point": "开发者可下载 Ergo，在自己的服务器上运行或用内部数据微调，也可以直接在亚马逊云的 Bedrock 上调用。标准模式每百万输入词元收费1美元，每百万输出词元收费3美元。面向需要更快回复的用户，加速模式已开放限量预览，价格待公布。",
+          "url": "https://www.aboutamazon.com/amazon-ergo"
         }
       ]
     },
@@ -1663,12 +1698,12 @@
       "tier": "A",
       "status": "active",
       "first_seen": "2026-10-21",
-      "last_update": "2026-11-30",
+      "last_update": "2026-12-01",
       "cadence_days": 7,
       "next_check": "2026-12-04",
       "thesis": "Collateral reuse now extends beyond yield-bearing assets and stock lending to tokenized securities. Binance accepts five bStocks for cross and portfolio margin. These are financial instrument certificates rather than direct shareholdings. Evaluate haircuts, legal rights, liquidation and exit terms together.",
       "why_us": "Separate trading liquidity, margin risk and withdrawal dependencies. A shared order book does not guarantee cross-market margin efficiency, and lending yield does not guarantee immediate withdrawals. These distinctions affect accounts, risk disclosures and exits.",
-      "watch_for": "核实stUSDS偿还后可提款流动性、后续赎回及剩余借款，分别跟踪资金归还与用户退出。",
+      "watch_for": "核对Ondo自动出售股票抵押品的实际成交折价，以及stUSDS后续提款和可用流动性。",
       "log": [
         {
           "date": "2026-10-23",
@@ -1729,6 +1764,11 @@
           "date": "2026-11-30",
           "point": "Galaxy牵头的投资者以约1.03亿美元买入SKY。按Sky披露，其中约6940万美元用于偿还Calteram在stUSDS池的大部分借款，另约3360万美元还清其欠基金会的另一笔贷款。以太坊记录显示，结算后有一名持有人从池中赎回约1.01万枚USDS。",
           "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt"
+        },
+        {
+          "date": "2026-12-01",
+          "point": "交易者现在可以抵押更多同一种合资格的Ondo股票代币来做永续交易。平台仍会将股票代币市值打折后计入抵押额度。贷款与抵押品价值之比达到95%时，平台会将抵押品自动卖成USDC。",
+          "url": "https://x.com/OndoPerps/status/2127437077910524079"
         }
       ]
     },
@@ -1772,7 +1812,7 @@
       "first_seen": "2026-11-26",
       "last_update": "2026-11-26",
       "cadence_days": 6,
-      "next_check": "2026-12-02",
+      "next_check": "2026-12-08",
       "thesis": "文档解析团队可以用已知的图表数值和表格结构训练模型，再以真实财报检验错误。",
       "why_us": "研究员从财报抽取数据时，表格错列或数字错读会影响比较。",
       "watch_for": "有人工校对的真实财报评测、按文档类型拆分的错误率。",
@@ -1793,7 +1833,7 @@
       "first_seen": "2026-11-26",
       "last_update": "2026-11-26",
       "cadence_days": 6,
-      "next_check": "2026-12-02",
+      "next_check": "2026-12-08",
       "thesis": "实时语音翻译进入会议和语音接口，模型改进与会议端到端体验需要分别测量。",
       "why_us": "语音产品团队需要估算跨语种客服和会议中用户实际等待的时长。",
       "watch_for": "实际会议的双向延迟、语种覆盖及独立测量。",
