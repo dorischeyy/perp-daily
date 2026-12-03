@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Perp DEX 日报由 Doris 开发并维护，追踪永续合约交易所、加密市场基础设施与 AI 产品进展。" />
+<title>Perp DEX 日报 · 2026-12-03</title>
+<style>
+  :root{ --ink:#16140f; --paper:#fbfaf6; --muted:#a3987f; }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:#f4f1ea; color:#16140f;
+    font-family:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+    line-height:1.7; padding:48px 16px; -webkit-font-smoothing:antialiased;
+  }
+  .mag{max-width:720px; margin:0 auto; background:#fbfaf6;
+    border:1px solid #e4ded0; padding:56px 56px 64px; }
+
+  .masthead{border-bottom:3px double #16140f; padding-bottom:20px; margin-bottom:8px;}
+  .mast-row{display:flex; justify-content:space-between; align-items:baseline;
+    font-family:-apple-system,sans-serif; font-size:12px;
+    letter-spacing:.08em; color:#6b6655; text-transform:uppercase;}
+  .mast-title{font-size:44px; font-weight:800; letter-spacing:-.01em;
+    margin:14px 0 6px; line-height:1.05;}
+  .mast-sub{font-family:-apple-system,sans-serif; font-size:13px;
+    color:#6b6655; letter-spacing:.03em;}
+
+  .lead{font-size:18px; line-height:1.85; color:#2c2820;
+    padding:28px 0 8px; border-bottom:1px solid #e4ded0; margin-bottom:8px;}
+  .lead::first-letter{font-size:30px; font-weight:700;}
+
+  .threads{margin:22px 0 6px; padding:18px 22px 8px; background:#f7f4ec;
+    border:1px solid #e4ded0; border-left:3px solid #b03a2e; border-radius:6px;}
+  .threads-h{font-family:-apple-system,sans-serif; font-size:11px;
+    letter-spacing:.16em; text-transform:uppercase; color:#b03a2e; font-weight:700; margin-bottom:12px;}
+  .thread{padding:9px 0 11px; border-bottom:1px dotted #ddd6c6;}
+  .thread:last-child{border-bottom:none;}
+  .thread-t{font-size:16px; font-weight:700; color:#16140f; line-height:1.4;}
+  .thread-meta{font-family:-apple-system,sans-serif; font-size:11px;
+    color:#a3987f; letter-spacing:.04em; margin:2px 0 5px;}
+  .thread-u{font-size:14.5px; color:#403a2e; line-height:1.72;}
+  .thread-source{font-family:-apple-system,sans-serif; font-size:11px;
+    color:#a3987f; margin-top:4px;}
+  .thread-src{color:#8a7f66; text-decoration:none;}
+  .thread-src:hover{color:#b03a2e;}
+  .thread-w{font-family:-apple-system,sans-serif; font-size:12px;
+    color:#8a7f66; margin-top:4px;}
+  .thread-w b{color:#6b6655; font-weight:600;}
+
+  .sec{padding:34px 0; border-bottom:1px solid #ece6d8;}
+  .sec:last-child{border-bottom:none; padding-bottom:8px;}
+  .sec-head{display:flex; gap:18px; align-items:flex-start; margin-bottom:18px;}
+  .sec-no{font-family:-apple-system,sans-serif; font-size:13px;
+    font-weight:700; color:#b03a2e; border:1.5px solid #b03a2e; border-radius:50%;
+    width:30px; height:30px; display:flex; align-items:center; justify-content:center;
+    flex:0 0 30px; margin-top:4px;}
+  .sec-title{font-size:27px; font-weight:800; letter-spacing:-.01em; line-height:1.2;}
+  .sec-perpdex .sec-title{color:#b03a2e;}
+  .sec-launchpad .sec-title{color:#1f7a5a;}
+  .item{padding:14px 0 16px; border-bottom:1px dotted #ddd6c6; min-width:0; overflow-wrap:anywhere;}
+  .item:last-child{border-bottom:none;}
+  .item-h{font-size:19px; font-weight:700; line-height:1.45; margin-bottom:6px;}
+  .item-b{font-size:15.5px; color:#403a2e; line-height:1.8;}
+  .item-b + .item-b{margin-top:7px;}
+  .item-b strong{color:#16140f; font-weight:700;}
+  .item-context{margin-top:9px; padding:7px 10px; background:#f7f4ec; border-left:2px solid #b03a2e;
+    color:#6b6655; font-family:-apple-system,sans-serif; font-size:12.5px; line-height:1.65;}
+  .item-context-label{color:#b03a2e; font-weight:700; margin-right:6px;}
+  .item-meta{margin-top:9px; display:flex; align-items:center; flex-wrap:wrap; gap:8px;
+    font-family:-apple-system,sans-serif; font-size:12px; letter-spacing:.03em;}
+  .item-date{color:#b03a2e; font-weight:600; font-variant-numeric:tabular-nums;
+    border:1px solid #e8d6d2; border-radius:3px; padding:1px 6px;}
+  .item-meta.compact-sources{display:inline-flex; flex-wrap:nowrap; gap:8px; max-width:100%;
+    white-space:nowrap; letter-spacing:0; line-height:1.5;}
+  .source-label{color:#a3987f; flex:none;}
+  .source-number{color:#8a7f66; text-decoration:underline; text-underline-offset:2px;
+    min-width:14px; padding:2px 0; text-align:center; flex:none; font-variant-numeric:tabular-nums;}
+  .source-number:hover,.source-number:focus-visible{color:#b03a2e;}
+  .item-src{color:#8a7f66; text-decoration:none; min-width:0; overflow-wrap:anywhere;}
+  .item-ref{color:#a3987f;}
+  a.item-src:hover{color:#b03a2e;}
+  .research-meta{font-family:-apple-system,sans-serif; font-size:11px; color:#b03a2e; margin-top:12px;}
+  .research-project{font-size:15px; font-weight:700; margin:4px 0 8px;}
+  .research-details{border-top:1px solid #e4ded0; font-size:14px; line-height:1.75;}
+  .research-row{padding:8px 0; display:grid; grid-template-columns:104px minmax(0,1fr); gap:12px;}
+  .research-row + .research-row{border-top:1px dotted #e4ded0;}
+  .research-row dt{font-family:-apple-system,sans-serif; font-size:12px; font-weight:600; color:#6b6655;}
+  .research-row dd{min-width:0; color:#403a2e;}
+  .research-inference{background:#f7f4ec; padding:10px;}
+  .research-discussions{list-style:none;}
+  .research-discussions li + li{margin-top:8px;}
+  .discussion-meta{font-family:-apple-system,sans-serif; font-size:11px; color:#8a7f66;}
+  .discussion-meta a{color:#8a7f66; text-decoration:underline; overflow-wrap:anywhere;}
+  .foot{margin-top:40px; padding-top:18px; border-top:3px double #16140f;
+    font-family:-apple-system,sans-serif; font-size:11px;
+    letter-spacing:.06em; color:#6b6655; text-align:center; line-height:1.8;}
+  .foot a{color:inherit; text-underline-offset:.16em;}
+  @media(max-width:560px){ .mag{padding:32px 22px 40px;} .mast-title{font-size:32px;} .research-row{grid-template-columns:minmax(0,1fr); gap:3px;} }
+</style>
+</head>
+<body>
+  <main class="mag">
+    <header class="masthead">
+      <div class="mast-row">
+        <span>永续合约与市场基础设施</span><span>第 150 期</span>
+      </div>
+      <h1 class="mast-title">PERP DEX 日报</h1>
+      <div class="mast-sub">2026年12月3日 · 星期四</div>
+    </header>
+    <p class="lead">LayerZero的ATLAS已开市，Based公开接口出现比特币永续成交，交易入口仍需邀请码。币安公布闪迪两倍做多ETF合股安排，将自动卖出保证金账户中的SNXXB抵押品。</p>
+
+
+      <section class="sec sec-perp-markets">
+        <div class="sec-head">
+          <span class="sec-no">01</span>
+          <div>
+            <h2 class="sec-title">永续市场与交易准入</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月3日早晨，LayerZero的ATLAS开市，Based入口仍需邀请码</h3>
+          <p class="item-b">北京时间7时，LayerZero宣布首批平台已在ATLAS开市。通过Based的公开接口，已能查到比特币永续合约的逐笔成交。Based的交易页面仍要求邀请码。ATLAS为接入平台撮合和结算订单，各家平台分别决定向哪些用户开放。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://x.com/LayerZero_Core/status/2128263154023186816" target="_blank" rel="noopener" title="LayerZero官方开市公告 · 发布 2026-12-02" aria-label="来源 1：LayerZero官方开市公告 · 发布 2026-12-02">1</a><a class="source-number" href="https://thedefiant.io/news/blockchains/layerzero-s-atlas-trading-engine-goes-live-after-two-day-delay" target="_blank" rel="noopener" title="The Defiant对Based成交和各平台准入的核查 · 发布 2026-12-02" aria-label="来源 2：The Defiant对Based成交和各平台准入的核查 · 发布 2026-12-02">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月2日，Kalshi新规允许为无到期日的单股期货增设到期日</h3>
+          <p class="item-b">Kalshi可推出带资金费和固定到期日的单股期货，也可修改现有无到期日合约。转换时，交易所须书面通知所有持仓者，到期后按规则以现金结算。美国证交会公告确认新规已生效，Kalshi尚未决定转换任何已挂牌合约。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.sec.gov/files/rules/sro/kalshiex/2026/34-107041.pdf" target="_blank" rel="noopener" title="美国证交会关于Kalshi修订证券期货挂牌规则的公告 · 发布 2026-12-02" aria-label="来源 1：美国证交会关于Kalshi修订证券期货挂牌规则的公告 · 发布 2026-12-02">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月2日，Lighter在Robinhood Chain新增十个永续市场</h3>
+          <p class="item-b">Lighter在Robinhood Chain开放十个新市场，用户可用最高10倍杠杆交易布伦特和WTI原油永续合约，天然气、SK海力士与三星的合约上限均为5倍。同批上线的ASTER合约最高为3倍。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://x.com/Lighter_xyz/status/2128151421023670767" target="_blank" rel="noopener" title="Lighter官方市场上线公告 · 发布 2026-12-02" aria-label="来源 1：Lighter官方市场上线公告 · 发布 2026-12-02">1</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-collateral">
+        <div class="sec-head">
+          <span class="sec-no">02</span>
+          <div>
+            <h2 class="sec-title">抵押品与清算</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月2日，币安公布SNXX合股安排，保证金账户将自动卖出抵押品</h3>
+          <p class="item-b">闪迪两倍做多ETF将按8份合为1份。北京时间12月7日21时，币安将把全仓及组合保证金账户里的SNXXB抵押品卖成USDT或USDC，现货与资金账户按比例合股。8日8时45分，SNXXUSDT永续策略机器人将停止并平仓。普通持仓在调整后重建，机器人仓位不会恢复。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.binance.com/en/support/announcement/detail/132fa53e22364ae894398952b56e779e" target="_blank" rel="noopener" title="币安现货与保证金公告 · 发布 2026-12-02" aria-label="来源 1：币安现货与保证金公告 · 发布 2026-12-02">1</a><a class="source-number" href="https://www.binance.com/en/support/announcement/detail/5f2cc058fe394433a86dc8fd57dcafd9" target="_blank" rel="noopener" title="币安合约面值调整公告 · 发布 2026-12-02" aria-label="来源 2：币安合约面值调整公告 · 发布 2026-12-02">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月1日，Gemini Olympus提交清算规则修订，拟提前退还关联仓位的多余抵押品</h3>
+          <p class="item-b">Gemini Olympus计划从12月16日起，把清算机构指定的关联事件合约按组计算最大损失。如果几笔持仓在任何可能结果下都能获得一笔最低兑付，清算会员就能在结算前取回超出最大损失所需的抵押品。清算所仍会留足覆盖最坏结果的资金。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.cftc.gov/filings/orgrules/rules12012660948.pdf" target="_blank" rel="noopener" title="Gemini Olympus向美国商品期货交易委员会提交的自我认证文件 · 发布 2026-12-01" aria-label="来源 1：Gemini Olympus向美国商品期货交易委员会提交的自我认证文件 · 发布 2026-12-01">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月2日，Alpaca披露已获准同时托管和清算股票代币及其底股</h3>
+          <p class="item-b">美国金融业监管局批准了Alpaca Clearing的业务扩展申请。此前合作券商可把底层股票交给Alpaca托管清算，股票代币要另找机构存放。获批后两者可交由同一家券商处理。Alpaca计划通过合作平台和交易接口向投资者开放股票代币交易。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/" target="_blank" rel="noopener" title="Alpaca Clearing业务批准公告 · 发布 2026-12-02" aria-label="来源 1：Alpaca Clearing业务批准公告 · 发布 2026-12-02">1</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-execution">
+        <div class="sec-head">
+          <span class="sec-no">03</span>
+          <div>
+            <h2 class="sec-title">下单成本与退款</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">截至12月3日，BTC永续市价买单从10万增至100万美元，成本最低的平台随之变化</h3>
+          <p class="item-b">北京时间10时44分，PerpFinder用同一批盘口模拟买入BTC永续。10万美元一单，Lighter估算开仓成本6美元，Paradex为9美元。金额增至100万美元，MEXC为205美元，低于Lighter的238美元。估算计入吃单费、半边价差与价格冲击。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://perpfinder.com/" target="_blank" rel="noopener" title="PerpFinder逐平台BTC永续买盘成本快照 · 发布 2026-12-03 · 核验 2026-12-03" aria-label="来源 1：PerpFinder逐平台BTC永续买盘成本快照 · 发布 2026-12-03 · 核验 2026-12-03">1</a><a class="source-number" href="https://perpfinder.com/tools/cost-comparison/methodology" target="_blank" rel="noopener" title="PerpFinder标准订单成本测算方法 · 未标发布日期 · 核验 2026-12-03" aria-label="来源 2：PerpFinder标准订单成本测算方法 · 未标发布日期 · 核验 2026-12-03">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">DeepBook Predict下单后排队定价，超出限价和超时退款的费用不同</h3>
+          <p class="item-b">在DeepBook Predict买入价格预测合约时，资金先进入订单队列，系统按下单后约600至800毫秒的预言机价格定价。若超出用户限价，退回预算并保留0.02 USDC订单费。若到了定价时刻再过5秒仍未成交，预算和订单费都可退回。排队期间不能主动撤单。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.docs.sui.io/onchain-finance/deepbook/deepbook-predict/design" target="_blank" rel="noopener" title="Sui官方文档：DeepBook Predict定价与退款 · 未标发布日期 · 核验 2026-12-03" aria-label="来源 1：Sui官方文档：DeepBook Predict定价与退款 · 未标发布日期 · 核验 2026-12-03">1</a><a class="source-number" href="https://www.docs.sui.io/onchain-finance/deepbook/deepbook-predict/contract-information" target="_blank" rel="noopener" title="Sui官方文档：主网与测试网订单参数 · 未标发布日期 · 核验 2026-12-03" aria-label="来源 2：Sui官方文档：主网与测试网订单参数 · 未标发布日期 · 核验 2026-12-03">2</a><a class="source-number" href="https://www.docs.sui.io/onchain-finance/deepbook/deepbook-predict-sdk/positions" target="_blank" rel="noopener" title="Sui官方SDK：订单预算、成交与退款记录 · 未标发布日期 · 核验 2026-12-03" aria-label="来源 3：Sui官方SDK：订单预算、成交与退款记录 · 未标发布日期 · 核验 2026-12-03">3</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-ai">
+        <div class="sec-head">
+          <span class="sec-no">04</span>
+          <div>
+            <h2 class="sec-title">AI</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月2日，美国国家安全局敦促国家安全系统立即加快后量子密码迁移</h3>
+          <p class="item-b">美国国家安全局敦促国家安全系统的运营方和供应商盘点现有加密依赖，优先升级设备购入后难以更换的固件签名和硬件信任根。美国政府在同日的联合声明中说，AI企业已披露影响部分密码系统的研究结果，目前尚未构成迫在眉睫的广泛威胁。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank" rel="noopener" title="美国国家安全局迁移建议 · 发布 2026-12-02" aria-label="来源 1：美国国家安全局迁移建议 · 发布 2026-12-02">1</a><a class="source-number" href="https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf" target="_blank" rel="noopener" title="美国白宫国家网络总监办公室、国家安全局及网络安全和基础设施安全局联合声明 · 发布 2026-12-02" aria-label="来源 2：美国白宫国家网络总监办公室、国家安全局及网络安全和基础设施安全局联合声明 · 发布 2026-12-02">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月2日，ChatGPT向全球Plus用户开放个人助手dots，美国Plus和Pro用户可逐笔批准购物</h3>
+          <p class="item-b">OpenAI把可持续跟进任务的个人助手dots开放给全球ChatGPT Plus用户。美国的Plus和Pro用户还可让助手通过ChatGPT Wallet结账。每笔购买都要由用户审核批准，助手和商家都看不到用户的实际银行卡信息。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/" target="_blank" rel="noopener" title="OpenAI产品公告 · 发布 2026-12-02" aria-label="来源 1：OpenAI产品公告 · 发布 2026-12-02">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月2日，AWS支持企业在自有数据中心运行Claude和OpenAI模型</h3>
+          <p class="item-b">采用AWS AI Factories的企业可通过Bedrock接口调用Claude和OpenAI模型，由本地数据中心完成推理。计算、存储和网络设备由AWS托管。企业可按数据驻留要求选择部署地点，各地能调用的模型有所不同。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/" target="_blank" rel="noopener" title="亚马逊云科技产品发布公告 · 发布 2026-12-02" aria-label="来源 1：亚马逊云科技产品发布公告 · 发布 2026-12-02">1</a><a class="source-number" href="https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories" target="_blank" rel="noopener" title="Anthropic本地部署说明 · 发布 2026-12-02" aria-label="来源 2：Anthropic本地部署说明 · 发布 2026-12-02">2</a>
+          </div>
+        </article>
+        </div>
+      </section>
+    <footer class="foot"><a href="https://github.com/dorischeyy/perp-daily">Doris 开发与维护</a> · 自动化编发 · 仅供研究参考，不构成投资建议</footer>
+  </main>
+</body>
+</html>

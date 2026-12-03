@@ -15,7 +15,7 @@
     "watch_for": "Next milestone or event to monitor",
     "log": "[{date, point, url}] Dated developments in chronological order, recording only new information"
   },
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "threads": [
     {
       "id": "prediction-market-federal-rulebook",
@@ -142,10 +142,10 @@
       "first_seen": "2026-07-09",
       "last_update": "2026-12-02",
       "cadence_days": 6,
-      "next_check": "2026-12-04",
+      "next_check": "2026-12-05",
       "thesis": "On-chain TradFi trading now involves regulatory classification, corporate actions, layered leverage and rights to underlying securities. Under temporary SEC relief, OKXICE launched a permissioned AMM for eligible US users with one-to-one securities entitlements. Access, legal rights, execution and the position lifecycle need to be verified together.",
       "why_us": "Compare changes in volume and open interest across FX, equity index and precious metals perpetuals to see whether demand persists after listing.",
-      "watch_for": "跟踪中德股指永续首笔成交、币安12月3日切换后的休市资金费，以及股票衍生品计划的实际开市条件。",
+      "watch_for": "查看交易所是否书面通知持仓人、指定转换合约和首个实际到期日。",
       "log": [
         {
           "date": "2026-07-09",
@@ -586,6 +586,11 @@
           "date": "2026-12-02",
           "point": "芝商所计划于12月21日推出两种有到期日的Anthropic股票期货，每份标准合约对应100股，微型合约对应10股，上市仍待监管审查。GMX已在Arbitrum开放ANT/USD永续合约，可全天交易，最高杠杆为10倍。",
           "url": "https://x.com/CMEGroup/status/2127871214378979608"
+        },
+        {
+          "date": "2026-12-02",
+          "point": "Kalshi可推出带资金费和固定到期日的单股期货，也可修改现有无到期日合约。转换时，交易所须书面通知所有持仓者，到期后按规则以现金结算。美国证交会公告确认新规已生效，Kalshi尚未决定转换任何已挂牌合约。",
+          "url": "https://www.sec.gov/files/rules/sro/kalshiex/2026/34-107041.pdf"
         }
       ]
     },
@@ -1214,12 +1219,12 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-08-25",
-      "last_update": "2026-11-30",
+      "last_update": "2026-12-03",
       "cadence_days": 6,
-      "next_check": "2026-12-03",
+      "next_check": "2026-12-06",
       "thesis": "Venues increasingly share matching, clearing, risk, data and settlement services. ATLAS is designed to let multiple frontends use one engine while retaining customer relationships. The CFTC has also said on-chain architecture does not remove US retail derivatives registration requirements. Licensing obligations follow the parties as well as the technical design.",
       "why_us": "For wallet or broker integrations, verify customer ownership, allocation of risk, incident responsibilities and execution compatibility.",
-      "watch_for": "跟踪北京时间12月3日7时后首批接单平台的实际成交、结算记录及做市深度。",
+      "watch_for": "跟踪首批平台逐家开放情况、独立交易人数及同一市场不同时段的盘口深度。",
       "log": [
         {
           "date": "2026-08-25",
@@ -1355,6 +1360,11 @@
           "date": "2026-11-30",
           "point": "LayerZero公布首批十家交易平台后，又宣布推迟开市，给平台和做市商留出准备时间。新时间是北京时间12月3日早上7时。届时用户将通过Based、Defined等平台下单，由ATLAS统一处理撮合、清算和结算。",
           "url": "https://nitter.cf/LayerZero_Core/status/2127542785196892494"
+        },
+        {
+          "date": "2026-12-03",
+          "point": "北京时间7时，LayerZero宣布首批平台已在ATLAS开市。通过Based的公开接口，已能查到比特币永续合约的逐笔成交。Based的交易页面仍要求邀请码。ATLAS为接入平台撮合和结算订单，各家平台分别决定向哪些用户开放。",
+          "url": "https://x.com/LayerZero_Core/status/2128263154023186816"
         }
       ]
     },
@@ -1436,12 +1446,12 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-09-18",
-      "last_update": "2026-12-01",
+      "last_update": "2026-12-02",
       "cadence_days": 6,
       "next_check": "2026-12-07",
       "thesis": "Frontier evaluations now cover training progress, capability thresholds, chat behavior and production oversight as well as task scores. GPT-6.2 Chat reported internal measurements for image understanding, complex instructions, web research and safety. Independent cross-lab and real-task evaluations remain necessary.",
       "why_us": "Agents that can call trading or wallet tools have real permissions. Check separation of test and production, emergency stops, incident disclosure and independent evaluation before deployment.",
-      "watch_for": "跟踪不同企业任务及权限设置下的重复成功率，并核实前沿模型独立评估进展。",
+      "watch_for": "查看国家安全系统是否公布可核验的迁移时间表或完成的设备升级。",
       "log": [
         {
           "date": "2026-09-20",
@@ -1617,6 +1627,11 @@
           "date": "2026-12-01",
           "point": "Scale AI 在模拟物业公司设计了75项任务，每项执行三次，期间会出现预算调整、同事换班等变化。智能体要向有权限的同事核实信息并完成工作。在22个参测模型及各自配套工具中，GPT-6.2 Astra 在38.7%的任务上三次全过，Claude Fable 5.2 为36%。",
           "url": "https://labs.scale.com/blog/cooperation-bench"
+        },
+        {
+          "date": "2026-12-02",
+          "point": "美国国家安全局敦促国家安全系统的运营方和供应商盘点现有加密依赖，优先升级设备购入后难以更换的固件签名和硬件信任根。美国政府在同日的联合声明中说，AI企业已披露影响部分密码系统的研究结果，目前尚未构成迫在眉睫的广泛威胁。",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
         }
       ]
     },
@@ -1698,12 +1713,12 @@
       "tier": "A",
       "status": "active",
       "first_seen": "2026-10-21",
-      "last_update": "2026-12-01",
+      "last_update": "2026-12-02",
       "cadence_days": 7,
-      "next_check": "2026-12-04",
+      "next_check": "2026-12-07",
       "thesis": "Collateral reuse now extends beyond yield-bearing assets and stock lending to tokenized securities. Binance accepts five bStocks for cross and portfolio margin. These are financial instrument certificates rather than direct shareholdings. Evaluate haircuts, legal rights, liquidation and exit terms together.",
       "why_us": "Separate trading liquidity, margin risk and withdrawal dependencies. A shared order book does not guarantee cross-market margin efficiency, and lending yield does not guarantee immediate withdrawals. These distinctions affect accounts, risk disclosures and exits.",
-      "watch_for": "核对Ondo自动出售股票抵押品的实际成交折价，以及stUSDS后续提款和可用流动性。",
+      "watch_for": "12月7日核对合股前抵押品自动出售，12月8日核对合股及不同策略仓位的处理。",
       "log": [
         {
           "date": "2026-10-23",
@@ -1769,6 +1784,11 @@
           "date": "2026-12-01",
           "point": "交易者现在可以抵押更多同一种合资格的Ondo股票代币来做永续交易。平台仍会将股票代币市值打折后计入抵押额度。贷款与抵押品价值之比达到95%时，平台会将抵押品自动卖成USDC。",
           "url": "https://x.com/OndoPerps/status/2127437077910524079"
+        },
+        {
+          "date": "2026-12-02",
+          "point": "闪迪两倍做多ETF将按8份合为1份。北京时间12月7日21时，币安将把全仓及组合保证金账户里的SNXXB抵押品卖成USDT或USDC，现货与资金账户按比例合股。8日8时45分，SNXXUSDT永续策略机器人将停止并平仓。普通持仓在调整后重建，机器人仓位不会恢复。",
+          "url": "https://www.binance.com/en/support/announcement/detail/132fa53e22364ae894398952b56e779e"
         }
       ]
     },
@@ -1889,6 +1909,27 @@
           "date": "2026-11-30",
           "point": "11月20日Deribit交易中断，Hilbert旗下比特币策略基金无法及时调整期权对冲。按基金管理人估算，该策略11月扣费前亏损16.5%，其中约13个百分点来自故障。Hilbert已暂停在该平台交易，免收Basis+投资者11月和12月的管理费，索赔仍待答复。",
           "url": "https://ir.hilbert.group/pressreleases/hilbert-group-update-deribit-outage-hits-one-strategy-all-other-strategies-positive"
+        }
+      ]
+    },
+    {
+      "id": "consumer-agent-checkout",
+      "title": "个人助手代用户购物时的支付授权",
+      "score": 90,
+      "tier": "S",
+      "status": "active",
+      "first_seen": "2026-12-02",
+      "last_update": "2026-12-02",
+      "next_check": "2026-12-06",
+      "cadence_days": 3,
+      "thesis": "个人助手已能在美国通过钱包代为结账，每笔购买仍需用户确认。",
+      "why_us": "授权步骤、卡号可见范围和地域限制决定用户能够把购物流程交给助手的程度。",
+      "watch_for": "核对支持地区、逐笔授权流程及平台披露的成功购买和退款记录。",
+      "log": [
+        {
+          "date": "2026-12-02",
+          "point": "OpenAI把可持续跟进任务的个人助手dots开放给全球ChatGPT Plus用户。美国的Plus和Pro用户还可让助手通过ChatGPT Wallet结账。每笔购买都要由用户审核批准，助手和商家都看不到用户的实际银行卡信息。",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
         }
       ]
     }
