@@ -1,153 +1,153 @@
 {
-  "fetched_at": "2026-12-02T18:21:37.928Z",
+  "fetched_at": "2026-12-03T22:11:54.406Z",
   "source": "CoinGecko (free)",
   "derivatives": [
     {
       "name": "Binance (Futures)",
-      "oi_btc": 451637.94,
-      "vol24h_btc": "964385.24",
-      "perps": 835
-    },
-    {
-      "name": "OKX (Futures)",
-      "oi_btc": 112322.28,
-      "vol24h_btc": "335443.18",
-      "perps": 558
-    },
-    {
-      "name": "CoinW (Futures)",
-      "oi_btc": 107289.23,
-      "vol24h_btc": "439946.11",
-      "perps": 354
-    },
-    {
-      "name": "Gate (Futures)",
-      "oi_btc": 99062.3,
-      "vol24h_btc": "158313.32",
-      "perps": 1043
+      "oi_btc": 499663.85,
+      "vol24h_btc": "2917250.84",
+      "perps": 838
     },
     {
       "name": "XT.COM (Derivatives)",
-      "oi_btc": 92611.87,
-      "vol24h_btc": "115407.84",
-      "perps": 872
+      "oi_btc": 130674.65,
+      "vol24h_btc": "337410.58",
+      "perps": 875
     },
     {
-      "name": "MEXC (Futures)",
-      "oi_btc": 91171.06,
-      "vol24h_btc": "172055.19",
-      "perps": 1185
-    },
-    {
-      "name": "Hyperliquid (Futures)",
-      "oi_btc": 87720.3,
-      "vol24h_btc": "130907.62",
-      "perps": 357
-    },
-    {
-      "name": "Bybit (Futures)",
-      "oi_btc": 87568.89,
-      "vol24h_btc": "199712.68",
-      "perps": 936
-    },
-    {
-      "name": "WEEX (Futures)",
-      "oi_btc": 87161.4,
-      "vol24h_btc": "327671.09",
-      "perps": 998
-    },
-    {
-      "name": "WhiteBIT Futures",
-      "oi_btc": 63503.93,
-      "vol24h_btc": "36064.29",
-      "perps": 394
-    },
-    {
-      "name": "Tapbit (Futures)",
-      "oi_btc": 57628.61,
-      "vol24h_btc": "337752.48",
-      "perps": 110
-    },
-    {
-      "name": "Bitget Futures",
-      "oi_btc": 54664.15,
-      "vol24h_btc": "129219.91",
-      "perps": 972
+      "name": "OKX (Futures)",
+      "oi_btc": 123740.27,
+      "vol24h_btc": "1240837.06",
+      "perps": 558
     },
     {
       "name": "OrangeX Futures",
-      "oi_btc": 54459.83,
-      "vol24h_btc": "208245.46",
-      "perps": 646
+      "oi_btc": 119356.5,
+      "vol24h_btc": "438483.23",
+      "perps": 652
     },
     {
-      "name": "BYDFi (Futures)",
-      "oi_btc": 52361,
-      "vol24h_btc": "115027.54",
-      "perps": 290
+      "name": "Hyperliquid (Futures)",
+      "oi_btc": 103545.51,
+      "vol24h_btc": "550678.23",
+      "perps": 361
+    },
+    {
+      "name": "Gate (Futures)",
+      "oi_btc": 103527.08,
+      "vol24h_btc": "447813.03",
+      "perps": 1049
+    },
+    {
+      "name": "WEEX (Futures)",
+      "oi_btc": 97810.83,
+      "vol24h_btc": "1106462.64",
+      "perps": 998
+    },
+    {
+      "name": "MEXC (Futures)",
+      "oi_btc": 95301.87,
+      "vol24h_btc": "335095.8",
+      "perps": 1187
+    },
+    {
+      "name": "Bybit (Futures)",
+      "oi_btc": 91965.06,
+      "vol24h_btc": "692002.5",
+      "perps": 936
     },
     {
       "name": "Toobit Futures",
-      "oi_btc": 45988.8,
-      "vol24h_btc": "248298.38",
-      "perps": 797
+      "oi_btc": 90306.59,
+      "vol24h_btc": "629460.83",
+      "perps": 800
     },
     {
-      "name": "Deribit",
-      "oi_btc": 38886.64,
-      "vol24h_btc": "128571.65",
-      "perps": 153
+      "name": "CoinW (Futures)",
+      "oi_btc": 74468.95,
+      "vol24h_btc": "840025.61",
+      "perps": 354
+    },
+    {
+      "name": "WhiteBIT Futures",
+      "oi_btc": 70266.95,
+      "vol24h_btc": "180477.98",
+      "perps": 394
+    },
+    {
+      "name": "Bitget Futures",
+      "oi_btc": 57288.27,
+      "vol24h_btc": "424764.72",
+      "perps": 983
+    },
+    {
+      "name": "Tapbit (Futures)",
+      "oi_btc": 56981.27,
+      "vol24h_btc": "771119.68",
+      "perps": 110
+    },
+    {
+      "name": "BYDFi (Futures)",
+      "oi_btc": 55300.87,
+      "vol24h_btc": "656176.18",
+      "perps": 290
     },
     {
       "name": "BingX (Futures)",
-      "oi_btc": 35488.97,
-      "vol24h_btc": "62487.13",
+      "oi_btc": 50791.36,
+      "vol24h_btc": "135012.37",
       "perps": 1368
     },
     {
+      "name": "Deepcoin (Derivatives)",
+      "oi_btc": 49339.26,
+      "vol24h_btc": "518000.97",
+      "perps": 459
+    },
+    {
+      "name": "Deribit",
+      "oi_btc": 46750.42,
+      "vol24h_btc": "238019.62",
+      "perps": 153
+    },
+    {
       "name": "KCEX (Futures)",
-      "oi_btc": 34435.98,
-      "vol24h_btc": "286791.44",
-      "perps": 839
+      "oi_btc": 44773.98,
+      "vol24h_btc": "882895.29",
+      "perps": 842
     },
     {
       "name": "CoinUp.io (Futures)",
-      "oi_btc": 30785.67,
-      "vol24h_btc": "282398.26",
+      "oi_btc": 33758.89,
+      "vol24h_btc": "303536.42",
       "perps": 85
-    },
-    {
-      "name": "KuCoin Futures",
-      "oi_btc": 23193.74,
-      "vol24h_btc": "33611.28",
-      "perps": 732
     }
   ],
   "prices": {
     "bitcoin": {
-      "usd": 59537,
-      "usd_market_cap": 1197731042723.3135,
-      "usd_24h_change": -1.44436958084393
+      "usd": 53575,
+      "usd_market_cap": 1077934819836.5419,
+      "usd_24h_change": -9.578931658250008
     },
     "ethereum": {
-      "usd": 1669.17,
-      "usd_market_cap": 204045209155.01297,
-      "usd_24h_change": -0.5903895757665915
+      "usd": 1637.81,
+      "usd_market_cap": 200064386781.68887,
+      "usd_24h_change": -1.3212783200940434
     },
     "solana": {
-      "usd": 72.11,
-      "usd_market_cap": 42750081441.04465,
-      "usd_24h_change": -1.2031266742660773
+      "usd": 69.8,
+      "usd_market_cap": 41388831102.75922,
+      "usd_24h_change": -2.3543308734229296
     },
     "hyperliquid": {
-      "usd": 66.06,
-      "usd_market_cap": 15703065179.882969,
-      "usd_24h_change": -3.8825078756076077
+      "usd": 65.53,
+      "usd_market_cap": 15545532078.88044,
+      "usd_24h_change": -0.19754110604451786
     }
   },
   "global": {
-    "total_mcap_usd": 2073504464033.899,
-    "mcap_change_24h_pct": -3.927619669461476,
-    "btc_dominance_pct": 57.58773090796512
+    "total_mcap_usd": 1932382111834.3018,
+    "mcap_change_24h_pct": -8.646221585896145,
+    "btc_dominance_pct": 55.55480688518638
   }
 }
