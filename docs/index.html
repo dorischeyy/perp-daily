@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="description" content="Perp DEX 日报由 Doris 开发并维护，追踪永续合约交易所、加密市场基础设施与 AI 产品进展。" />
-<title>Perp DEX 日报 · 2026-12-03</title>
+<title>Perp DEX 日报 · 2026-12-05</title>
 <style>
   :root{ --ink:#16140f; --paper:#fbfaf6; --muted:#a3987f; }
   *{box-sizing:border-box; margin:0; padding:0;}
@@ -102,130 +102,119 @@
   <main class="mag">
     <header class="masthead">
       <div class="mast-row">
-        <span>永续合约与市场基础设施</span><span>第 150 期</span>
+        <span>永续合约与市场基础设施</span><span>第 151 期</span>
       </div>
       <h1 class="mast-title">PERP DEX 日报</h1>
-      <div class="mast-sub">2026年12月3日 · 星期四</div>
+      <div class="mast-sub">2026年12月5日 · 星期六</div>
     </header>
-    <p class="lead">LayerZero的ATLAS已开市，Based公开接口出现比特币永续成交，交易入口仍需邀请码。币安公布闪迪两倍做多ETF合股安排，将自动卖出保证金账户中的SNXXB抵押品。</p>
+    <p class="lead">Bluefin在Sui上的8个永续市场均已下架，主网已列出各合约的下架价，最终提款截止日尚未公布。</p>
 
 
-      <section class="sec sec-perp-markets">
+      <section class="sec sec-perps">
         <div class="sec-head">
           <span class="sec-no">01</span>
           <div>
-            <h2 class="sec-title">永续市场与交易准入</h2>
+            <h2 class="sec-title">永续市场与持仓处置</h2>
           </div>
         </div>
         <div class="sec-body">
 
         <article class="item">
-          <h3 class="item-h">12月3日早晨，LayerZero的ATLAS开市，Based入口仍需邀请码</h3>
-          <p class="item-b">北京时间7时，LayerZero宣布首批平台已在ATLAS开市。通过Based的公开接口，已能查到比特币永续合约的逐笔成交。Based的交易页面仍要求邀请码。ATLAS为接入平台撮合和结算订单，各家平台分别决定向哪些用户开放。</p>
+          <h3 class="item-h">截至12月5日，Bluefin在Sui上的8个永续市场均已下架</h3>
+          <p class="item-b">北京时间12:57，Bluefin主网接口列出的8个永续市场均已下架。比特币和以太坊合约的下架价分别为48,704.20和1,536.45 USDC。按此前公告，停盘后仍留有提款窗口，最终截止日尚未公布。</p>
 
 
           <div class="item-meta compact-sources">
 
-            <span class="source-label">来源</span><a class="source-number" href="https://x.com/LayerZero_Core/status/2128263154023186816" target="_blank" rel="noopener" title="LayerZero官方开市公告 · 发布 2026-12-02" aria-label="来源 1：LayerZero官方开市公告 · 发布 2026-12-02">1</a><a class="source-number" href="https://thedefiant.io/news/blockchains/layerzero-s-atlas-trading-engine-goes-live-after-two-day-delay" target="_blank" rel="noopener" title="The Defiant对Based成交和各平台准入的核查 · 发布 2026-12-02" aria-label="来源 2：The Defiant对Based成交和各平台准入的核查 · 发布 2026-12-02">2</a>
+            <span class="source-label">来源</span><a class="source-number" href="https://api.sui-prod.bluefin.io/v1/exchange/info" target="_blank" rel="noopener" title="Bluefin Pro 主网市场状态与下架价 · 未标发布日期 · 核验 2026-12-05" aria-label="来源 1：Bluefin Pro 主网市场状态与下架价 · 未标发布日期 · 核验 2026-12-05">1</a><a class="source-number" href="https://bluefin-exchange.readme.io/reference/how-to-use-this-guide" target="_blank" rel="noopener" title="Bluefin Pro 官方接口与数字精度说明 · 未标发布日期 · 核验 2026-12-05" aria-label="来源 2：Bluefin Pro 官方接口与数字精度说明 · 未标发布日期 · 核验 2026-12-05">2</a><a class="source-number" href="https://bluefin-exchange.readme.io/reference/getexchangeinfo" target="_blank" rel="noopener" title="Bluefin Pro 市场信息接口说明 · 未标发布日期 · 核验 2026-12-05" aria-label="来源 3：Bluefin Pro 市场信息接口说明 · 未标发布日期 · 核验 2026-12-05">3</a><a class="source-number" href="https://dexly.trade/news/bluefin-perps-shutdown-sui" target="_blank" rel="noopener" title="Dexly Research（独立讨论） · 发布 2026-11-28" aria-label="来源 4：Dexly Research（独立讨论） · 发布 2026-11-28">4</a>
           </div>
         </article>
         <article class="item">
-          <h3 class="item-h">12月2日，Kalshi新规允许为无到期日的单股期货增设到期日</h3>
-          <p class="item-b">Kalshi可推出带资金费和固定到期日的单股期货，也可修改现有无到期日合约。转换时，交易所须书面通知所有持仓者，到期后按规则以现金结算。美国证交会公告确认新规已生效，Kalshi尚未决定转换任何已挂牌合约。</p>
+          <h3 class="item-h">12月4日，trade.xyz公布SNXX合股安排，永续仓位将全部结清</h3>
+          <p class="item-b">闪迪两倍做多ETF将八股合一。北京时间12月8日5时起只允许减仓，美股收盘竞价后，trade.xyz将按ETF的正式收盘价结清SNXX永续仓位，以USDC结算盈亏，同时撤销挂单和止盈止损单。按公告，市场计划在当晚22时30分前恢复，想继续持仓的交易者需重新开仓、设置委托。</p>
 
 
           <div class="item-meta compact-sources">
 
-            <span class="source-label">来源</span><a class="source-number" href="https://www.sec.gov/files/rules/sro/kalshiex/2026/34-107041.pdf" target="_blank" rel="noopener" title="美国证交会关于Kalshi修订证券期货挂牌规则的公告 · 发布 2026-12-02" aria-label="来源 1：美国证交会关于Kalshi修订证券期货挂牌规则的公告 · 发布 2026-12-02">1</a>
+            <span class="source-label">来源</span><a class="source-number" href="https://x.com/tradexyz/status/2128690750799900955" target="_blank" rel="noopener" title="trade.xyz官方 · SNXX合股结算公告 · 发布 2026-12-04" aria-label="来源 1：trade.xyz官方 · SNXX合股结算公告 · 发布 2026-12-04">1</a>
           </div>
         </article>
         <article class="item">
-          <h3 class="item-h">12月2日，Lighter在Robinhood Chain新增十个永续市场</h3>
-          <p class="item-b">Lighter在Robinhood Chain开放十个新市场，用户可用最高10倍杠杆交易布伦特和WTI原油永续合约，天然气、SK海力士与三星的合约上限均为5倍。同批上线的ASTER合约最高为3倍。</p>
+          <h3 class="item-h">12月3日，Pacifica上线按到期价格判定的永续平仓单</h3>
+          <p class="item-b">Pacifica允许交易者锁定整笔已有永续仓位，设定平仓价并收取权利金。每轮24小时，只在到期时比较标记价格。如果届时满足条件，整仓按目标价平掉，否则仓位保留。期间即使曾触价也不会执行这笔委托，持仓者无法手动减仓，仍可能被强平。</p>
 
 
           <div class="item-meta compact-sources">
 
-            <span class="source-label">来源</span><a class="source-number" href="https://x.com/Lighter_xyz/status/2128151421023670767" target="_blank" rel="noopener" title="Lighter官方市场上线公告 · 发布 2026-12-02" aria-label="来源 1：Lighter官方市场上线公告 · 发布 2026-12-02">1</a>
+            <span class="source-label">来源</span><a class="source-number" href="https://t.me/PacificaTGA/711" target="_blank" rel="noopener" title="Pacifica官方 · Covered Exit上线公告 · 发布 2026-12-03" aria-label="来源 1：Pacifica官方 · Covered Exit上线公告 · 发布 2026-12-03">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">截至12月4日，Hyperliquid永续单日成交回落，降幅主要来自核心市场</h3>
+          <p class="item-b">按UnderHyper记录的UTC完整交易日，Hyperliquid永续名义成交额从12月3日的303亿美元降至4日的244亿美元。其中，核心市场从244亿降至189亿美元，第三方部署的HIP-3市场从58.4亿降至55.4亿美元。两天的差额主要来自核心市场。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://underhyper.com/data/volume/" target="_blank" rel="noopener" title="UnderHyper按完整UTC交易日汇总的Hyperliquid接口数据 · 发布 2026-12-05 · 核验 2026-12-05" aria-label="来源 1：UnderHyper按完整UTC交易日汇总的Hyperliquid接口数据 · 发布 2026-12-05 · 核验 2026-12-05">1</a><a class="source-number" href="https://usekeel.io/lab/hyperliquid-stats" target="_blank" rel="noopener" title="Keel对12月3日完整UTC日的独立采样 · 发布 2026-12-03 · 核验 2026-12-05" aria-label="来源 2：Keel对12月3日完整UTC日的独立采样 · 发布 2026-12-03 · 核验 2026-12-05">2</a><a class="source-number" href="https://hyperliquid.gitbook.io/hyperliquid-docs/hyperliquid-improvement-proposals-hips/hip-3-builder-deployed-perpetuals" target="_blank" rel="noopener" title="Hyperliquid官方HIP-3合约说明 · 未标发布日期 · 核验 2026-12-05" aria-label="来源 3：Hyperliquid官方HIP-3合约说明 · 未标发布日期 · 核验 2026-12-05">3</a>
           </div>
         </article>
         </div>
       </section>
-      <section class="sec sec-collateral">
+      <section class="sec sec-market-access">
         <div class="sec-head">
           <span class="sec-no">02</span>
           <div>
-            <h2 class="sec-title">抵押品与清算</h2>
+            <h2 class="sec-title">交易准入与资金划转</h2>
           </div>
         </div>
         <div class="sec-body">
 
         <article class="item">
-          <h3 class="item-h">12月2日，币安公布SNXX合股安排，保证金账户将自动卖出抵押品</h3>
-          <p class="item-b">闪迪两倍做多ETF将按8份合为1份。北京时间12月7日21时，币安将把全仓及组合保证金账户里的SNXXB抵押品卖成USDT或USDC，现货与资金账户按比例合股。8日8时45分，SNXXUSDT永续策略机器人将停止并平仓。普通持仓在调整后重建，机器人仓位不会恢复。</p>
+          <h3 class="item-h">12月3日，法国按交易场所为零售加密永续合约划定两档初始保证金</h3>
+          <p class="item-b">法国金融市场管理局公布修订决定，在法国境内或从法国向零售客户销售、符合差价合约定义或具有同等性质的加密永续合约，若在符合规定的交易场所成交，初始保证金至少为名义价值的10%，其他此类合约为50%。提供方还须落实负余额保护，并限制用于招揽交易的奖励。</p>
 
 
           <div class="item-meta compact-sources">
 
-            <span class="source-label">来源</span><a class="source-number" href="https://www.binance.com/en/support/announcement/detail/132fa53e22364ae894398952b56e779e" target="_blank" rel="noopener" title="币安现货与保证金公告 · 发布 2026-12-02" aria-label="来源 1：币安现货与保证金公告 · 发布 2026-12-02">1</a><a class="source-number" href="https://www.binance.com/en/support/announcement/detail/5f2cc058fe394433a86dc8fd57dcafd9" target="_blank" rel="noopener" title="币安合约面值调整公告 · 发布 2026-12-02" aria-label="来源 2：币安合约面值调整公告 · 发布 2026-12-02">2</a>
+            <span class="source-label">来源</span><a class="source-number" href="https://www.amf-france.org/sites/institutionnel/files/pdf/80585/fr/L%27Autorite_des_marches_financiers_ajuste_sa_mesure_d%27intervention_sur_les_CFD_pour_clarifier_son_application_aux_produits_commercialises_sous_la_denomination_de_contrats_perpetuels_sur_crypto-actifs.pdf" target="_blank" rel="noopener" title="法国金融市场管理局 · 12月3日修订说明 · 发布 2026-12-03" aria-label="来源 1：法国金融市场管理局 · 12月3日修订说明 · 发布 2026-12-03">1</a><a class="source-number" href="https://www.amf-france.org/sites/institutionnel/files/private/2026-12/D%C3%A9cision%20d%27intervention%20sur%20les%20CFD%20du%201er%20ao%C3%BBt%202019%20modifi%C3%A9e%20le%2019%20novembre%202026.pdf" target="_blank" rel="noopener" title="法国金融市场管理局 · 11月19日修订、12月3日公布的正式决定，附录一 · 发布 2026-12-03" aria-label="来源 2：法国金融市场管理局 · 11月19日修订、12月3日公布的正式决定，附录一 · 发布 2026-12-03">2</a>
           </div>
         </article>
         <article class="item">
-          <h3 class="item-h">12月1日，Gemini Olympus提交清算规则修订，拟提前退还关联仓位的多余抵押品</h3>
-          <p class="item-b">Gemini Olympus计划从12月16日起，把清算机构指定的关联事件合约按组计算最大损失。如果几笔持仓在任何可能结果下都能获得一笔最低兑付，清算会员就能在结算前取回超出最大损失所需的抵押品。清算所仍会留足覆盖最坏结果的资金。</p>
+          <h3 class="item-h">12月4日，美国商品期货交易委员会通过预测市场合约的公共利益审查规则</h3>
+          <p class="item-b">美国商品期货交易委员会将先审查事件合约是否涉及战争、博彩等法定活动，再衡量合约能否帮助套期保值、其价格是否提供有用信息等因素。若认定合约有损公共利益，受其监管的平台不得挂牌或清算该合约。规则将于《联邦公报》刊登后60天生效。</p>
 
 
           <div class="item-meta compact-sources">
 
-            <span class="source-label">来源</span><a class="source-number" href="https://www.cftc.gov/filings/orgrules/rules12012660948.pdf" target="_blank" rel="noopener" title="Gemini Olympus向美国商品期货交易委员会提交的自我认证文件 · 发布 2026-12-01" aria-label="来源 1：Gemini Olympus向美国商品期货交易委员会提交的自我认证文件 · 发布 2026-12-01">1</a>
+            <span class="source-label">来源</span><a class="source-number" href="https://www.cftc.gov/PressRoom/PressReleases/9334-26" target="_blank" rel="noopener" title="美国商品期货交易委员会第9334-26号公告 · 发布 2026-12-04" aria-label="来源 1：美国商品期货交易委员会第9334-26号公告 · 发布 2026-12-04">1</a>
           </div>
         </article>
         <article class="item">
-          <h3 class="item-h">12月2日，Alpaca披露已获准同时托管和清算股票代币及其底股</h3>
-          <p class="item-b">美国金融业监管局批准了Alpaca Clearing的业务扩展申请。此前合作券商可把底层股票交给Alpaca托管清算，股票代币要另找机构存放。获批后两者可交由同一家券商处理。Alpaca计划通过合作平台和交易接口向投资者开放股票代币交易。</p>
+          <h3 class="item-h">12月4日，美国财政部将涉及MEXC的转账禁令推迟至明年1月9日生效</h3>
+          <p class="item-b">美国财政部金融犯罪执法网络将针对MEXC Global的部分资金划转禁令推迟30天，生效日从12月10日改为2027年1月9日。美国金融机构须按新日期执行原令规定的转账限制，其余条款维持原样。</p>
 
 
           <div class="item-meta compact-sources">
 
-            <span class="source-label">来源</span><a class="source-number" href="https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/" target="_blank" rel="noopener" title="Alpaca Clearing业务批准公告 · 发布 2026-12-02" aria-label="来源 1：Alpaca Clearing业务批准公告 · 发布 2026-12-02">1</a>
-          </div>
-        </article>
-        </div>
-      </section>
-      <section class="sec sec-execution">
-        <div class="sec-head">
-          <span class="sec-no">03</span>
-          <div>
-            <h2 class="sec-title">下单成本与退款</h2>
-          </div>
-        </div>
-        <div class="sec-body">
-
-        <article class="item">
-          <h3 class="item-h">截至12月3日，BTC永续市价买单从10万增至100万美元，成本最低的平台随之变化</h3>
-          <p class="item-b">北京时间10时44分，PerpFinder用同一批盘口模拟买入BTC永续。10万美元一单，Lighter估算开仓成本6美元，Paradex为9美元。金额增至100万美元，MEXC为205美元，低于Lighter的238美元。估算计入吃单费、半边价差与价格冲击。</p>
-
-
-          <div class="item-meta compact-sources">
-
-            <span class="source-label">来源</span><a class="source-number" href="https://perpfinder.com/" target="_blank" rel="noopener" title="PerpFinder逐平台BTC永续买盘成本快照 · 发布 2026-12-03 · 核验 2026-12-03" aria-label="来源 1：PerpFinder逐平台BTC永续买盘成本快照 · 发布 2026-12-03 · 核验 2026-12-03">1</a><a class="source-number" href="https://perpfinder.com/tools/cost-comparison/methodology" target="_blank" rel="noopener" title="PerpFinder标准订单成本测算方法 · 未标发布日期 · 核验 2026-12-03" aria-label="来源 2：PerpFinder标准订单成本测算方法 · 未标发布日期 · 核验 2026-12-03">2</a>
+            <span class="source-label">来源</span><a class="source-number" href="https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-order-prohibiting-certain-transmittals-funds-involving-mexc-global" target="_blank" rel="noopener" title="美国财政部金融犯罪执法网络修订公告 · 发布 2026-12-04" aria-label="来源 1：美国财政部金融犯罪执法网络修订公告 · 发布 2026-12-04">1</a><a class="source-number" href="https://www.fincen.gov/sites/default/files/100/MEXC-9714-Extension-of-Effective-Date.pdf" target="_blank" rel="noopener" title="FinCEN署长签发的修订令 · 发布 2026-12-04" aria-label="来源 2：FinCEN署长签发的修订令 · 发布 2026-12-04">2</a>
           </div>
         </article>
         <article class="item">
-          <h3 class="item-h">DeepBook Predict下单后排队定价，超出限价和超时退款的费用不同</h3>
-          <p class="item-b">在DeepBook Predict买入价格预测合约时，资金先进入订单队列，系统按下单后约600至800毫秒的预言机价格定价。若超出用户限价，退回预算并保留0.02 USDC订单费。若到了定价时刻再过5秒仍未成交，预算和订单费都可退回。排队期间不能主动撤单。</p>
+          <h3 class="item-h">12月4日，富达提交HYPE基金注册文件，拟在纳斯达克挂牌</h3>
+          <p class="item-b">富达拟通过基金持有Hyperliquid的原生代币HYPE，并把质押收益计入份额表现。管理人可预留代币用于赎回和支付费用，正常情况下最多可质押全部持仓。富达已向美国证交会提交初步招募书，份额须待注册生效后才能发售。</p>
 
 
           <div class="item-meta compact-sources">
 
-            <span class="source-label">来源</span><a class="source-number" href="https://www.docs.sui.io/onchain-finance/deepbook/deepbook-predict/design" target="_blank" rel="noopener" title="Sui官方文档：DeepBook Predict定价与退款 · 未标发布日期 · 核验 2026-12-03" aria-label="来源 1：Sui官方文档：DeepBook Predict定价与退款 · 未标发布日期 · 核验 2026-12-03">1</a><a class="source-number" href="https://www.docs.sui.io/onchain-finance/deepbook/deepbook-predict/contract-information" target="_blank" rel="noopener" title="Sui官方文档：主网与测试网订单参数 · 未标发布日期 · 核验 2026-12-03" aria-label="来源 2：Sui官方文档：主网与测试网订单参数 · 未标发布日期 · 核验 2026-12-03">2</a><a class="source-number" href="https://www.docs.sui.io/onchain-finance/deepbook/deepbook-predict-sdk/positions" target="_blank" rel="noopener" title="Sui官方SDK：订单预算、成交与退款记录 · 未标发布日期 · 核验 2026-12-03" aria-label="来源 3：Sui官方SDK：订单预算、成交与退款记录 · 未标发布日期 · 核验 2026-12-03">3</a>
+            <span class="source-label">来源</span><a class="source-number" href="https://www.sec.gov/Archives/edgar/data/2166612/000119312526488243/d158538ds1.htm" target="_blank" rel="noopener" title="富达向美国证交会提交的S-1初步招募书 · 发布 2026-12-04" aria-label="来源 1：富达向美国证交会提交的S-1初步招募书 · 发布 2026-12-04">1</a><a class="source-number" href="https://www.sec.gov/Archives/edgar/data/2166612/000119312526488243/0001193125-26-488243-index.htm" target="_blank" rel="noopener" title="SEC EDGAR申报受理记录 · 发布 2026-12-04" aria-label="来源 2：SEC EDGAR申报受理记录 · 发布 2026-12-04">2</a>
           </div>
         </article>
         </div>
       </section>
       <section class="sec sec-ai">
         <div class="sec-head">
-          <span class="sec-no">04</span>
+          <span class="sec-no">03</span>
           <div>
             <h2 class="sec-title">AI</h2>
           </div>
@@ -233,33 +222,33 @@
         <div class="sec-body">
 
         <article class="item">
-          <h3 class="item-h">12月2日，美国国家安全局敦促国家安全系统立即加快后量子密码迁移</h3>
-          <p class="item-b">美国国家安全局敦促国家安全系统的运营方和供应商盘点现有加密依赖，优先升级设备购入后难以更换的固件签名和硬件信任根。美国政府在同日的联合声明中说，AI企业已披露影响部分密码系统的研究结果，目前尚未构成迫在眉睫的广泛威胁。</p>
+          <h3 class="item-h">12月4日，阿里开放Qwen4多模态模型权重，支持百万Token上下文</h3>
+          <p class="item-b">阿里将Qwen4-35B-A3B权重按Apache 2.0许可开放。开发者可以下载模型，在自己的服务器上处理文本、图片和视频并生成文字，也可以直接调用百炼接口。Hugging Face同步提供多种量化版本和本地运行示例。</p>
 
 
           <div class="item-meta compact-sources">
 
-            <span class="source-label">来源</span><a class="source-number" href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank" rel="noopener" title="美国国家安全局迁移建议 · 发布 2026-12-02" aria-label="来源 1：美国国家安全局迁移建议 · 发布 2026-12-02">1</a><a class="source-number" href="https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf" target="_blank" rel="noopener" title="美国白宫国家网络总监办公室、国家安全局及网络安全和基础设施安全局联合声明 · 发布 2026-12-02" aria-label="来源 2：美国白宫国家网络总监办公室、国家安全局及网络安全和基础设施安全局联合声明 · 发布 2026-12-02">2</a>
+            <span class="source-label">来源</span><a class="source-number" href="https://huggingface.co/blog/qwen4" target="_blank" rel="noopener" title="Hugging Face · Qwen4权重发布与部署指南 · 发布 2026-12-04" aria-label="来源 1：Hugging Face · Qwen4权重发布与部署指南 · 发布 2026-12-04">1</a><a class="source-number" href="https://www.alibabacloud.com/help/zh/model-studio/newly-released-models" target="_blank" rel="noopener" title="阿里云百炼 · 12月4日模型上架记录 · 发布 2026-12-04" aria-label="来源 2：阿里云百炼 · 12月4日模型上架记录 · 发布 2026-12-04">2</a>
           </div>
         </article>
         <article class="item">
-          <h3 class="item-h">12月2日，ChatGPT向全球Plus用户开放个人助手dots，美国Plus和Pro用户可逐笔批准购物</h3>
-          <p class="item-b">OpenAI把可持续跟进任务的个人助手dots开放给全球ChatGPT Plus用户。美国的Plus和Pro用户还可让助手通过ChatGPT Wallet结账。每笔购买都要由用户审核批准，助手和商家都看不到用户的实际银行卡信息。</p>
+          <h3 class="item-h">12月3日，Scale AI公布律所文档测试，预处理约需220至340次提问回本</h3>
+          <p class="item-b">Scale AI在一组律所文档上先提取可回查原句的事实、建立索引，再让同一个小模型回答问题。200道留出测试题中，GPT-6 Luna完全答对的题数从32升至63。预处理花费约564美元，团队按后续每次提问节省的费用估算，约需220至340次提问才能回本。</p>
 
 
           <div class="item-meta compact-sources">
 
-            <span class="source-label">来源</span><a class="source-number" href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/" target="_blank" rel="noopener" title="OpenAI产品公告 · 发布 2026-12-02" aria-label="来源 1：OpenAI产品公告 · 发布 2026-12-02">1</a>
+            <span class="source-label">来源</span><a class="source-number" href="https://labs.scale.com/papers/build-once-ask-many-how-a-small-model-beat-afrontier-model-at-1of-the-cost" target="_blank" rel="noopener" title="Scale Labs 发布的律所文档预处理实验 · 发布 2026-12-03" aria-label="来源 1：Scale Labs 发布的律所文档预处理实验 · 发布 2026-12-03">1</a>
           </div>
         </article>
         <article class="item">
-          <h3 class="item-h">12月2日，AWS支持企业在自有数据中心运行Claude和OpenAI模型</h3>
-          <p class="item-b">采用AWS AI Factories的企业可通过Bedrock接口调用Claude和OpenAI模型，由本地数据中心完成推理。计算、存储和网络设备由AWS托管。企业可按数据驻留要求选择部署地点，各地能调用的模型有所不同。</p>
+          <h3 class="item-h">12月4日，MiniMax披露M4接口价格和权重开放计划</h3>
+          <p class="item-b">MiniMax公布M4国际API价格，每百万Token输入0.80美元、输出3.10美元，命中缓存的输入为0.05美元。开发者已经可以通过API或MiniMax Code使用模型。公司计划完成内部和第三方安全评估后，在未来几周开放权重。</p>
 
 
           <div class="item-meta compact-sources">
 
-            <span class="source-label">来源</span><a class="source-number" href="https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/" target="_blank" rel="noopener" title="亚马逊云科技产品发布公告 · 发布 2026-12-02" aria-label="来源 1：亚马逊云科技产品发布公告 · 发布 2026-12-02">1</a><a class="source-number" href="https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories" target="_blank" rel="noopener" title="Anthropic本地部署说明 · 发布 2026-12-02" aria-label="来源 2：Anthropic本地部署说明 · 发布 2026-12-02">2</a>
+            <span class="source-label">来源</span><a class="source-number" href="https://ir.minimax.io/news-events/new-releases" target="_blank" rel="noopener" title="MiniMax投资者关系 · 12月4日M4公告索引 · 发布 2026-12-04" aria-label="来源 1：MiniMax投资者关系 · 12月4日M4公告索引 · 发布 2026-12-04">1</a><a class="source-number" href="https://www.minimax.io/blog/m4" target="_blank" rel="noopener" title="MiniMax Research · M4发布说明与国际API价格 · 发布 2026-12-04" aria-label="来源 2：MiniMax Research · M4发布说明与国际API价格 · 发布 2026-12-04">2</a>
           </div>
         </article>
         </div>

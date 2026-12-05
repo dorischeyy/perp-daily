@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Perp DEX 日报由 Doris 开发并维护，追踪永续合约交易所、加密市场基础设施与 AI 产品进展。" />
+<title>Perp DEX 日报 · 2026-12-05</title>
+<style>
+  :root{ --ink:#16140f; --paper:#fbfaf6; --muted:#a3987f; }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:#f4f1ea; color:#16140f;
+    font-family:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+    line-height:1.7; padding:48px 16px; -webkit-font-smoothing:antialiased;
+  }
+  .mag{max-width:720px; margin:0 auto; background:#fbfaf6;
+    border:1px solid #e4ded0; padding:56px 56px 64px; }
+
+  .masthead{border-bottom:3px double #16140f; padding-bottom:20px; margin-bottom:8px;}
+  .mast-row{display:flex; justify-content:space-between; align-items:baseline;
+    font-family:-apple-system,sans-serif; font-size:12px;
+    letter-spacing:.08em; color:#6b6655; text-transform:uppercase;}
+  .mast-title{font-size:44px; font-weight:800; letter-spacing:-.01em;
+    margin:14px 0 6px; line-height:1.05;}
+  .mast-sub{font-family:-apple-system,sans-serif; font-size:13px;
+    color:#6b6655; letter-spacing:.03em;}
+
+  .lead{font-size:18px; line-height:1.85; color:#2c2820;
+    padding:28px 0 8px; border-bottom:1px solid #e4ded0; margin-bottom:8px;}
+  .lead::first-letter{font-size:30px; font-weight:700;}
+
+  .threads{margin:22px 0 6px; padding:18px 22px 8px; background:#f7f4ec;
+    border:1px solid #e4ded0; border-left:3px solid #b03a2e; border-radius:6px;}
+  .threads-h{font-family:-apple-system,sans-serif; font-size:11px;
+    letter-spacing:.16em; text-transform:uppercase; color:#b03a2e; font-weight:700; margin-bottom:12px;}
+  .thread{padding:9px 0 11px; border-bottom:1px dotted #ddd6c6;}
+  .thread:last-child{border-bottom:none;}
+  .thread-t{font-size:16px; font-weight:700; color:#16140f; line-height:1.4;}
+  .thread-meta{font-family:-apple-system,sans-serif; font-size:11px;
+    color:#a3987f; letter-spacing:.04em; margin:2px 0 5px;}
+  .thread-u{font-size:14.5px; color:#403a2e; line-height:1.72;}
+  .thread-source{font-family:-apple-system,sans-serif; font-size:11px;
+    color:#a3987f; margin-top:4px;}
+  .thread-src{color:#8a7f66; text-decoration:none;}
+  .thread-src:hover{color:#b03a2e;}
+  .thread-w{font-family:-apple-system,sans-serif; font-size:12px;
+    color:#8a7f66; margin-top:4px;}
+  .thread-w b{color:#6b6655; font-weight:600;}
+
+  .sec{padding:34px 0; border-bottom:1px solid #ece6d8;}
+  .sec:last-child{border-bottom:none; padding-bottom:8px;}
+  .sec-head{display:flex; gap:18px; align-items:flex-start; margin-bottom:18px;}
+  .sec-no{font-family:-apple-system,sans-serif; font-size:13px;
+    font-weight:700; color:#b03a2e; border:1.5px solid #b03a2e; border-radius:50%;
+    width:30px; height:30px; display:flex; align-items:center; justify-content:center;
+    flex:0 0 30px; margin-top:4px;}
+  .sec-title{font-size:27px; font-weight:800; letter-spacing:-.01em; line-height:1.2;}
+  .sec-perpdex .sec-title{color:#b03a2e;}
+  .sec-launchpad .sec-title{color:#1f7a5a;}
+  .item{padding:14px 0 16px; border-bottom:1px dotted #ddd6c6; min-width:0; overflow-wrap:anywhere;}
+  .item:last-child{border-bottom:none;}
+  .item-h{font-size:19px; font-weight:700; line-height:1.45; margin-bottom:6px;}
+  .item-b{font-size:15.5px; color:#403a2e; line-height:1.8;}
+  .item-b + .item-b{margin-top:7px;}
+  .item-b strong{color:#16140f; font-weight:700;}
+  .item-context{margin-top:9px; padding:7px 10px; background:#f7f4ec; border-left:2px solid #b03a2e;
+    color:#6b6655; font-family:-apple-system,sans-serif; font-size:12.5px; line-height:1.65;}
+  .item-context-label{color:#b03a2e; font-weight:700; margin-right:6px;}
+  .item-meta{margin-top:9px; display:flex; align-items:center; flex-wrap:wrap; gap:8px;
+    font-family:-apple-system,sans-serif; font-size:12px; letter-spacing:.03em;}
+  .item-date{color:#b03a2e; font-weight:600; font-variant-numeric:tabular-nums;
+    border:1px solid #e8d6d2; border-radius:3px; padding:1px 6px;}
+  .item-meta.compact-sources{display:inline-flex; flex-wrap:nowrap; gap:8px; max-width:100%;
+    white-space:nowrap; letter-spacing:0; line-height:1.5;}
+  .source-label{color:#a3987f; flex:none;}
+  .source-number{color:#8a7f66; text-decoration:underline; text-underline-offset:2px;
+    min-width:14px; padding:2px 0; text-align:center; flex:none; font-variant-numeric:tabular-nums;}
+  .source-number:hover,.source-number:focus-visible{color:#b03a2e;}
+  .item-src{color:#8a7f66; text-decoration:none; min-width:0; overflow-wrap:anywhere;}
+  .item-ref{color:#a3987f;}
+  a.item-src:hover{color:#b03a2e;}
+  .research-meta{font-family:-apple-system,sans-serif; font-size:11px; color:#b03a2e; margin-top:12px;}
+  .research-project{font-size:15px; font-weight:700; margin:4px 0 8px;}
+  .research-details{border-top:1px solid #e4ded0; font-size:14px; line-height:1.75;}
+  .research-row{padding:8px 0; display:grid; grid-template-columns:104px minmax(0,1fr); gap:12px;}
+  .research-row + .research-row{border-top:1px dotted #e4ded0;}
+  .research-row dt{font-family:-apple-system,sans-serif; font-size:12px; font-weight:600; color:#6b6655;}
+  .research-row dd{min-width:0; color:#403a2e;}
+  .research-inference{background:#f7f4ec; padding:10px;}
+  .research-discussions{list-style:none;}
+  .research-discussions li + li{margin-top:8px;}
+  .discussion-meta{font-family:-apple-system,sans-serif; font-size:11px; color:#8a7f66;}
+  .discussion-meta a{color:#8a7f66; text-decoration:underline; overflow-wrap:anywhere;}
+  .foot{margin-top:40px; padding-top:18px; border-top:3px double #16140f;
+    font-family:-apple-system,sans-serif; font-size:11px;
+    letter-spacing:.06em; color:#6b6655; text-align:center; line-height:1.8;}
+  .foot a{color:inherit; text-underline-offset:.16em;}
+  @media(max-width:560px){ .mag{padding:32px 22px 40px;} .mast-title{font-size:32px;} .research-row{grid-template-columns:minmax(0,1fr); gap:3px;} }
+</style>
+</head>
+<body>
+  <main class="mag">
+    <header class="masthead">
+      <div class="mast-row">
+        <span>永续合约与市场基础设施</span><span>第 151 期</span>
+      </div>
+      <h1 class="mast-title">PERP DEX 日报</h1>
+      <div class="mast-sub">2026年12月5日 · 星期六</div>
+    </header>
+    <p class="lead">Bluefin在Sui上的8个永续市场均已下架，主网已列出各合约的下架价，最终提款截止日尚未公布。</p>
+
+
+      <section class="sec sec-perps">
+        <div class="sec-head">
+          <span class="sec-no">01</span>
+          <div>
+            <h2 class="sec-title">永续市场与持仓处置</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">截至12月5日，Bluefin在Sui上的8个永续市场均已下架</h3>
+          <p class="item-b">北京时间12:57，Bluefin主网接口列出的8个永续市场均已下架。比特币和以太坊合约的下架价分别为48,704.20和1,536.45 USDC。按此前公告，停盘后仍留有提款窗口，最终截止日尚未公布。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://api.sui-prod.bluefin.io/v1/exchange/info" target="_blank" rel="noopener" title="Bluefin Pro 主网市场状态与下架价 · 未标发布日期 · 核验 2026-12-05" aria-label="来源 1：Bluefin Pro 主网市场状态与下架价 · 未标发布日期 · 核验 2026-12-05">1</a><a class="source-number" href="https://bluefin-exchange.readme.io/reference/how-to-use-this-guide" target="_blank" rel="noopener" title="Bluefin Pro 官方接口与数字精度说明 · 未标发布日期 · 核验 2026-12-05" aria-label="来源 2：Bluefin Pro 官方接口与数字精度说明 · 未标发布日期 · 核验 2026-12-05">2</a><a class="source-number" href="https://bluefin-exchange.readme.io/reference/getexchangeinfo" target="_blank" rel="noopener" title="Bluefin Pro 市场信息接口说明 · 未标发布日期 · 核验 2026-12-05" aria-label="来源 3：Bluefin Pro 市场信息接口说明 · 未标发布日期 · 核验 2026-12-05">3</a><a class="source-number" href="https://dexly.trade/news/bluefin-perps-shutdown-sui" target="_blank" rel="noopener" title="Dexly Research（独立讨论） · 发布 2026-11-28" aria-label="来源 4：Dexly Research（独立讨论） · 发布 2026-11-28">4</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月4日，trade.xyz公布SNXX合股安排，永续仓位将全部结清</h3>
+          <p class="item-b">闪迪两倍做多ETF将八股合一。北京时间12月8日5时起只允许减仓，美股收盘竞价后，trade.xyz将按ETF的正式收盘价结清SNXX永续仓位，以USDC结算盈亏，同时撤销挂单和止盈止损单。按公告，市场计划在当晚22时30分前恢复，想继续持仓的交易者需重新开仓、设置委托。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://x.com/tradexyz/status/2128690750799900955" target="_blank" rel="noopener" title="trade.xyz官方 · SNXX合股结算公告 · 发布 2026-12-04" aria-label="来源 1：trade.xyz官方 · SNXX合股结算公告 · 发布 2026-12-04">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月3日，Pacifica上线按到期价格判定的永续平仓单</h3>
+          <p class="item-b">Pacifica允许交易者锁定整笔已有永续仓位，设定平仓价并收取权利金。每轮24小时，只在到期时比较标记价格。如果届时满足条件，整仓按目标价平掉，否则仓位保留。期间即使曾触价也不会执行这笔委托，持仓者无法手动减仓，仍可能被强平。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://t.me/PacificaTGA/711" target="_blank" rel="noopener" title="Pacifica官方 · Covered Exit上线公告 · 发布 2026-12-03" aria-label="来源 1：Pacifica官方 · Covered Exit上线公告 · 发布 2026-12-03">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">截至12月4日，Hyperliquid永续单日成交回落，降幅主要来自核心市场</h3>
+          <p class="item-b">按UnderHyper记录的UTC完整交易日，Hyperliquid永续名义成交额从12月3日的303亿美元降至4日的244亿美元。其中，核心市场从244亿降至189亿美元，第三方部署的HIP-3市场从58.4亿降至55.4亿美元。两天的差额主要来自核心市场。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://underhyper.com/data/volume/" target="_blank" rel="noopener" title="UnderHyper按完整UTC交易日汇总的Hyperliquid接口数据 · 发布 2026-12-05 · 核验 2026-12-05" aria-label="来源 1：UnderHyper按完整UTC交易日汇总的Hyperliquid接口数据 · 发布 2026-12-05 · 核验 2026-12-05">1</a><a class="source-number" href="https://usekeel.io/lab/hyperliquid-stats" target="_blank" rel="noopener" title="Keel对12月3日完整UTC日的独立采样 · 发布 2026-12-03 · 核验 2026-12-05" aria-label="来源 2：Keel对12月3日完整UTC日的独立采样 · 发布 2026-12-03 · 核验 2026-12-05">2</a><a class="source-number" href="https://hyperliquid.gitbook.io/hyperliquid-docs/hyperliquid-improvement-proposals-hips/hip-3-builder-deployed-perpetuals" target="_blank" rel="noopener" title="Hyperliquid官方HIP-3合约说明 · 未标发布日期 · 核验 2026-12-05" aria-label="来源 3：Hyperliquid官方HIP-3合约说明 · 未标发布日期 · 核验 2026-12-05">3</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-market-access">
+        <div class="sec-head">
+          <span class="sec-no">02</span>
+          <div>
+            <h2 class="sec-title">交易准入与资金划转</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月3日，法国按交易场所为零售加密永续合约划定两档初始保证金</h3>
+          <p class="item-b">法国金融市场管理局公布修订决定，在法国境内或从法国向零售客户销售、符合差价合约定义或具有同等性质的加密永续合约，若在符合规定的交易场所成交，初始保证金至少为名义价值的10%，其他此类合约为50%。提供方还须落实负余额保护，并限制用于招揽交易的奖励。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.amf-france.org/sites/institutionnel/files/pdf/80585/fr/L%27Autorite_des_marches_financiers_ajuste_sa_mesure_d%27intervention_sur_les_CFD_pour_clarifier_son_application_aux_produits_commercialises_sous_la_denomination_de_contrats_perpetuels_sur_crypto-actifs.pdf" target="_blank" rel="noopener" title="法国金融市场管理局 · 12月3日修订说明 · 发布 2026-12-03" aria-label="来源 1：法国金融市场管理局 · 12月3日修订说明 · 发布 2026-12-03">1</a><a class="source-number" href="https://www.amf-france.org/sites/institutionnel/files/private/2026-12/D%C3%A9cision%20d%27intervention%20sur%20les%20CFD%20du%201er%20ao%C3%BBt%202019%20modifi%C3%A9e%20le%2019%20novembre%202026.pdf" target="_blank" rel="noopener" title="法国金融市场管理局 · 11月19日修订、12月3日公布的正式决定，附录一 · 发布 2026-12-03" aria-label="来源 2：法国金融市场管理局 · 11月19日修订、12月3日公布的正式决定，附录一 · 发布 2026-12-03">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月4日，美国商品期货交易委员会通过预测市场合约的公共利益审查规则</h3>
+          <p class="item-b">美国商品期货交易委员会将先审查事件合约是否涉及战争、博彩等法定活动，再衡量合约能否帮助套期保值、其价格是否提供有用信息等因素。若认定合约有损公共利益，受其监管的平台不得挂牌或清算该合约。规则将于《联邦公报》刊登后60天生效。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.cftc.gov/PressRoom/PressReleases/9334-26" target="_blank" rel="noopener" title="美国商品期货交易委员会第9334-26号公告 · 发布 2026-12-04" aria-label="来源 1：美国商品期货交易委员会第9334-26号公告 · 发布 2026-12-04">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月4日，美国财政部将涉及MEXC的转账禁令推迟至明年1月9日生效</h3>
+          <p class="item-b">美国财政部金融犯罪执法网络将针对MEXC Global的部分资金划转禁令推迟30天，生效日从12月10日改为2027年1月9日。美国金融机构须按新日期执行原令规定的转账限制，其余条款维持原样。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-order-prohibiting-certain-transmittals-funds-involving-mexc-global" target="_blank" rel="noopener" title="美国财政部金融犯罪执法网络修订公告 · 发布 2026-12-04" aria-label="来源 1：美国财政部金融犯罪执法网络修订公告 · 发布 2026-12-04">1</a><a class="source-number" href="https://www.fincen.gov/sites/default/files/100/MEXC-9714-Extension-of-Effective-Date.pdf" target="_blank" rel="noopener" title="FinCEN署长签发的修订令 · 发布 2026-12-04" aria-label="来源 2：FinCEN署长签发的修订令 · 发布 2026-12-04">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月4日，富达提交HYPE基金注册文件，拟在纳斯达克挂牌</h3>
+          <p class="item-b">富达拟通过基金持有Hyperliquid的原生代币HYPE，并把质押收益计入份额表现。管理人可预留代币用于赎回和支付费用，正常情况下最多可质押全部持仓。富达已向美国证交会提交初步招募书，份额须待注册生效后才能发售。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.sec.gov/Archives/edgar/data/2166612/000119312526488243/d158538ds1.htm" target="_blank" rel="noopener" title="富达向美国证交会提交的S-1初步招募书 · 发布 2026-12-04" aria-label="来源 1：富达向美国证交会提交的S-1初步招募书 · 发布 2026-12-04">1</a><a class="source-number" href="https://www.sec.gov/Archives/edgar/data/2166612/000119312526488243/0001193125-26-488243-index.htm" target="_blank" rel="noopener" title="SEC EDGAR申报受理记录 · 发布 2026-12-04" aria-label="来源 2：SEC EDGAR申报受理记录 · 发布 2026-12-04">2</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-ai">
+        <div class="sec-head">
+          <span class="sec-no">03</span>
+          <div>
+            <h2 class="sec-title">AI</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月4日，阿里开放Qwen4多模态模型权重，支持百万Token上下文</h3>
+          <p class="item-b">阿里将Qwen4-35B-A3B权重按Apache 2.0许可开放。开发者可以下载模型，在自己的服务器上处理文本、图片和视频并生成文字，也可以直接调用百炼接口。Hugging Face同步提供多种量化版本和本地运行示例。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://huggingface.co/blog/qwen4" target="_blank" rel="noopener" title="Hugging Face · Qwen4权重发布与部署指南 · 发布 2026-12-04" aria-label="来源 1：Hugging Face · Qwen4权重发布与部署指南 · 发布 2026-12-04">1</a><a class="source-number" href="https://www.alibabacloud.com/help/zh/model-studio/newly-released-models" target="_blank" rel="noopener" title="阿里云百炼 · 12月4日模型上架记录 · 发布 2026-12-04" aria-label="来源 2：阿里云百炼 · 12月4日模型上架记录 · 发布 2026-12-04">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月3日，Scale AI公布律所文档测试，预处理约需220至340次提问回本</h3>
+          <p class="item-b">Scale AI在一组律所文档上先提取可回查原句的事实、建立索引，再让同一个小模型回答问题。200道留出测试题中，GPT-6 Luna完全答对的题数从32升至63。预处理花费约564美元，团队按后续每次提问节省的费用估算，约需220至340次提问才能回本。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://labs.scale.com/papers/build-once-ask-many-how-a-small-model-beat-afrontier-model-at-1of-the-cost" target="_blank" rel="noopener" title="Scale Labs 发布的律所文档预处理实验 · 发布 2026-12-03" aria-label="来源 1：Scale Labs 发布的律所文档预处理实验 · 发布 2026-12-03">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月4日，MiniMax披露M4接口价格和权重开放计划</h3>
+          <p class="item-b">MiniMax公布M4国际API价格，每百万Token输入0.80美元、输出3.10美元，命中缓存的输入为0.05美元。开发者已经可以通过API或MiniMax Code使用模型。公司计划完成内部和第三方安全评估后，在未来几周开放权重。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://ir.minimax.io/news-events/new-releases" target="_blank" rel="noopener" title="MiniMax投资者关系 · 12月4日M4公告索引 · 发布 2026-12-04" aria-label="来源 1：MiniMax投资者关系 · 12月4日M4公告索引 · 发布 2026-12-04">1</a><a class="source-number" href="https://www.minimax.io/blog/m4" target="_blank" rel="noopener" title="MiniMax Research · M4发布说明与国际API价格 · 发布 2026-12-04" aria-label="来源 2：MiniMax Research · M4发布说明与国际API价格 · 发布 2026-12-04">2</a>
+          </div>
+        </article>
+        </div>
+      </section>
+    <footer class="foot"><a href="https://github.com/dorischeyy/perp-daily">Doris 开发与维护</a> · 自动化编发 · 仅供研究参考，不构成投资建议</footer>
+  </main>
+</body>
+</html>
