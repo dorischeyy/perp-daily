@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Perp DEX 日报由 Doris 开发并维护，追踪永续合约交易所、加密市场基础设施与 AI 产品进展。" />
+<title>Perp DEX 日报 · 2026-12-07</title>
+<style>
+  :root{ --ink:#16140f; --paper:#fbfaf6; --muted:#a3987f; }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:#f4f1ea; color:#16140f;
+    font-family:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+    line-height:1.7; padding:48px 16px; -webkit-font-smoothing:antialiased;
+  }
+  .mag{max-width:720px; margin:0 auto; background:#fbfaf6;
+    border:1px solid #e4ded0; padding:56px 56px 64px; }
+
+  .masthead{border-bottom:3px double #16140f; padding-bottom:20px; margin-bottom:8px;}
+  .mast-row{display:flex; justify-content:space-between; align-items:baseline;
+    font-family:-apple-system,sans-serif; font-size:12px;
+    letter-spacing:.08em; color:#6b6655; text-transform:uppercase;}
+  .mast-title{font-size:44px; font-weight:800; letter-spacing:-.01em;
+    margin:14px 0 6px; line-height:1.05;}
+  .mast-sub{font-family:-apple-system,sans-serif; font-size:13px;
+    color:#6b6655; letter-spacing:.03em;}
+
+  .lead{font-size:18px; line-height:1.85; color:#2c2820;
+    padding:28px 0 8px; border-bottom:1px solid #e4ded0; margin-bottom:8px;}
+  .lead::first-letter{font-size:30px; font-weight:700;}
+
+  .threads{margin:22px 0 6px; padding:18px 22px 8px; background:#f7f4ec;
+    border:1px solid #e4ded0; border-left:3px solid #b03a2e; border-radius:6px;}
+  .threads-h{font-family:-apple-system,sans-serif; font-size:11px;
+    letter-spacing:.16em; text-transform:uppercase; color:#b03a2e; font-weight:700; margin-bottom:12px;}
+  .thread{padding:9px 0 11px; border-bottom:1px dotted #ddd6c6;}
+  .thread:last-child{border-bottom:none;}
+  .thread-t{font-size:16px; font-weight:700; color:#16140f; line-height:1.4;}
+  .thread-meta{font-family:-apple-system,sans-serif; font-size:11px;
+    color:#a3987f; letter-spacing:.04em; margin:2px 0 5px;}
+  .thread-u{font-size:14.5px; color:#403a2e; line-height:1.72;}
+  .thread-source{font-family:-apple-system,sans-serif; font-size:11px;
+    color:#a3987f; margin-top:4px;}
+  .thread-src{color:#8a7f66; text-decoration:none;}
+  .thread-src:hover{color:#b03a2e;}
+  .thread-w{font-family:-apple-system,sans-serif; font-size:12px;
+    color:#8a7f66; margin-top:4px;}
+  .thread-w b{color:#6b6655; font-weight:600;}
+
+  .sec{padding:34px 0; border-bottom:1px solid #ece6d8;}
+  .sec:last-child{border-bottom:none; padding-bottom:8px;}
+  .sec-head{display:flex; gap:18px; align-items:flex-start; margin-bottom:18px;}
+  .sec-no{font-family:-apple-system,sans-serif; font-size:13px;
+    font-weight:700; color:#b03a2e; border:1.5px solid #b03a2e; border-radius:50%;
+    width:30px; height:30px; display:flex; align-items:center; justify-content:center;
+    flex:0 0 30px; margin-top:4px;}
+  .sec-title{font-size:27px; font-weight:800; letter-spacing:-.01em; line-height:1.2;}
+  .sec-perpdex .sec-title{color:#b03a2e;}
+  .sec-launchpad .sec-title{color:#1f7a5a;}
+  .item{padding:14px 0 16px; border-bottom:1px dotted #ddd6c6; min-width:0; overflow-wrap:anywhere;}
+  .item:last-child{border-bottom:none;}
+  .item-h{font-size:19px; font-weight:700; line-height:1.45; margin-bottom:6px;}
+  .item-b{font-size:15.5px; color:#403a2e; line-height:1.8;}
+  .item-b + .item-b{margin-top:7px;}
+  .item-b strong{color:#16140f; font-weight:700;}
+  .item-context{margin-top:9px; padding:7px 10px; background:#f7f4ec; border-left:2px solid #b03a2e;
+    color:#6b6655; font-family:-apple-system,sans-serif; font-size:12.5px; line-height:1.65;}
+  .item-context-label{color:#b03a2e; font-weight:700; margin-right:6px;}
+  .item-meta{margin-top:9px; display:flex; align-items:center; flex-wrap:wrap; gap:8px;
+    font-family:-apple-system,sans-serif; font-size:12px; letter-spacing:.03em;}
+  .item-date{color:#b03a2e; font-weight:600; font-variant-numeric:tabular-nums;
+    border:1px solid #e8d6d2; border-radius:3px; padding:1px 6px;}
+  .item-meta.compact-sources{display:inline-flex; flex-wrap:nowrap; gap:8px; max-width:100%;
+    white-space:nowrap; letter-spacing:0; line-height:1.5;}
+  .source-label{color:#a3987f; flex:none;}
+  .source-number{color:#8a7f66; text-decoration:underline; text-underline-offset:2px;
+    min-width:14px; padding:2px 0; text-align:center; flex:none; font-variant-numeric:tabular-nums;}
+  .source-number:hover,.source-number:focus-visible{color:#b03a2e;}
+  .item-src{color:#8a7f66; text-decoration:none; min-width:0; overflow-wrap:anywhere;}
+  .item-ref{color:#a3987f;}
+  a.item-src:hover{color:#b03a2e;}
+  .research-meta{font-family:-apple-system,sans-serif; font-size:11px; color:#b03a2e; margin-top:12px;}
+  .research-project{font-size:15px; font-weight:700; margin:4px 0 8px;}
+  .research-details{border-top:1px solid #e4ded0; font-size:14px; line-height:1.75;}
+  .research-row{padding:8px 0; display:grid; grid-template-columns:104px minmax(0,1fr); gap:12px;}
+  .research-row + .research-row{border-top:1px dotted #e4ded0;}
+  .research-row dt{font-family:-apple-system,sans-serif; font-size:12px; font-weight:600; color:#6b6655;}
+  .research-row dd{min-width:0; color:#403a2e;}
+  .research-inference{background:#f7f4ec; padding:10px;}
+  .research-discussions{list-style:none;}
+  .research-discussions li + li{margin-top:8px;}
+  .discussion-meta{font-family:-apple-system,sans-serif; font-size:11px; color:#8a7f66;}
+  .discussion-meta a{color:#8a7f66; text-decoration:underline; overflow-wrap:anywhere;}
+  .foot{margin-top:40px; padding-top:18px; border-top:3px double #16140f;
+    font-family:-apple-system,sans-serif; font-size:11px;
+    letter-spacing:.06em; color:#6b6655; text-align:center; line-height:1.8;}
+  .foot a{color:inherit; text-underline-offset:.16em;}
+  @media(max-width:560px){ .mag{padding:32px 22px 40px;} .mast-title{font-size:32px;} .research-row{grid-template-columns:minmax(0,1fr); gap:3px;} }
+</style>
+</head>
+<body>
+  <main class="mag">
+    <header class="masthead">
+      <div class="mast-row">
+        <span>永续合约与市场基础设施</span><span>第 152 期</span>
+      </div>
+      <h1 class="mast-title">PERP DEX 日报</h1>
+      <div class="mast-sub">2026年12月7日 · 星期一</div>
+    </header>
+    <p class="lead">Lighter从12月7日起按受邀账户的累计成交额调整优惠。超过1亿美元，受邀人失去手续费折扣，超过10亿美元，邀请人停止从该账户获得返佣。</p>
+
+
+      <section class="sec sec-perps">
+        <div class="sec-head">
+          <span class="sec-no">01</span>
+          <div>
+            <h2 class="sec-title">链上永续交易</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月5日，Lighter公布受邀账户手续费折扣与邀请人返佣的新门槛</h3>
+          <p class="item-b">新规从12月7日起按每名受邀用户自推荐计划启动以来的累计成交额计算。超过1亿美元，该用户不再享受手续费折扣。累计成交超过10亿美元，邀请人才停止从这名用户的交易中获得返佣。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://t.me/lighter_announcements/503" target="_blank" rel="noopener" title="Lighter官方每周更新 · 发布 2026-12-04" aria-label="来源 1：Lighter官方每周更新 · 发布 2026-12-04">1</a><a class="source-number" href="https://telemoon.app/channel/lighter_announcements/posts" target="_blank" rel="noopener" title="Telemoon存档的Lighter公告与原始发布时间 · 发布 2026-12-04" aria-label="来源 2：Telemoon存档的Lighter公告与原始发布时间 · 发布 2026-12-04">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月5日清晨，Hyperliquid一小时内有4.25亿美元仓位被强平</h3>
+          <p class="item-b">北京时间6时至7时，Hyperliquid录得22,030笔强平成交，其中多仓合计4.18亿美元，占该小时强平金额的98%。比特币合约贡献约一半，最大一笔是2,630万美元的比特币多仓。统计按被平掉的仓位名义价值计算。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://blockmetric.io/press/liquidations-2026-12-04-2200utc" target="_blank" rel="noopener" title="Blockmetric Research · 逐笔强平终值 · 发布 2026-12-04" aria-label="来源 1：Blockmetric Research · 逐笔强平终值 · 发布 2026-12-04">1</a><a class="source-number" href="https://bitquery.io/investigations/bitcoin-crash-quantum-warning-liquidations" target="_blank" rel="noopener" title="Bitquery · Gaurav Agarwal 独立链上调查 · 发布 2026-12-04" aria-label="来源 2：Bitquery · Gaurav Agarwal 独立链上调查 · 发布 2026-12-04">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月6日，ATLAS首次进入PerpFinder日度样本，24小时申报成交额为1930万美元</h3>
+          <p class="item-b">北京时间8时10分，PerpFinder的交易场所快照首次收录LayerZero的ATLAS，显示过去24小时申报成交额为1930万美元。前一天同一时点的样本尚未收录ATLAS。该数据合计了平台成交，未按交易入口拆分，也没有披露独立交易人数。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://perpfinder.com/today/2026-12-06" target="_blank" rel="noopener" title="PerpFinder交易场所样本新增记录 · 发布 2026-12-06" aria-label="来源 1：PerpFinder交易场所样本新增记录 · 发布 2026-12-06">1</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-equities">
+        <div class="sec-head">
+          <span class="sec-no">02</span>
+          <div>
+            <h2 class="sec-title">美股夜盘与个股永续</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月7日，纳斯达克首个美股夜盘开市，交易结束时统一撤单</h3>
+          <p class="item-b">北京时间上午10时，纳斯达克开始首个夜盘，交易日记为12月7日。按交易所冬令时安排，夜盘在北京时间16时55分停止撮合，并撤销所有未成交挂单。希望在随后盘前时段继续交易的券商须重新报单。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://api.nasdaq.com/api/market-info" target="_blank" rel="noopener" title="纳斯达克官方市场状态 · 12月7日交易日首场夜盘 · 发布 2026-12-07" aria-label="来源 1：纳斯达克官方市场状态 · 12月7日交易日首场夜盘 · 发布 2026-12-07">1</a><a class="source-number" href="https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-72" target="_blank" rel="noopener" title="纳斯达克交易服务部夜盘撮合及撤单时间表 · 发布 2026-11-20" aria-label="来源 2：纳斯达克交易服务部夜盘撮合及撤单时间表 · 发布 2026-11-20">2</a><a class="source-number" href="https://apnews.com/article/795ecad8f6e3515f40aa5e31b46a5fb4" target="_blank" rel="noopener" title="美联社东京市场报道 · 已开始延长时段交易 · 发布 2026-12-07" aria-label="来源 3：美联社东京市场报道 · 已开始延长时段交易 · 发布 2026-12-07">3</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月4日，Kraken Pro向部分美国客户开放个股永续合约</h3>
+          <p class="item-b">首批客户可做多或做空特斯拉、英伟达等个股，最小仓位相当于0.01股，盈亏以美元结算。持仓过夜需要更高的保证金，周末休市期间仍每八小时计算一次资金费。Kraken计划12月7日扩大至所有符合条件的美国客户。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.payward.com/press-release/kraken-launches-single-stock-perpetual-futures" target="_blank" rel="noopener" title="Payward · Kraken个股永续上线公告 · 发布 2026-12-04" aria-label="来源 1：Payward · Kraken个股永续上线公告 · 发布 2026-12-04">1</a><a class="source-number" href="https://blog.kraken.com/product/promotions/stock-perps-live-on-kraken-pro-trade-with-leverage-even-after-4pm" target="_blank" rel="noopener" title="Kraken · 个股永续交易时段、资金费与保证金规则 · 发布 2026-12-04" aria-label="来源 2：Kraken · 个股永续交易时段、资金费与保证金规则 · 发布 2026-12-04">2</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-capital">
+        <div class="sec-head">
+          <span class="sec-no">03</span>
+          <div>
+            <h2 class="sec-title">清算与资金去向</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月7日，H100披露Deribit仓位被强平，董事会决定缩减主动管理</h3>
+          <p class="item-b">H100称，12月4日至5日夜间，主动管理资金池在Deribit的部分仓位被强制平仓，目前仍有头寸未平。董事会于6日决定缩减该池的主动管理，公司的长期比特币储备未受影响。H100已就强平定价与交易所交涉。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://storage.mfn.se/8fe90f49-05de-4609-8a62-005d5623c2ef/h100-group-ab-reports-loss-in-actively-managed-bitcoin-following-market-dislocation.pdf" target="_blank" rel="noopener" title="H100集团向市场发布的董事会公告 · 发布 2026-12-07" aria-label="来源 1：H100集团向市场发布的董事会公告 · 发布 2026-12-07">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月5日，Aave清算复盘显示，一家做市商接走了询价渠道出售的96%抵押品</h3>
+          <p class="item-b">LlamaRisk追踪了急跌期间以太坊上Aave的清算交易。单笔超过1,000万美元的清算，其抵押品全部卖给做市商。其中一家做市商用链上稳定币接货，把收到的以太币转入交易所。它最大的11笔成交中，有9笔发生在其链上稳定币补足后的五分钟内。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://governance.aave.com/t/market-report-aave-during-the-4-5-december-crash/26674" target="_blank" rel="noopener" title="LlamaRisk在Aave治理论坛发布的市场复盘 · 发布 2026-12-05" aria-label="来源 1：LlamaRisk在Aave治理论坛发布的市场复盘 · 发布 2026-12-05">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月6日，币安公布的一个新冷钱包地址收到3.8万枚比特币</h3>
+          <p class="item-b">币安公布十个新冷钱包地址，计划分批转入比特币。链上记录显示，北京时间22时19分，其中一个地址收到币安转出的3.8万枚比特币。平台说明这是内部资金调拨，用户无需转账，迁移完成后币安将更新储备证明。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://blockmetric.io/radar/87077" target="_blank" rel="noopener" title="Blockmetric比特币区块979022转账记录 · 发布 2026-12-06" aria-label="来源 1：Blockmetric比特币区块979022转账记录 · 发布 2026-12-06">1</a><a class="source-number" href="https://www.binance.com/en-AE/square/post/12-06-2026-binance-will-transfer-btc-to-the-new-cold-wallet-address-in-batches-395827648795033" target="_blank" rel="noopener" title="币安官方公布的十个BTC转入地址 · 发布 2026-12-06" aria-label="来源 2：币安官方公布的十个BTC转入地址 · 发布 2026-12-06">2</a><a class="source-number" href="https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a" target="_blank" rel="noopener" title="币安冷钱包迁移公告 · 发布 2026-12-05" aria-label="来源 3：币安冷钱包迁移公告 · 发布 2026-12-05">3</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-ai">
+        <div class="sec-head">
+          <span class="sec-no">04</span>
+          <div>
+            <h2 class="sec-title">AI</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月5日，Anthropic和OpenAI将自身系统的抗量子加密迁移提前至2027年上半年</h3>
+          <p class="item-b">Anthropic和OpenAI将自身系统迁移到后量子密码标准的目标，从数年后提前到2027年上半年，关键系统计划更早完成。两家公司在测试未发布模型时，分别发现了部分现有加密方法的弱点，随后向美国政府报告。两家公司称，美国国家标准与技术研究院的后量子标准不受影响。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener" title="Anthropic 与 OpenAI 联合声明 · 发布 2026-12-05" aria-label="来源 1：Anthropic 与 OpenAI 联合声明 · 发布 2026-12-05">1</a><a class="source-number" href="https://openai.com/index/joint-statement-recent-advances-cryptography/" target="_blank" rel="noopener" title="OpenAI 刊载的联合声明 · 发布 2026-12-05" aria-label="来源 2：OpenAI 刊载的联合声明 · 发布 2026-12-05">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月7日，Scale公布百项科研任务评测，七款模型中最高单次通过率为24.3%</h3>
+          <p class="item-b">研究团队提供真实实验数据和专业工具，让智能体独立分析，每次最多可用八小时。GPT-6.2 Astra在100项任务上的单次通过率最高，为24.3%，同一测试中GPT-6 Astra为5.7%。七款模型共测试十种配置，仍有31项任务没有任何一次通过。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://labs.scale.com/blog/ai4sci" target="_blank" rel="noopener" title="Scale Labs 科研任务评测报告 · 发布 2026-12-07" aria-label="来源 1：Scale Labs 科研任务评测报告 · 发布 2026-12-07">1</a><a class="source-number" href="https://labs.scale.com/papers/ai4sci" target="_blank" rel="noopener" title="Scale Labs 评测论文 · 发布 2026-12-07" aria-label="来源 2：Scale Labs 评测论文 · 发布 2026-12-07">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月4日，AWS向合资格企业开放托管版智谱GLM 5.4</h3>
+          <p class="item-b">合资格企业现在可以在亚马逊云的Bedrock控制台或通过接口调用智谱GLM 5.4。服务提供美国和全球两种跨区域推理配置，模型支持百万Token上下文和三档推理强度。需要把数据处理限定在特定地区的团队，可先核对所选配置覆盖的地区。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/" target="_blank" rel="noopener" title="AWS 托管模型正式开放公告 · 发布 2026-12-04" aria-label="来源 1：AWS 托管模型正式开放公告 · 发布 2026-12-04">1</a>
+          </div>
+        </article>
+        </div>
+      </section>
+    <footer class="foot"><a href="https://github.com/dorischeyy/perp-daily">Doris 开发与维护</a> · 自动化编发 · 仅供研究参考，不构成投资建议</footer>
+  </main>
+</body>
+</html>

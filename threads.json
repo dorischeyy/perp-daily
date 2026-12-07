@@ -15,7 +15,7 @@
     "watch_for": "Next milestone or event to monitor",
     "log": "[{date, point, url}] Dated developments in chronological order, recording only new information"
   },
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "threads": [
     {
       "id": "prediction-market-federal-rulebook",
@@ -601,6 +601,11 @@
           "date": "2026-12-04",
           "point": "闪迪两倍做多ETF将八股合一。北京时间12月8日5时起只允许减仓，美股收盘竞价后，trade.xyz将按ETF的正式收盘价结清SNXX永续仓位，以USDC结算盈亏，同时撤销挂单和止盈止损单。按公告，市场计划在当晚22时30分前恢复，想继续持仓的交易者需重新开仓、设置委托。",
           "url": "https://x.com/tradexyz/status/2128690750799900955"
+        },
+        {
+          "date": "2026-12-04",
+          "point": "首批客户可做多或做空特斯拉、英伟达等个股，最小仓位相当于0.01股，盈亏以美元结算。持仓过夜需要更高的保证金，周末休市期间仍每八小时计算一次资金费。Kraken计划12月7日扩大至所有符合条件的美国客户。",
+          "url": "https://www.payward.com/press-release/kraken-launches-single-stock-perpetual-futures"
         }
       ]
     },
@@ -1229,9 +1234,9 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-08-25",
-      "last_update": "2026-12-03",
+      "last_update": "2026-12-06",
       "cadence_days": 6,
-      "next_check": "2026-12-06",
+      "next_check": "2026-12-10",
       "thesis": "Venues increasingly share matching, clearing, risk, data and settlement services. ATLAS is designed to let multiple frontends use one engine while retaining customer relationships. The CFTC has also said on-chain architecture does not remove US retail derivatives registration requirements. Licensing obligations follow the parties as well as the technical design.",
       "why_us": "For wallet or broker integrations, verify customer ownership, allocation of risk, incident responsibilities and execution compatibility.",
       "watch_for": "跟踪首批平台逐家开放情况、独立交易人数及同一市场不同时段的盘口深度。",
@@ -1375,6 +1380,16 @@
           "date": "2026-12-03",
           "point": "北京时间7时，LayerZero宣布首批平台已在ATLAS开市。通过Based的公开接口，已能查到比特币永续合约的逐笔成交。Based的交易页面仍要求邀请码。ATLAS为接入平台撮合和结算订单，各家平台分别决定向哪些用户开放。",
           "url": "https://x.com/LayerZero_Core/status/2128263154023186816"
+        },
+        {
+          "date": "2026-12-05",
+          "point": "Spin与LayerZero确认Spin接入ATLAS，用户可以用自然语言向交易代理描述永续策略。两方未公布此入口的独立交易人数。",
+          "url": "https://nitter.cf/LayerZero_Core/status/2128918755715743782"
+        },
+        {
+          "date": "2026-12-06",
+          "point": "北京时间8时10分，PerpFinder的交易场所快照首次收录LayerZero的ATLAS，显示过去24小时申报成交额为1930万美元。前一天同一时点的样本尚未收录ATLAS。该数据合计了平台成交，未按交易入口拆分，也没有披露独立交易人数。",
+          "url": "https://perpfinder.com/today/2026-12-06"
         }
       ]
     },
@@ -1456,12 +1471,12 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-09-18",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-07",
       "cadence_days": 6,
-      "next_check": "2026-12-07",
+      "next_check": "2026-12-10",
       "thesis": "Frontier evaluations now cover training progress, capability thresholds, chat behavior and production oversight as well as task scores. GPT-6.2 Chat reported internal measurements for image understanding, complex instructions, web research and safety. Independent cross-lab and real-task evaluations remain necessary.",
       "why_us": "Agents that can call trading or wallet tools have real permissions. Check separation of test and production, emergency stops, incident disclosure and independent evaluation before deployment.",
-      "watch_for": "查看国家安全系统是否公布可核验的迁移时间表或完成的设备升级。",
+      "watch_for": "跟踪两家实验室的分阶段迁移进度及独立实验室对科研数据分析评测的复现。",
       "log": [
         {
           "date": "2026-09-20",
@@ -1642,6 +1657,16 @@
           "date": "2026-12-02",
           "point": "美国国家安全局敦促国家安全系统的运营方和供应商盘点现有加密依赖，优先升级设备购入后难以更换的固件签名和硬件信任根。美国政府在同日的联合声明中说，AI企业已披露影响部分密码系统的研究结果，目前尚未构成迫在眉睫的广泛威胁。",
           "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        },
+        {
+          "date": "2026-12-05",
+          "point": "Anthropic和OpenAI将自身系统迁移到后量子密码标准的目标，从数年后提前到2027年上半年，关键系统计划更早完成。两家公司在测试未发布模型时，分别发现了部分现有加密方法的弱点，随后向美国政府报告。两家公司称，美国国家标准与技术研究院的后量子标准不受影响。",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "date": "2026-12-07",
+          "point": "研究团队提供真实实验数据和专业工具，让智能体独立分析，每次最多可用八小时。GPT-6.2 Astra在100项任务上的单次通过率最高，为24.3%，同一测试中GPT-6 Astra为5.7%。七款模型共测试十种配置，仍有31项任务没有任何一次通过。",
+          "url": "https://labs.scale.com/blog/ai4sci"
         }
       ]
     },
@@ -1654,7 +1679,7 @@
       "first_seen": "2026-10-21",
       "last_update": "2026-12-01",
       "cadence_days": 3,
-      "next_check": "2026-12-07",
+      "next_check": "2026-12-10",
       "thesis": "Qwen4-Max's production release adds explicit caching, reasoning summaries and multiregion deployment. When the preview retires, its old ID will route to the production model and its discount will end. An unchanged API path can therefore mean different behavior and bills. Compare text agents and video tools on task success, repeated calls and total costs.",
       "why_us": "Use the same real research, support, coding or scheduled-agent tasks to compare completion rates, tool calls, cache hits and full bills. Token prices and vendor benchmarks alone cannot determine the operating budget.",
       "watch_for": "比较Ergo自托管和Bedrock按量托管的实际成本，续查加速模式价格及Grok模型计费。",
@@ -1725,7 +1750,7 @@
       "first_seen": "2026-10-21",
       "last_update": "2026-12-02",
       "cadence_days": 7,
-      "next_check": "2026-12-07",
+      "next_check": "2026-12-08",
       "thesis": "Collateral reuse now extends beyond yield-bearing assets and stock lending to tokenized securities. Binance accepts five bStocks for cross and portfolio margin. These are financial instrument certificates rather than direct shareholdings. Evaluate haircuts, legal rights, liquidation and exit terms together.",
       "why_us": "Separate trading liquidity, margin risk and withdrawal dependencies. A shared order book does not guarantee cross-market margin efficiency, and lending yield does not guarantee immediate withdrawals. These distinctions affect accounts, risk disclosures and exits.",
       "watch_for": "12月7日核对合股前抵押品自动出售，12月8日核对合股及不同策略仓位的处理。",
@@ -1919,16 +1944,21 @@
       "score": 88,
       "cadence_days": 6,
       "first_seen": "2026-11-30",
-      "last_update": "2026-11-30",
-      "next_check": "2026-12-07",
+      "last_update": "2026-12-07",
+      "next_check": "2026-12-10",
       "thesis": "交易和行情连接在下跌期间同时中断，期权策略无法按原定规则对冲。基金管理人已调整场所和仓位约束。",
       "why_us": "使用单一场所对冲的交易者需能在停盘期间取得风险数据并找到替代成交路径。",
-      "watch_for": "核查Deribit是否回应索赔、Hilbert是否重启交易和后续净值披露。",
+      "watch_for": "核对H100最终损益、剩余头寸的处置，以及Deribit是否回应H100定价争议和Hilbert此前的索赔。",
       "log": [
         {
           "date": "2026-11-30",
           "point": "11月20日Deribit交易中断，Hilbert旗下比特币策略基金无法及时调整期权对冲。按基金管理人估算，该策略11月扣费前亏损16.5%，其中约13个百分点来自故障。Hilbert已暂停在该平台交易，免收Basis+投资者11月和12月的管理费，索赔仍待答复。",
           "url": "https://ir.hilbert.group/pressreleases/hilbert-group-update-deribit-outage-hits-one-strategy-all-other-strategies-positive"
+        },
+        {
+          "date": "2026-12-07",
+          "point": "H100称，12月4日至5日夜间，主动管理资金池在Deribit的部分仓位被强制平仓，目前仍有头寸未平。董事会于6日决定缩减该池的主动管理，公司的长期比特币储备未受影响。H100已就强平定价与交易所交涉。",
+          "url": "https://storage.mfn.se/8fe90f49-05de-4609-8a62-005d5623c2ef/h100-group-ab-reports-loss-in-actively-managed-bitcoin-following-market-dislocation.pdf"
         }
       ]
     },
@@ -1940,7 +1970,7 @@
       "status": "active",
       "first_seen": "2026-12-02",
       "last_update": "2026-12-02",
-      "next_check": "2026-12-06",
+      "next_check": "2026-12-10",
       "cadence_days": 3,
       "thesis": "个人助手已能在美国通过钱包代为结账，每笔购买仍需用户确认。",
       "why_us": "授权步骤、卡号可见范围和地域限制决定用户能够把购物流程交给助手的程度。",
@@ -1971,6 +2001,90 @@
           "date": "2026-12-03",
           "point": "法国金融市场管理局公布修订决定，在法国境内或从法国向零售客户销售、符合差价合约定义或具有同等性质的加密永续合约，若在符合规定的交易场所成交，初始保证金至少为名义价值的10%，其他此类合约为50%。提供方还须落实负余额保护，并限制用于招揽交易的奖励。",
           "url": "https://www.amf-france.org/sites/institutionnel/files/pdf/80585/fr/L%27Autorite_des_marches_financiers_ajuste_sa_mesure_d%27intervention_sur_les_CFD_pour_clarifier_son_application_aux_produits_commercialises_sous_la_denomination_de_contrats_perpetuels_sur_crypto-actifs.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lighter-referral-volume-caps",
+      "title": "Lighter按受邀账户成交额停止优惠",
+      "tier": "A",
+      "score": 89,
+      "status": "active",
+      "first_seen": "2026-12-05",
+      "last_update": "2026-12-05",
+      "next_check": "2026-12-13",
+      "cadence_days": 6,
+      "thesis": "同一推荐关系中，交易者付费与邀请人收入分别受累计成交量门槛约束。",
+      "why_us": "推荐人和交易者可分别判断累计成交额对应的费用变化。",
+      "watch_for": "核对门槛跨越后的账单、返佣与后续费率调整。",
+      "log": [
+        {
+          "date": "2026-12-05",
+          "point": "新规从12月7日起按每名受邀用户自推荐计划启动以来的累计成交额计算。超过1亿美元，该用户不再享受手续费折扣。累计成交超过10亿美元，邀请人才停止从这名用户的交易中获得返佣。",
+          "url": "https://t.me/lighter_announcements/503"
+        }
+      ]
+    },
+    {
+      "id": "equity-overnight-session",
+      "title": "美股夜盘与股票永续对冲时段",
+      "tier": "S",
+      "score": 93,
+      "status": "active",
+      "first_seen": "2026-12-07",
+      "last_update": "2026-12-07",
+      "next_check": "2026-12-10",
+      "cadence_days": 3,
+      "thesis": "美股现货夜盘延长公开交易时间，时段结束时仍须撤单并重新申报。",
+      "why_us": "亚洲时段做美股或对冲股票永续仓位时，可以核对标的现货价格和夜盘挂单的有效期。",
+      "watch_for": "核对主流个股夜盘深度与股票永续对冲报价，以及不同券商的挂单接续规则。",
+      "log": [
+        {
+          "date": "2026-12-07",
+          "point": "北京时间上午10时，纳斯达克开始首个夜盘，交易日记为12月7日。按交易所冬令时安排，夜盘在北京时间16时55分停止撮合，并撤销所有未成交挂单。希望在随后盘前时段继续交易的券商须重新报单。",
+          "url": "https://api.nasdaq.com/api/market-info"
+        }
+      ]
+    },
+    {
+      "id": "aave-liquidation-rfq-capacity",
+      "title": "Aave大额清算的询价渠道与稳定币库存",
+      "tier": "A",
+      "score": 86,
+      "status": "active",
+      "first_seen": "2026-12-05",
+      "last_update": "2026-12-05",
+      "next_check": "2026-12-13",
+      "cadence_days": 6,
+      "thesis": "在此次以太坊市场急跌期间，大额清算依赖做市商承接抵押品。",
+      "why_us": "评估大额仓位的清算速度时，需要同时看链上稳定币库存和做市商补充资金所需的时间。",
+      "watch_for": "复核另一次波动中的买方集中度、稳定币补给和实际成交规模。",
+      "log": [
+        {
+          "date": "2026-12-05",
+          "point": "LlamaRisk追踪了急跌期间以太坊上Aave的清算交易。单笔超过1,000万美元的清算，其抵押品全部卖给做市商。其中一家做市商用链上稳定币接货，把收到的以太币转入交易所。它最大的11笔成交中，有9笔发生在其链上稳定币补足后的五分钟内。",
+          "url": "https://governance.aave.com/t/market-report-aave-during-the-4-5-december-crash/26674"
+        }
+      ]
+    },
+    {
+      "id": "exchange-cold-wallet-migration",
+      "title": "交易所冷钱包迁移和储备证明",
+      "tier": "A",
+      "score": 86,
+      "status": "active",
+      "first_seen": "2026-12-06",
+      "last_update": "2026-12-06",
+      "next_check": "2026-12-12",
+      "cadence_days": 6,
+      "thesis": "币安公布迁入地址后已出现可核对的比特币转账，迁移完成情况仍待储备证明。",
+      "why_us": "对照公开的目标地址能区分冷钱包内部资金调拨和用户提币。",
+      "watch_for": "核对完成公告、地址余额及新一期储备证明。",
+      "log": [
+        {
+          "date": "2026-12-06",
+          "point": "币安公布十个新冷钱包地址，计划分批转入比特币。链上记录显示，北京时间22时19分，其中一个地址收到币安转出的3.8万枚比特币。平台说明这是内部资金调拨，用户无需转账，迁移完成后币安将更新储备证明。",
+          "url": "https://blockmetric.io/radar/87077"
         }
       ]
     }
