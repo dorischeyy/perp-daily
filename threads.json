@@ -15,7 +15,7 @@
     "watch_for": "Next milestone or event to monitor",
     "log": "[{date, point, url}] Dated developments in chronological order, recording only new information"
   },
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "threads": [
     {
       "id": "prediction-market-federal-rulebook",
@@ -145,12 +145,12 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-07-09",
-      "last_update": "2026-12-04",
+      "last_update": "2026-12-08",
       "cadence_days": 6,
-      "next_check": "2026-12-08",
+      "next_check": "2026-12-11",
       "thesis": "On-chain TradFi trading now involves regulatory classification, corporate actions, layered leverage and rights to underlying securities. Under temporary SEC relief, OKXICE launched a permissioned AMM for eligible US users with one-to-one securities entitlements. Access, legal rights, execution and the position lifecycle need to be verified together.",
       "why_us": "Compare changes in volume and open interest across FX, equity index and precious metals perpetuals to see whether demand persists after listing.",
-      "watch_for": "核对SNXX重开后的持仓和订单，以及Kalshi是否书面指定个股合约的首个转换到期日。",
+      "watch_for": "核对SNXX合股后首笔成交和新仓位，以及Kalshi个股转换到期通知。",
       "log": [
         {
           "date": "2026-07-09",
@@ -606,6 +606,11 @@
           "date": "2026-12-04",
           "point": "首批客户可做多或做空特斯拉、英伟达等个股，最小仓位相当于0.01股，盈亏以美元结算。持仓过夜需要更高的保证金，周末休市期间仍每八小时计算一次资金费。Kraken计划12月7日扩大至所有符合条件的美国客户。",
           "url": "https://www.payward.com/press-release/kraken-launches-single-stock-perpetual-futures"
+        },
+        {
+          "date": "2026-12-08",
+          "point": "SNXX是追踪闪迪股票两倍日涨跌幅的ETF。为配合基金份额八份合一，trade.xyz按美股收盘竞价结清全部旧仓，盈亏以USDC入账，所有挂单一并撤销。重开的参考价为16.80美元。想继续持仓的交易者需要重新下单。",
+          "url": "https://x.com/tradexyz/status/2130047797525454881"
         }
       ]
     },
@@ -1234,12 +1239,12 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-08-25",
-      "last_update": "2026-12-06",
+      "last_update": "2026-12-07",
       "cadence_days": 6,
-      "next_check": "2026-12-10",
+      "next_check": "2026-12-11",
       "thesis": "Venues increasingly share matching, clearing, risk, data and settlement services. ATLAS is designed to let multiple frontends use one engine while retaining customer relationships. The CFTC has also said on-chain architecture does not remove US retail derivatives registration requirements. Licensing obligations follow the parties as well as the technical design.",
       "why_us": "For wallet or broker integrations, verify customer ownership, allocation of risk, incident responsibilities and execution compatibility.",
-      "watch_for": "跟踪首批平台逐家开放情况、独立交易人数及同一市场不同时段的盘口深度。",
+      "watch_for": "核查Phoenix从PayBox获得的首批公开交易样本，继续检查ATLAS各入口可用性。",
       "log": [
         {
           "date": "2026-08-25",
@@ -1390,6 +1395,11 @@
           "date": "2026-12-06",
           "point": "北京时间8时10分，PerpFinder的交易场所快照首次收录LayerZero的ATLAS，显示过去24小时申报成交额为1930万美元。前一天同一时点的样本尚未收录ATLAS。该数据合计了平台成交，未按交易入口拆分，也没有披露独立交易人数。",
           "url": "https://perpfinder.com/today/2026-12-06"
+        },
+        {
+          "date": "2026-12-07",
+          "point": "合资格用户可在接入PayBox的聊天助手里查询Phoenix行情和持仓，也可请助手拟单。PayBox展示交易明细，用户用通行密钥逐笔批准后才会送单。撮合仍在Phoenix的链上订单簿完成，交易在Solana上结算。",
+          "url": "https://www.moonpay.com/newsroom/moonpay-phoenix-paybox"
         }
       ]
     },
@@ -1471,9 +1481,9 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-09-18",
-      "last_update": "2026-12-07",
+      "last_update": "2026-12-08",
       "cadence_days": 6,
-      "next_check": "2026-12-10",
+      "next_check": "2026-12-11",
       "thesis": "Frontier evaluations now cover training progress, capability thresholds, chat behavior and production oversight as well as task scores. GPT-6.2 Chat reported internal measurements for image understanding, complex instructions, web research and safety. Independent cross-lab and real-task evaluations remain necessary.",
       "why_us": "Agents that can call trading or wallet tools have real permissions. Check separation of test and production, emergency stops, incident disclosure and independent evaluation before deployment.",
       "watch_for": "跟踪两家实验室的分阶段迁移进度及独立实验室对科研数据分析评测的复现。",
@@ -1667,6 +1677,11 @@
           "date": "2026-12-07",
           "point": "研究团队提供真实实验数据和专业工具，让智能体独立分析，每次最多可用八小时。GPT-6.2 Astra在100项任务上的单次通过率最高，为24.3%，同一测试中GPT-6 Astra为5.7%。七款模型共测试十种配置，仍有31项任务没有任何一次通过。",
           "url": "https://labs.scale.com/blog/ai4sci"
+        },
+        {
+          "date": "2026-12-08",
+          "point": "数学家Andrew Sutherland用Lean证明检查器逐个复核了OpenAI与Anthropic研究人员分别给出的证明。两份代码没有共用实现，均通过检查，各自在两台机器上导出的文件也完全一致。两份证明采用的数学表述略有不同，核验记录列出了哪些结论可以互相推出。",
+          "url": "https://math.mit.edu/~drew/exotic4sphere/"
         }
       ]
     },
@@ -1748,12 +1763,12 @@
       "tier": "A",
       "status": "active",
       "first_seen": "2026-10-21",
-      "last_update": "2026-12-02",
+      "last_update": "2026-12-06",
       "cadence_days": 7,
-      "next_check": "2026-12-08",
+      "next_check": "2026-12-14",
       "thesis": "Collateral reuse now extends beyond yield-bearing assets and stock lending to tokenized securities. Binance accepts five bStocks for cross and portfolio margin. These are financial instrument certificates rather than direct shareholdings. Evaluate haircuts, legal rights, liquidation and exit terms together.",
       "why_us": "Separate trading liquidity, margin risk and withdrawal dependencies. A shared order book does not guarantee cross-market margin efficiency, and lending yield does not guarantee immediate withdrawals. These distinctions affect accounts, risk disclosures and exits.",
-      "watch_for": "12月7日核对合股前抵押品自动出售，12月8日核对合股及不同策略仓位的处理。",
+      "watch_for": "核对ICE会员是否已公告接收USDC、折价和托管人，核实SNXXB账户实际结算。",
       "log": [
         {
           "date": "2026-10-23",
@@ -1824,6 +1839,11 @@
           "date": "2026-12-02",
           "point": "闪迪两倍做多ETF将按8份合为1份。北京时间12月7日21时，币安将把全仓及组合保证金账户里的SNXXB抵押品卖成USDT或USDC，现货与资金账户按比例合股。8日8时45分，SNXXUSDT永续策略机器人将停止并平仓。普通持仓在调整后重建，机器人仓位不会恢复。",
           "url": "https://www.binance.com/en/support/announcement/detail/132fa53e22364ae894398952b56e779e"
+        },
+        {
+          "date": "2026-12-06",
+          "point": "按提交美国商品期货交易委员会的方案，会员可为指定合约接收USDC。存入时价值100美元的USDC最多计入98美元保证金，若会员按自身风控算出的金额更低，则取低值。修订处于十天审查期，交易所拟于12月21日实施。",
+          "url": "https://www.cftc.gov/filings/orgrules/rules12062665031.pdf"
         }
       ]
     },
@@ -1868,11 +1888,11 @@
       "title": "财报与表格解析的可复现评测",
       "score": 86,
       "tier": "A",
-      "status": "active",
+      "status": "dormant",
       "first_seen": "2026-11-26",
       "last_update": "2026-11-26",
       "cadence_days": 6,
-      "next_check": "2026-12-08",
+      "next_check": "2026-12-22",
       "thesis": "文档解析团队可以用已知的图表数值和表格结构训练模型，再以真实财报检验错误。",
       "why_us": "研究员从财报抽取数据时，表格错列或数字错读会影响比较。",
       "watch_for": "有人工校对的真实财报评测、按文档类型拆分的错误率。",
@@ -1889,11 +1909,11 @@
       "title": "实时语音翻译的会议延迟",
       "score": 83,
       "tier": "A",
-      "status": "active",
+      "status": "dormant",
       "first_seen": "2026-11-26",
       "last_update": "2026-11-26",
       "cadence_days": 6,
-      "next_check": "2026-12-08",
+      "next_check": "2026-12-22",
       "thesis": "实时语音翻译进入会议和语音接口，模型改进与会议端到端体验需要分别测量。",
       "why_us": "语音产品团队需要估算跨语种客服和会议中用户实际等待的时长。",
       "watch_for": "实际会议的双向延迟、语种覆盖及独立测量。",
@@ -1914,7 +1934,7 @@
       "first_seen": "2026-11-26",
       "last_update": "2026-12-05",
       "cadence_days": 7,
-      "next_check": "2026-12-08",
+      "next_check": "2026-12-12",
       "thesis": "交易场所停盘会终止在该市场平仓的机会。钱包前端停运后，底层协议若继续运行，持仓者仍可能通过原地址管理仓位。",
       "why_us": "交易者需要知道哪里还能管理仓位、最迟何时能成交，以及保证金何时能提取。",
       "watch_for": "核对Bluefin最终提款日期及用户结算记录，跟踪Okto停服后存量仓位的管理入口。",
@@ -1969,8 +1989,8 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-12-02",
-      "last_update": "2026-12-02",
-      "next_check": "2026-12-10",
+      "last_update": "2026-12-07",
+      "next_check": "2026-12-11",
       "cadence_days": 3,
       "thesis": "个人助手已能在美国通过钱包代为结账，每笔购买仍需用户确认。",
       "why_us": "授权步骤、卡号可见范围和地域限制决定用户能够把购物流程交给助手的程度。",
@@ -1980,6 +2000,11 @@
           "date": "2026-12-02",
           "point": "OpenAI把可持续跟进任务的个人助手dots开放给全球ChatGPT Plus用户。美国的Plus和Pro用户还可让助手通过ChatGPT Wallet结账。每笔购买都要由用户审核批准，助手和商家都看不到用户的实际银行卡信息。",
           "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+        },
+        {
+          "date": "2026-12-07",
+          "point": "欧盟年满18岁的用户可以在手机或网页启用Muse，也可在WhatsApp里交代任务。用户选择允许访问的应用，助手随后能查找商品或准备邮件，购买和发信前会再次请求批准。用户可以查看操作记录，基础服务免费，更高用量另有订阅。",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
         }
       ]
     },
@@ -2085,6 +2110,69 @@
           "date": "2026-12-06",
           "point": "币安公布十个新冷钱包地址，计划分批转入比特币。链上记录显示，北京时间22时19分，其中一个地址收到币安转出的3.8万枚比特币。平台说明这是内部资金调拨，用户无需转账，迁移完成后币安将更新储备证明。",
           "url": "https://blockmetric.io/radar/87077"
+        }
+      ]
+    },
+    {
+      "id": "agent-team-task-handoff",
+      "title": "团队接手智能体任务后的权限与计费",
+      "score": 89,
+      "tier": "A",
+      "status": "active",
+      "first_seen": "2026-12-07",
+      "last_update": "2026-12-07",
+      "next_check": "2026-12-14",
+      "cadence_days": 6,
+      "thesis": "接手运行中的任务会改变后续操作人、审批人和用量的归属。",
+      "why_us": "企业需要对应每次操作的身份、仓库权限和账单。",
+      "watch_for": "接手遇到权限差异、成员离组或审批未完成时的实际处理。",
+      "log": [
+        {
+          "date": "2026-12-07",
+          "point": "开启团队跟进后，同一Cursor团队里有仓库权限的成员可在Slack或Teams的原对话接手运行中的任务。智能体使用团队服务账户运行，后续操作按接手人的权限执行，审批请求、代码提交署名和用量账单也归接手人。",
+          "url": "https://cursor.com/changelog/multiplayer-slack"
+        }
+      ]
+    },
+    {
+      "id": "aave-borrow-rate-limits",
+      "title": "Aave按资产限制连续借款速度",
+      "score": 85,
+      "tier": "A",
+      "status": "active",
+      "first_seen": "2026-12-08",
+      "last_update": "2026-12-08",
+      "next_check": "2026-12-14",
+      "cadence_days": 6,
+      "thesis": "每种资产有独立的借款余额和自动补充间隔。",
+      "why_us": "大额借款即使低于总上限也可能需要分笔。",
+      "watch_for": "各资产开始触及上限后的实际借款量与等待时间。",
+      "log": [
+        {
+          "date": "2026-12-08",
+          "point": "USDC、WETH等六种资产各有一笔可立即借出的额度。大额借款若超出剩余额度，借款人可以先借一部分，等其他人还款或系统补足额度后再借。同一种资产连续两次自动补充额度至少间隔30分钟。",
+          "url": "https://gliese.io/contracts/arbitrum/0x89644ca1bb8064760312ae4f03ea41b05da3637c"
+        }
+      ]
+    },
+    {
+      "id": "issuer-native-cross-chain-transfers",
+      "title": "发行人销毁和重铸代币的跨链转账",
+      "score": 84,
+      "tier": "A",
+      "status": "active",
+      "first_seen": "2026-12-07",
+      "last_update": "2026-12-07",
+      "next_check": "2026-12-14",
+      "cadence_days": 6,
+      "thesis": "网页版跨链转账在原链先销毁，经核验后才在目标链铸造。",
+      "why_us": "交易者需要估算扣费后的到账额并了解无法完成时的资金状态。",
+      "watch_for": "公开的到账时长、费用与未完成转账的处置。",
+      "log": [
+        {
+          "date": "2026-12-07",
+          "point": "用户可在PATH网页选择目标链和收款地址，在原链签名销毁代币。Paxos核实后在目标链铸造同一种代币，从到账金额扣除代垫的目标链网络费。原链销毁后无法撤销，收款地址填错可能无法到账或获退款。",
+          "url": "https://www.paxos.com/blog/introducing-path-native-cross-chain-transfers-for-paxos-assets"
         }
       ]
     }
