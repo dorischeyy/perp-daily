@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Perp DEX 日报由 Doris 开发并维护，追踪永续合约交易所、加密市场基础设施与 AI 产品进展。" />
+<title>Perp DEX 日报 · 2026-12-09</title>
+<style>
+  :root{ --ink:#16140f; --paper:#fbfaf6; --muted:#a3987f; }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:#f4f1ea; color:#16140f;
+    font-family:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+    line-height:1.7; padding:48px 16px; -webkit-font-smoothing:antialiased;
+  }
+  .mag{max-width:720px; margin:0 auto; background:#fbfaf6;
+    border:1px solid #e4ded0; padding:56px 56px 64px; }
+
+  .masthead{border-bottom:3px double #16140f; padding-bottom:20px; margin-bottom:8px;}
+  .mast-row{display:flex; justify-content:space-between; align-items:baseline;
+    font-family:-apple-system,sans-serif; font-size:12px;
+    letter-spacing:.08em; color:#6b6655; text-transform:uppercase;}
+  .mast-title{font-size:44px; font-weight:800; letter-spacing:-.01em;
+    margin:14px 0 6px; line-height:1.05;}
+  .mast-sub{font-family:-apple-system,sans-serif; font-size:13px;
+    color:#6b6655; letter-spacing:.03em;}
+
+  .lead{font-size:18px; line-height:1.85; color:#2c2820;
+    padding:28px 0 8px; border-bottom:1px solid #e4ded0; margin-bottom:8px;}
+  .lead::first-letter{font-size:30px; font-weight:700;}
+
+  .threads{margin:22px 0 6px; padding:18px 22px 8px; background:#f7f4ec;
+    border:1px solid #e4ded0; border-left:3px solid #b03a2e; border-radius:6px;}
+  .threads-h{font-family:-apple-system,sans-serif; font-size:11px;
+    letter-spacing:.16em; text-transform:uppercase; color:#b03a2e; font-weight:700; margin-bottom:12px;}
+  .thread{padding:9px 0 11px; border-bottom:1px dotted #ddd6c6;}
+  .thread:last-child{border-bottom:none;}
+  .thread-t{font-size:16px; font-weight:700; color:#16140f; line-height:1.4;}
+  .thread-meta{font-family:-apple-system,sans-serif; font-size:11px;
+    color:#a3987f; letter-spacing:.04em; margin:2px 0 5px;}
+  .thread-u{font-size:14.5px; color:#403a2e; line-height:1.72;}
+  .thread-source{font-family:-apple-system,sans-serif; font-size:11px;
+    color:#a3987f; margin-top:4px;}
+  .thread-src{color:#8a7f66; text-decoration:none;}
+  .thread-src:hover{color:#b03a2e;}
+  .thread-w{font-family:-apple-system,sans-serif; font-size:12px;
+    color:#8a7f66; margin-top:4px;}
+  .thread-w b{color:#6b6655; font-weight:600;}
+
+  .sec{padding:34px 0; border-bottom:1px solid #ece6d8;}
+  .sec:last-child{border-bottom:none; padding-bottom:8px;}
+  .sec-head{display:flex; gap:18px; align-items:flex-start; margin-bottom:18px;}
+  .sec-no{font-family:-apple-system,sans-serif; font-size:13px;
+    font-weight:700; color:#b03a2e; border:1.5px solid #b03a2e; border-radius:50%;
+    width:30px; height:30px; display:flex; align-items:center; justify-content:center;
+    flex:0 0 30px; margin-top:4px;}
+  .sec-title{font-size:27px; font-weight:800; letter-spacing:-.01em; line-height:1.2;}
+  .sec-perpdex .sec-title{color:#b03a2e;}
+  .sec-launchpad .sec-title{color:#1f7a5a;}
+  .item{padding:14px 0 16px; border-bottom:1px dotted #ddd6c6; min-width:0; overflow-wrap:anywhere;}
+  .item:last-child{border-bottom:none;}
+  .item-h{font-size:19px; font-weight:700; line-height:1.45; margin-bottom:6px;}
+  .item-b{font-size:15.5px; color:#403a2e; line-height:1.8;}
+  .item-b + .item-b{margin-top:7px;}
+  .item-b strong{color:#16140f; font-weight:700;}
+  .item-context{margin-top:9px; padding:7px 10px; background:#f7f4ec; border-left:2px solid #b03a2e;
+    color:#6b6655; font-family:-apple-system,sans-serif; font-size:12.5px; line-height:1.65;}
+  .item-context-label{color:#b03a2e; font-weight:700; margin-right:6px;}
+  .item-meta{margin-top:9px; display:flex; align-items:center; flex-wrap:wrap; gap:8px;
+    font-family:-apple-system,sans-serif; font-size:12px; letter-spacing:.03em;}
+  .item-date{color:#b03a2e; font-weight:600; font-variant-numeric:tabular-nums;
+    border:1px solid #e8d6d2; border-radius:3px; padding:1px 6px;}
+  .item-meta.compact-sources{display:inline-flex; flex-wrap:nowrap; gap:8px; max-width:100%;
+    white-space:nowrap; letter-spacing:0; line-height:1.5;}
+  .source-label{color:#a3987f; flex:none;}
+  .source-number{color:#8a7f66; text-decoration:underline; text-underline-offset:2px;
+    min-width:14px; padding:2px 0; text-align:center; flex:none; font-variant-numeric:tabular-nums;}
+  .source-number:hover,.source-number:focus-visible{color:#b03a2e;}
+  .item-src{color:#8a7f66; text-decoration:none; min-width:0; overflow-wrap:anywhere;}
+  .item-ref{color:#a3987f;}
+  a.item-src:hover{color:#b03a2e;}
+  .research-meta{font-family:-apple-system,sans-serif; font-size:11px; color:#b03a2e; margin-top:12px;}
+  .research-project{font-size:15px; font-weight:700; margin:4px 0 8px;}
+  .research-details{border-top:1px solid #e4ded0; font-size:14px; line-height:1.75;}
+  .research-row{padding:8px 0; display:grid; grid-template-columns:104px minmax(0,1fr); gap:12px;}
+  .research-row + .research-row{border-top:1px dotted #e4ded0;}
+  .research-row dt{font-family:-apple-system,sans-serif; font-size:12px; font-weight:600; color:#6b6655;}
+  .research-row dd{min-width:0; color:#403a2e;}
+  .research-inference{background:#f7f4ec; padding:10px;}
+  .research-discussions{list-style:none;}
+  .research-discussions li + li{margin-top:8px;}
+  .discussion-meta{font-family:-apple-system,sans-serif; font-size:11px; color:#8a7f66;}
+  .discussion-meta a{color:#8a7f66; text-decoration:underline; overflow-wrap:anywhere;}
+  .foot{margin-top:40px; padding-top:18px; border-top:3px double #16140f;
+    font-family:-apple-system,sans-serif; font-size:11px;
+    letter-spacing:.06em; color:#6b6655; text-align:center; line-height:1.8;}
+  .foot a{color:inherit; text-underline-offset:.16em;}
+  @media(max-width:560px){ .mag{padding:32px 22px 40px;} .mast-title{font-size:32px;} .research-row{grid-template-columns:minmax(0,1fr); gap:3px;} }
+</style>
+</head>
+<body>
+  <main class="mag">
+    <header class="masthead">
+      <div class="mast-row">
+        <span>永续合约与市场基础设施</span><span>第 154 期</span>
+      </div>
+      <h1 class="mast-title">PERP DEX 日报</h1>
+      <div class="mast-sub">2026年12月9日 · 星期三</div>
+    </header>
+    <p class="lead">Arcus将合资格股票代币和WETH的初始借款比例从50%提高到75%。借款额度充足时，价值1万美元的抵押品最多可借7500美元等值的USDG，用作永续保证金。</p>
+
+
+      <section class="sec sec-perps">
+        <div class="sec-head">
+          <span class="sec-no">01</span>
+          <div>
+            <h2 class="sec-title">永续交易与持仓</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月9日凌晨，Arcus确认多资产抵押可借到抵押品价值的75%</h3>
+          <p class="item-b">在借款额度允许的情况下，价值1万美元的合资格股票代币或WETH，原来最多可借5000美元等值的USDG用于永续合约保证金，现在可借7500美元。触发抵押品清算的借款价值比从60%升至85%，出售抵押品时收取的费用从1%降至0.5%。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://arcus.xyz/blog/multi-asset-collateral-now-lets-you-borrow-more-on-arcus" target="_blank" rel="noopener" title="Arcus · 多资产抵押借款与清算参数 · 发布 2026-12-08 · 核验 2026-12-09" aria-label="来源 1：Arcus · 多资产抵押借款与清算参数 · 发布 2026-12-08 · 核验 2026-12-09">1</a><a class="source-number" href="https://x.com/arcus_xyz/status/2130395087750266985" target="_blank" rel="noopener" title="Arcus · 12月8日20:12 UTC更新的公告 · 发布 2026-12-08 · 核验 2026-12-09" aria-label="来源 2：Arcus · 12月8日20:12 UTC更新的公告 · 发布 2026-12-08 · 核验 2026-12-09">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月7日，Aster将ApolloX剩余余额和未平仓合约的迁移推迟到12月中旬</h3>
+          <p class="item-b">Aster原定从11月30日起用一周把ApolloX用户的剩余余额和未平仓合约迁入新平台，现因技术复杂度高于预期延后。仍有资金或持仓的老用户无需手动转账或重新开仓，平台尚未公布迁移完成的具体日期。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://x.com/Aster_DEX/status/2129909065522585715" target="_blank" rel="noopener" title="Aster 公布ApolloX迁移延期 · 发布 2026-12-07 · 核验 2026-12-09" aria-label="来源 1：Aster 公布ApolloX迁移延期 · 发布 2026-12-07 · 核验 2026-12-09">1</a><a class="source-number" href="https://x.com/Aster_DEX/status/2126330479611920583" target="_blank" rel="noopener" title="Aster 原定迁移时段和操作要求 · 发布 2026-11-27 · 核验 2026-12-09" aria-label="来源 2：Aster 原定迁移时段和操作要求 · 发布 2026-11-27 · 核验 2026-12-09">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月8日，Pacifica限价单可以设定到期时间，未成交部分自动撤销</h3>
+          <p class="item-b">交易者下限价单时可选择GTT，填写到期时间后确认。订单在这段时间内可以按限价或更优价格成交。如果只成交了一部分，到期时系统会撤掉余量，已经成交的部分保留，用户无需守着盘口手动撤单。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://x.com/pacifica_fi/status/2130269049783496800" target="_blank" rel="noopener" title="Pacifica · 限时有效订单上线公告 · 发布 2026-12-08 · 核验 2026-12-09" aria-label="来源 1：Pacifica · 限时有效订单上线公告 · 发布 2026-12-08 · 核验 2026-12-09">1</a><a class="source-number" href="https://www.sotwe.com/pacifica_fi" target="_blank" rel="noopener" title="Pacifica · 设置到期时间及剩余数量的处理 · 发布 2026-12-08 · 核验 2026-12-09" aria-label="来源 2：Pacifica · 设置到期时间及剩余数量的处理 · 发布 2026-12-08 · 核验 2026-12-09">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月8日凌晨，Arcus开启真实世界资产永续交易赛，两张榜单都要求吃单满10万美元</h3>
+          <p class="item-b">活动截至北京时间12月22日7时59分。合资格交易者按已实现盈亏排前十或按吃单成交额排前五，可分得总计2万美元的USDG奖励和2万积分。两榜同时入围只领较高一份，加密资产永续和股票代币现货成交均不计入。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://arcus.xyz/blog/real-world-rewards-rwa-trading-competition" target="_blank" rel="noopener" title="Arcus · 交易赛资格、排名与奖金规则 · 发布 2026-12-07 · 核验 2026-12-09" aria-label="来源 1：Arcus · 交易赛资格、排名与奖金规则 · 发布 2026-12-07 · 核验 2026-12-09">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">截至12月9日早晨，Hyperliquid上135个第三方永续市场的未平仓名义金额较月初减少8.8%</h3>
+          <p class="item-b">Perpys对比12月1日和9日早晨均有记录的135个市场，按标记价格折算的未平仓合约价值从43.4亿降至39.5亿美元。97个股票市场合计减少约2.6亿美元，约占总降幅的三分之二。股价变动也会改变这项指标，仅凭降幅无法算出交易者撤走了多少资金。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://perpys.com/reports/2026-12/" target="_blank" rel="noopener" title="Perpys 月度数据，135个相同市场的两次观察 · 发布 2026-12-08 · 核验 2026-12-09" aria-label="来源 1：Perpys 月度数据，135个相同市场的两次观察 · 发布 2026-12-08 · 核验 2026-12-09">1</a><a class="source-number" href="https://hyperliquid.gitbook.io/hyperliquid-docs/hyperliquid-improvement-proposals-hips/hip-3-builder-deployed-perpetuals" target="_blank" rel="noopener" title="Hyperliquid 第三方永续合约规则 · 未标发布日期 · 核验 2026-12-09" aria-label="来源 2：Hyperliquid 第三方永续合约规则 · 未标发布日期 · 核验 2026-12-09">2</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-vaults">
+        <div class="sec-head">
+          <span class="sec-no">02</span>
+          <div>
+            <h2 class="sec-title">金库提款</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月9日早晨，Fluid的USDC收益金库一度仅有0.47 USDC可即时提取</h3>
+          <p class="item-b">北京时间7时27分，The Defiant记录到金库总资产约2950万美元，所有存款人合计可即时提取0.47 USDC。部分存款已用于抵押借款。创始人称，团队将视提款需求，在接下来数天至数周内逐步解除仓位，腾出可供赎回的资金。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://thedefiant.io/news/defi/fluid-s-usdc-lite-vault-runs-short-of-withdrawal-funds" target="_blank" rel="noopener" title="The Defiant 对 Fluid 提款界面的定时观察及创始人回复 · 发布 2026-12-08" aria-label="来源 1：The Defiant 对 Fluid 提款界面的定时观察及创始人回复 · 发布 2026-12-08">1</a><a class="source-number" href="https://fluid.io/blog/protocol-protocol-fluid-lite-usd-fixed-rate-stablecoin-yield" target="_blank" rel="noopener" title="Fluid 官方收益金库与赎回说明 · 发布 2026-07-07" aria-label="来源 2：Fluid 官方收益金库与赎回说明 · 发布 2026-07-07">2</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-clearing">
+        <div class="sec-head">
+          <span class="sec-no">03</span>
+          <div>
+            <h2 class="sec-title">跨场所清算与监管</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月8日，ClearToken公布跨交易场所的永续合约清算计划，预计明年二季度启动</h3>
+          <p class="item-b">英格兰银行已于12月4日批准ClearToken担任中央对手方。按公司计划，实盘启动后，会员在多个场所成交的仓位可相互抵销，只需对清算所履行净额义务。清算所将全天计算风险并追缴保证金，目前仍在接洽首批会员。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://cleartoken.io/news/press-releases/bank-of-england-authorises-cleartoken-ccp-the-first-new-uk-clearing-house-since-2014/" target="_blank" rel="noopener" title="ClearToken关于CT Clear服务范围与启动时间的公告 · 发布 2026-12-08" aria-label="来源 1：ClearToken关于CT Clear服务范围与启动时间的公告 · 发布 2026-12-08">1</a><a class="source-number" href="https://www.bankofengland.co.uk/-/media/boe/files/financial-stability/financial-market-infrastructure-supervision/cleartoken-ccp-authorised-services-and-activities.pdf" target="_blank" rel="noopener" title="英格兰银行公布的ClearToken授权日期与产品范围 · 发布 2026-12-04" aria-label="来源 2：英格兰银行公布的ClearToken授权日期与产品范围 · 发布 2026-12-04">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月8日，美国证交会提议允许券商在同一实体内托管证券和非证券类加密资产</h3>
+          <p class="item-b">按提案，同一家注册券商可以保管传统证券、代币化证券和非证券类加密资产，但须为客户涉及非证券类加密资产的资金单列准备金。这类资产仍不受美国《证券投资者保护法》保障。提案将在《联邦公报》刊登后征求意见60天。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets" target="_blank" rel="noopener" title="美国证券交易委员会第2026-126号提案公告 · 发布 2026-12-08" aria-label="来源 1：美国证券交易委员会第2026-126号提案公告 · 发布 2026-12-08">1</a><a class="source-number" href="https://www.sec.gov/newsroom/speeches-statements/atkins-120826-statement-proposed-amendments-broker-dealer-financial-responsibility-rules-applied-crypto-assets" target="_blank" rel="noopener" title="美国证交会主席Paul Atkins关于客户资金准备金和保护范围的说明 · 发布 2026-12-08" aria-label="来源 2：美国证交会主席Paul Atkins关于客户资金准备金和保护范围的说明 · 发布 2026-12-08">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月8日，美国《联邦公报》公开预测市场审查终规预览件，排定次日刊登</h3>
+          <p class="item-b">公示稿写明，终规将在正式刊登60天后生效。届时，美国商品期货交易委员会可逐项评估涉及法定活动的合约。例如，对仅以单个球员受伤结算的合约，委员会认为医学信息难以公开核验，较可能认定其违背公共利益。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://public-inspection.federalregister.gov/2026-25000.pdf" target="_blank" rel="noopener" title="美国《联邦公报》预测市场公共利益审查终规公示稿，第1页及末页 · 发布 2026-12-08" aria-label="来源 1：美国《联邦公报》预测市场公共利益审查终规公示稿，第1页及末页 · 发布 2026-12-08">1</a><a class="source-number" href="https://www.federalregister.gov/public-inspection/2026-25000/prediction-markets-public-interest-determinations" target="_blank" rel="noopener" title="美国《联邦公报》2026-25000号文件刊登预告 · 发布 2026-12-08" aria-label="来源 2：美国《联邦公报》2026-25000号文件刊登预告 · 发布 2026-12-08">2</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-ai">
+        <div class="sec-head">
+          <span class="sec-no">04</span>
+          <div>
+            <h2 class="sec-title">AI</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月8日，Anthropic更新Claude使用政策，三款模型开始限制特定密码学研究</h3>
+          <p class="item-b">新规适用于所有客户，包括已通过网络安全验证的客户。Anthropic禁止用Claude研究破解广泛使用的加密技术的新方法，已在Opus 5.5、Fable 5.2和Mythos 5.2启用相应限制。开发者仍可用Claude为应用添加加密功能、修复已有实现中的缺陷。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://claude.com/changelog/cyber-safeguards-cryptanalysis" target="_blank" rel="noopener" title="Anthropic 使用政策与产品更新公告 · 发布 2026-12-08" aria-label="来源 1：Anthropic 使用政策与产品更新公告 · 发布 2026-12-08">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月9日凌晨，谷歌开始推出Nano Banana 3，支持将单张图片拆成可编辑图层</h3>
+          <p class="item-b">设计师可以把一张平面图拆成背景、物体和文字，单独替换海报标题、移动商品或导出透明底素材，再继续调整其他部分。开发者可通过付费Gemini API使用新功能。谷歌也开始向Gemini应用和Figma Weave等工具推送，各入口提供的编辑功能有所不同。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener" title="Google 模型发布公告 · 发布 2026-12-08" aria-label="来源 1：Google 模型发布公告 · 发布 2026-12-08">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月7日，Claude Code随机试验公布结果，获得账号的社科研究者多启动14%的实证项目</h3>
+          <p class="item-b">研究团队从尚未使用编程智能体的定量社科研究者中，随机选出400人，提供两个月Claude Code使用权。六个月后，这组人比对照组多启动14%的实证项目，提交或公开的论文数尚未出现显著差异。免费期过后，两组付费订阅Claude Max的比例分别为31%和14%。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.anthropic.com/research/social-science-rct" target="_blank" rel="noopener" title="Anthropic 与学术合作者的随机试验结果 · 发布 2026-12-07" aria-label="来源 1：Anthropic 与学术合作者的随机试验结果 · 发布 2026-12-07">1</a><a class="source-number" href="https://www.anthropic.com/research/working-papers/2026-03" target="_blank" rel="noopener" title="研究团队工作论文 · 发布 2026-12-07 · 核验 2026-12-09" aria-label="来源 2：研究团队工作论文 · 发布 2026-12-07 · 核验 2026-12-09">2</a>
+          </div>
+        </article>
+        </div>
+      </section>
+    <footer class="foot"><a href="https://github.com/dorischeyy/perp-daily">Doris 开发与维护</a> · 自动化编发 · 仅供研究参考，不构成投资建议</footer>
+  </main>
+</body>
+</html>

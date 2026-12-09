@@ -15,7 +15,7 @@
     "watch_for": "Next milestone or event to monitor",
     "log": "[{date, point, url}] Dated developments in chronological order, recording only new information"
   },
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "threads": [
     {
       "id": "prediction-market-federal-rulebook",
@@ -24,12 +24,12 @@
       "tier": "A",
       "status": "active",
       "first_seen": "2026-07-24",
-      "last_update": "2026-12-04",
+      "last_update": "2026-12-08",
       "cadence_days": 7,
-      "next_check": "2026-12-09",
+      "next_check": "2026-12-10",
       "thesis": "美国已公布事件合约的分期报送义务，并通过对涉及法定活动的合约进行公共利益审查的终规。报送和挂牌资格适用各自的程序。",
       "why_us": "Eligibility and settlement depend on the underlying event. Compare reference data, exceptional events, dispute resolution and jurisdiction separately when evaluating event contracts alongside perpetuals.",
-      "watch_for": "核对终规刊登日期、首项公共利益审查决定及报送指引。",
+      "watch_for": "核对正式刊登文本、生效日期，以及首项逐合约决定和报送操作指引。",
       "log": [
         {
           "date": "2026-07-24",
@@ -135,6 +135,11 @@
           "date": "2026-12-04",
           "point": "美国商品期货交易委员会将先审查事件合约是否涉及战争、博彩等法定活动，再衡量合约能否帮助套期保值、其价格是否提供有用信息等因素。若认定合约有损公共利益，受其监管的平台不得挂牌或清算该合约。规则将于《联邦公报》刊登后60天生效。",
           "url": "https://www.cftc.gov/PressRoom/PressReleases/9334-26"
+        },
+        {
+          "date": "2026-12-08",
+          "point": "公示稿写明，终规将在正式刊登60天后生效。届时，美国商品期货交易委员会可逐项评估涉及法定活动的合约。例如，对仅以单个球员受伤结算的合约，委员会认为医学信息难以公开核验，较可能认定其违背公共利益。",
+          "url": "https://public-inspection.federalregister.gov/2026-25000.pdf"
         }
       ]
     },
@@ -1682,6 +1687,11 @@
           "date": "2026-12-08",
           "point": "数学家Andrew Sutherland用Lean证明检查器逐个复核了OpenAI与Anthropic研究人员分别给出的证明。两份代码没有共用实现，均通过检查，各自在两台机器上导出的文件也完全一致。两份证明采用的数学表述略有不同，核验记录列出了哪些结论可以互相推出。",
           "url": "https://math.mit.edu/~drew/exotic4sphere/"
+        },
+        {
+          "date": "2026-12-08",
+          "point": "新规适用于所有客户，包括已通过网络安全验证的客户。Anthropic禁止用Claude研究破解广泛使用的加密技术的新方法，已在Opus 5.5、Fable 5.2和Mythos 5.2启用相应限制。开发者仍可用Claude为应用添加加密功能、修复已有实现中的缺陷。",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
         }
       ]
     },
@@ -1763,7 +1773,7 @@
       "tier": "A",
       "status": "active",
       "first_seen": "2026-10-21",
-      "last_update": "2026-12-06",
+      "last_update": "2026-12-09",
       "cadence_days": 7,
       "next_check": "2026-12-14",
       "thesis": "Collateral reuse now extends beyond yield-bearing assets and stock lending to tokenized securities. Binance accepts five bStocks for cross and portfolio margin. These are financial instrument certificates rather than direct shareholdings. Evaluate haircuts, legal rights, liquidation and exit terms together.",
@@ -1844,6 +1854,11 @@
           "date": "2026-12-06",
           "point": "按提交美国商品期货交易委员会的方案，会员可为指定合约接收USDC。存入时价值100美元的USDC最多计入98美元保证金，若会员按自身风控算出的金额更低，则取低值。修订处于十天审查期，交易所拟于12月21日实施。",
           "url": "https://www.cftc.gov/filings/orgrules/rules12062665031.pdf"
+        },
+        {
+          "date": "2026-12-09",
+          "point": "在借款额度允许的情况下，价值1万美元的合资格股票代币或WETH，原来最多可借5000美元等值的USDG用于永续合约保证金，现在可借7500美元。触发抵押品清算的借款价值比从60%升至85%，出售抵押品时收取的费用从1%降至0.5%。",
+          "url": "https://arcus.xyz/blog/multi-asset-collateral-now-lets-you-borrow-more-on-arcus"
         }
       ]
     },
@@ -1932,12 +1947,12 @@
       "score": 93,
       "tier": "S",
       "first_seen": "2026-11-26",
-      "last_update": "2026-12-05",
+      "last_update": "2026-12-07",
       "cadence_days": 7,
       "next_check": "2026-12-12",
       "thesis": "交易场所停盘会终止在该市场平仓的机会。钱包前端停运后，底层协议若继续运行，持仓者仍可能通过原地址管理仓位。",
       "why_us": "交易者需要知道哪里还能管理仓位、最迟何时能成交，以及保证金何时能提取。",
-      "watch_for": "核对Bluefin最终提款日期及用户结算记录，跟踪Okto停服后存量仓位的管理入口。",
+      "watch_for": "核对ApolloX剩余仓位与余额迁移的完成回执，以及Bluefin最终提款期限和Okto停运安排。",
       "log": [
         {
           "date": "2026-11-26",
@@ -1953,6 +1968,11 @@
           "date": "2026-12-05",
           "point": "北京时间12:57，Bluefin主网接口列出的8个永续市场均已下架。比特币和以太坊合约的下架价分别为48,704.20和1,536.45 USDC。按此前公告，停盘后仍留有提款窗口，最终截止日尚未公布。",
           "url": "https://api.sui-prod.bluefin.io/v1/exchange/info"
+        },
+        {
+          "date": "2026-12-07",
+          "point": "Aster原定从11月30日起用一周把ApolloX用户的剩余余额和未平仓合约迁入新平台，现因技术复杂度高于预期延后。仍有资金或持仓的老用户无需手动转账或重新开仓，平台尚未公布迁移完成的具体日期。",
+          "url": "https://x.com/Aster_DEX/status/2129909065522585715"
         }
       ]
     },
@@ -2173,6 +2193,90 @@
           "date": "2026-12-07",
           "point": "用户可在PATH网页选择目标链和收款地址，在原链签名销毁代币。Paxos核实后在目标链铸造同一种代币，从到账金额扣除代垫的目标链网络费。原链销毁后无法撤销，收款地址填错可能无法到账或获退款。",
           "url": "https://www.paxos.com/blog/introducing-path-native-cross-chain-transfers-for-paxos-assets"
+        }
+      ]
+    },
+    {
+      "id": "cross-venue-central-clearing",
+      "title": "加密永续合约的跨场所中央清算",
+      "score": 88,
+      "tier": "A",
+      "status": "active",
+      "first_seen": "2026-12-08",
+      "last_update": "2026-12-08",
+      "next_check": "2026-12-16",
+      "cadence_days": 7,
+      "thesis": "英国清算机构公布了跨场所轧差与全天追保的投产计划。",
+      "why_us": "机构可据此评估夜间追加保证金的安排，并核对自己的交易场所是否接入。",
+      "watch_for": "核实首批会员及交易场所名单、首笔正式清算与保证金计算窗口。",
+      "log": [
+        {
+          "date": "2026-12-08",
+          "point": "英格兰银行已于12月4日批准ClearToken担任中央对手方。按公司计划，实盘启动后，会员在多个场所成交的仓位可相互抵销，只需对清算所履行净额义务。清算所将全天计算风险并追缴保证金，目前仍在接洽首批会员。",
+          "url": "https://cleartoken.io/news/press-releases/bank-of-england-authorises-cleartoken-ccp-the-first-new-uk-clearing-house-since-2014/"
+        }
+      ]
+    },
+    {
+      "id": "fluid-lite-withdrawal-liquidity",
+      "title": "Fluid收益金库的即时可赎回资金",
+      "score": 90,
+      "tier": "S",
+      "status": "active",
+      "first_seen": "2026-12-09",
+      "last_update": "2026-12-09",
+      "next_check": "2026-12-11",
+      "cadence_days": 7,
+      "thesis": "策略资产需要解除仓位后才能补充赎回所需的USDC。",
+      "why_us": "存款人需要查看即时可提款额，才能估计能否按计划把资金转到交易账户。",
+      "watch_for": "核查有时间戳的即时余额、实际兑付记录及解除仓位进度。",
+      "log": [
+        {
+          "date": "2026-12-09",
+          "point": "北京时间7时27分，The Defiant记录到金库总资产约2950万美元，所有存款人合计可即时提取0.47 USDC。部分存款已用于抵押借款。创始人称，团队将视提款需求，在接下来数天至数周内逐步解除仓位，腾出可供赎回的资金。",
+          "url": "https://thedefiant.io/news/defi/fluid-s-usdc-lite-vault-runs-short-of-withdrawal-funds"
+        }
+      ]
+    },
+    {
+      "id": "broker-custody-and-reserves",
+      "title": "美国券商保管加密资产的准备金与客户保护",
+      "score": 87,
+      "tier": "A",
+      "status": "active",
+      "first_seen": "2026-12-08",
+      "last_update": "2026-12-08",
+      "next_check": "2026-12-16",
+      "cadence_days": 7,
+      "thesis": "美国证交会对券商准备金与混合托管提出新规。",
+      "why_us": "客户可以据此区分券商保管义务与券商倒闭时不同资产享有的法定保护。",
+      "watch_for": "跟踪意见征集起止日及最终文本对不同托管资产的适用范围。",
+      "log": [
+        {
+          "date": "2026-12-08",
+          "point": "按提案，同一家注册券商可以保管传统证券、代币化证券和非证券类加密资产，但须为客户涉及非证券类加密资产的资金单列准备金。这类资产仍不受美国《证券投资者保护法》保障。提案将在《联邦公报》刊登后征求意见60天。",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
+        }
+      ]
+    },
+    {
+      "id": "research-agent-adoption",
+      "title": "科研团队采用编程智能体后的产出",
+      "score": 87,
+      "tier": "A",
+      "status": "active",
+      "first_seen": "2026-12-07",
+      "last_update": "2026-12-07",
+      "next_check": "2026-12-16",
+      "cadence_days": 7,
+      "thesis": "随机试验分开观察分配账号、持续订阅、启动项目与完成论文的结果。",
+      "why_us": "评估编程智能体采购时，可分别跟踪使用率、启动的项目数和最终交付量。",
+      "watch_for": "复查更长观察期的论文提交量，以及独立研究组复现。",
+      "log": [
+        {
+          "date": "2026-12-07",
+          "point": "研究团队从尚未使用编程智能体的定量社科研究者中，随机选出400人，提供两个月Claude Code使用权。六个月后，这组人比对照组多启动14%的实证项目，提交或公开的论文数尚未出现显著差异。免费期过后，两组付费订阅Claude Max的比例分别为31%和14%。",
+          "url": "https://www.anthropic.com/research/social-science-rct"
         }
       ]
     }
