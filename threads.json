@@ -15,7 +15,7 @@
     "watch_for": "Next milestone or event to monitor",
     "log": "[{date, point, url}] Dated developments in chronological order, recording only new information"
   },
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "threads": [
     {
       "id": "prediction-market-federal-rulebook",
@@ -24,12 +24,12 @@
       "tier": "A",
       "status": "active",
       "first_seen": "2026-07-24",
-      "last_update": "2026-12-08",
+      "last_update": "2026-12-09",
       "cadence_days": 7,
-      "next_check": "2026-12-10",
+      "next_check": "2026-12-17",
       "thesis": "美国已公布事件合约的分期报送义务，并通过对涉及法定活动的合约进行公共利益审查的终规。报送和挂牌资格适用各自的程序。",
       "why_us": "Eligibility and settlement depend on the underlying event. Compare reference data, exceptional events, dispute resolution and jurisdiction separately when evaluating event contracts alongside perpetuals.",
-      "watch_for": "核对正式刊登文本、生效日期，以及首项逐合约决定和报送操作指引。",
+      "watch_for": "复查正式生效前的实施指引及首项逐合约审查。",
       "log": [
         {
           "date": "2026-07-24",
@@ -140,6 +140,11 @@
           "date": "2026-12-08",
           "point": "公示稿写明，终规将在正式刊登60天后生效。届时，美国商品期货交易委员会可逐项评估涉及法定活动的合约。例如，对仅以单个球员受伤结算的合约，委员会认为医学信息难以公开核验，较可能认定其违背公共利益。",
           "url": "https://public-inspection.federalregister.gov/2026-25000.pdf"
+        },
+        {
+          "date": "2026-12-09",
+          "point": "这项终规将于2027年2月8日生效。美国商品期货交易委员会可书面决定对涉及特定法定活动的事件合约启动90天公共利益审查，并可要求平台在审查期间暂停相关交易。延长审查期须由平台提出请求或同意。",
+          "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations"
         }
       ]
     },
@@ -150,12 +155,12 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-07-09",
-      "last_update": "2026-12-08",
+      "last_update": "2026-12-09",
       "cadence_days": 6,
       "next_check": "2026-12-11",
       "thesis": "On-chain TradFi trading now involves regulatory classification, corporate actions, layered leverage and rights to underlying securities. Under temporary SEC relief, OKXICE launched a permissioned AMM for eligible US users with one-to-one securities entitlements. Access, legal rights, execution and the position lifecycle need to be verified together.",
       "why_us": "Compare changes in volume and open interest across FX, equity index and precious metals perpetuals to see whether demand persists after listing.",
-      "watch_for": "核对SNXX合股后首笔成交和新仓位，以及Kalshi个股转换到期通知。",
+      "watch_for": "核查OKX八个链上永续的首笔实盘与费率，追踪Kalshi股息修订的首次适用通知。",
       "log": [
         {
           "date": "2026-07-09",
@@ -616,6 +621,16 @@
           "date": "2026-12-08",
           "point": "SNXX是追踪闪迪股票两倍日涨跌幅的ETF。为配合基金份额八份合一，trade.xyz按美股收盘竞价结清全部旧仓，盈亏以USDC入账，所有挂单一并撤销。重开的参考价为16.80美元。想继续持仓的交易者需要重新下单。",
           "url": "https://x.com/tradexyz/status/2130047797525454881"
+        },
+        {
+          "date": "2026-12-08",
+          "point": "Kalshi计划12月22日调整普通现金股息的处理方式。现行合约通过资金费率反映股息。按拟议规则，若每股派息0.25美元，一张对应100股的多头合约会在除息前最后交易日记入25美元现金，同时因结算价下调支付25美元变动保证金，两项抵销。",
+          "url": "https://www.cftc.gov/filings/orgrules/rules12082666038.pdf"
+        },
+        {
+          "date": "2026-12-09",
+          "point": "符合资格的用户可用原有OKX账户开通自托管账户。转入USDC按一比一换成保证金币种USDⓢ，USDT和USDG按实时汇率折算，每笔转入或转出上限为10万USDⓢ。首批八个合约覆盖个股、股指和白银，同一VIP等级的交易手续费为OKX中心化永续标准费率的两成。",
+          "url": "https://www.okx.com/en-br/help/okx-launches-exchange-os-onchain-perps-public-beta-with-live-trading"
         }
       ]
     },
@@ -1244,12 +1259,12 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-08-25",
-      "last_update": "2026-12-07",
+      "last_update": "2026-12-09",
       "cadence_days": 6,
-      "next_check": "2026-12-11",
+      "next_check": "2026-12-14",
       "thesis": "Venues increasingly share matching, clearing, risk, data and settlement services. ATLAS is designed to let multiple frontends use one engine while retaining customer relationships. The CFTC has also said on-chain architecture does not remove US retail derivatives registration requirements. Licensing obligations follow the parties as well as the technical design.",
       "why_us": "For wallet or broker integrations, verify customer ownership, allocation of risk, incident responsibilities and execution compatibility.",
-      "watch_for": "核查Phoenix从PayBox获得的首批公开交易样本，继续检查ATLAS各入口可用性。",
+      "watch_for": "核查Robinhood不同保证金档位的实际可用性、Match-Trader合作方的订单路由及首批经纪商。",
       "log": [
         {
           "date": "2026-08-25",
@@ -1405,6 +1420,16 @@
           "date": "2026-12-07",
           "point": "合资格用户可在接入PayBox的聊天助手里查询Phoenix行情和持仓，也可请助手拟单。PayBox展示交易明细，用户用通行密钥逐笔批准后才会送单。撮合仍在Phoenix的链上订单簿完成，交易在Solana上结算。",
           "url": "https://www.moonpay.com/newsroom/moonpay-phoenix-paybox"
+        },
+        {
+          "date": "2026-12-08",
+          "point": "使用Match-Trader的经纪商可在原有差价合约业务旁增设永续交易，自营交易公司也可用它考核交易员。系统采用Hyperliquid报价，每小时结算资金费，终端显示费率和倒计时。技术商收取固定月费，公告未披露客户订单的实际成交场所。",
+          "url": "https://match-trader.com/match-trader-introduces-perpetuals-a-white-label-solution-for-brokers-and-prop-firms/"
+        },
+        {
+          "date": "2026-12-09",
+          "point": "用户在Robinhood衍生品账户下单，订单送往受斯洛文尼亚监管的关联公司Bitstamp，在其境外订单簿撮合，周末也可交易。以比特币合约为例，名义仓位的首100万美元最高可用10倍杠杆，超出部分按下一档的比例计算所需保证金。",
+          "url": "https://x.com/RobinhoodApp/status/2130354322508496957"
         }
       ]
     },
@@ -1702,12 +1727,12 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-10-21",
-      "last_update": "2026-12-01",
+      "last_update": "2026-12-08",
       "cadence_days": 3,
-      "next_check": "2026-12-10",
+      "next_check": "2026-12-16",
       "thesis": "Qwen4-Max's production release adds explicit caching, reasoning summaries and multiregion deployment. When the preview retires, its old ID will route to the production model and its discount will end. An unchanged API path can therefore mean different behavior and bills. Compare text agents and video tools on task success, repeated calls and total costs.",
       "why_us": "Use the same real research, support, coding or scheduled-agent tasks to compare completion rates, tool calls, cache hits and full bills. Token prices and vendor benchmarks alone cannot determine the operating budget.",
-      "watch_for": "比较Ergo自托管和Bedrock按量托管的实际成本，续查加速模式价格及Grok模型计费。",
+      "watch_for": "核对Meta免费期结束后的实际账单、缓存命中与新输入的分别计费，并对照相同任务的自托管成本。",
       "log": [
         {
           "date": "2026-10-19",
@@ -1763,6 +1788,11 @@
           "date": "2026-12-01",
           "point": "开发者可下载 Ergo，在自己的服务器上运行或用内部数据微调，也可以直接在亚马逊云的 Bedrock 上调用。标准模式每百万输入词元收费1美元，每百万输出词元收费3美元。面向需要更快回复的用户，加速模式已开放限量预览，价格待公布。",
           "url": "https://www.aboutamazon.com/amazon-ergo"
+        },
+        {
+          "date": "2026-12-08",
+          "point": "Muse Ember 1.1已接入Meta模型接口，美西时间12月15日23:59前可免费试用。常规费率按每百万词元计，新输入0.07美元、输出0.35美元，均较上一版低30%。重复读取缓存输入为0.002美元，价格减半，长提示词也按同一单价计费。",
+          "url": "https://research.meta.ai/blog/muse-ember-1-1"
         }
       ]
     },
@@ -1773,7 +1803,7 @@
       "tier": "A",
       "status": "active",
       "first_seen": "2026-10-21",
-      "last_update": "2026-12-09",
+      "last_update": "2026-12-10",
       "cadence_days": 7,
       "next_check": "2026-12-14",
       "thesis": "Collateral reuse now extends beyond yield-bearing assets and stock lending to tokenized securities. Binance accepts five bStocks for cross and portfolio margin. These are financial instrument certificates rather than direct shareholdings. Evaluate haircuts, legal rights, liquidation and exit terms together.",
@@ -1859,6 +1889,11 @@
           "date": "2026-12-09",
           "point": "在借款额度允许的情况下，价值1万美元的合资格股票代币或WETH，原来最多可借5000美元等值的USDG用于永续合约保证金，现在可借7500美元。触发抵押品清算的借款价值比从60%升至85%，出售抵押品时收取的费用从1%降至0.5%。",
           "url": "https://arcus.xyz/blog/multi-asset-collateral-now-lets-you-borrow-more-on-arcus"
+        },
+        {
+          "date": "2026-12-10",
+          "point": "Phoenix允许用户将JitoSOL存入账户，作为永续仓位的保证金。JitoSOL代表已质押的SOL，质押奖励会增加每枚凭证可兑回的SOL数量，抵押期间仍能积累收益。Phoenix称，这是平台接入的首种自带收益的抵押品。",
+          "url": "https://x.com/PhoenixTrade/status/2130731518968668350"
         }
       ]
     },
@@ -1947,12 +1982,12 @@
       "score": 93,
       "tier": "S",
       "first_seen": "2026-11-26",
-      "last_update": "2026-12-07",
+      "last_update": "2026-12-09",
       "cadence_days": 7,
-      "next_check": "2026-12-12",
+      "next_check": "2026-12-11",
       "thesis": "交易场所停盘会终止在该市场平仓的机会。钱包前端停运后，底层协议若继续运行，持仓者仍可能通过原地址管理仓位。",
       "why_us": "交易者需要知道哪里还能管理仓位、最迟何时能成交，以及保证金何时能提取。",
-      "watch_for": "核对ApolloX剩余仓位与余额迁移的完成回执，以及Bluefin最终提款期限和Okto停运安排。",
+      "watch_for": "核查Polymarket下架结算价及余额，兼查ApolloX剩余账户迁移。",
       "log": [
         {
           "date": "2026-11-26",
@@ -1973,6 +2008,11 @@
           "date": "2026-12-07",
           "point": "Aster原定从11月30日起用一周把ApolloX用户的剩余余额和未平仓合约迁入新平台，现因技术复杂度高于预期延后。仍有资金或持仓的老用户无需手动转账或重新开仓，平台尚未公布迁移完成的具体日期。",
           "url": "https://x.com/Aster_DEX/status/2129909065522585715"
+        },
+        {
+          "date": "2026-12-09",
+          "point": "北京时间12月11日凌晨1点，ADA、LTC、STRC等15个市场将下架。持仓者可在截止前自行平仓，届时剩余仓位由平台自动平掉。受影响市场中，6个市场的每日做市奖励预算各为325美元，另3个各为100美元。这9个池届时一并停止计分。",
+          "url": "https://x.com/Poly_Perps/status/2130658655833845845"
         }
       ]
     },
@@ -1985,7 +2025,7 @@
       "cadence_days": 6,
       "first_seen": "2026-11-30",
       "last_update": "2026-12-07",
-      "next_check": "2026-12-10",
+      "next_check": "2026-12-14",
       "thesis": "交易和行情连接在下跌期间同时中断，期权策略无法按原定规则对冲。基金管理人已调整场所和仓位约束。",
       "why_us": "使用单一场所对冲的交易者需能在停盘期间取得风险数据并找到替代成交路径。",
       "watch_for": "核对H100最终损益、剩余头寸的处置，以及Deribit是否回应H100定价争议和Hilbert此前的索赔。",
@@ -2077,17 +2117,22 @@
       "score": 93,
       "status": "active",
       "first_seen": "2026-12-07",
-      "last_update": "2026-12-07",
-      "next_check": "2026-12-10",
+      "last_update": "2026-12-08",
+      "next_check": "2026-12-15",
       "cadence_days": 3,
       "thesis": "美股现货夜盘延长公开交易时间，时段结束时仍须撤单并重新申报。",
       "why_us": "亚洲时段做美股或对冲股票永续仓位时，可以核对标的现货价格和夜盘挂单的有效期。",
-      "watch_for": "核对主流个股夜盘深度与股票永续对冲报价，以及不同券商的挂单接续规则。",
+      "watch_for": "核对个股价差的多日序列，以及股票永续与现货的同分钟可成交价。",
       "log": [
         {
           "date": "2026-12-07",
           "point": "北京时间上午10时，纳斯达克开始首个夜盘，交易日记为12月7日。按交易所冬令时安排，夜盘在北京时间16时55分停止撮合，并撤销所有未成交挂单。希望在随后盘前时段继续交易的券商须重新报单。",
           "url": "https://api.nasdaq.com/api/market-info"
+        },
+        {
+          "date": "2026-12-08",
+          "point": "据高盛电子交易团队统计，美股延长交易后的首个夜盘成交约94亿美元，较此前五个夜盘均值高106%。标普500成分股的买卖价差为36.5个基点，此前五天常规时段为5.3个基点。用现货对冲股票永续仓位时，夜间下单仍要核对具体股票的报价。",
+          "url": "https://www.benzinga.com/markets/equities/26/12/63946976/nvidia-soxl-dominate-9-4-billion-overnight-debut-as-us-stock-volume-surges-106-on-night-1-of-23x5-trading-goldman-sachs"
         }
       ]
     },
@@ -2140,17 +2185,22 @@
       "tier": "A",
       "status": "active",
       "first_seen": "2026-12-07",
-      "last_update": "2026-12-07",
-      "next_check": "2026-12-14",
+      "last_update": "2026-12-08",
+      "next_check": "2026-12-15",
       "cadence_days": 6,
       "thesis": "接手运行中的任务会改变后续操作人、审批人和用量的归属。",
       "why_us": "企业需要对应每次操作的身份、仓库权限和账单。",
-      "watch_for": "接手遇到权限差异、成员离组或审批未完成时的实际处理。",
+      "watch_for": "核查Claude两种测试入口的实际发证、撤权及审计记录。",
       "log": [
         {
           "date": "2026-12-07",
           "point": "开启团队跟进后，同一Cursor团队里有仓库权限的成员可在Slack或Teams的原对话接手运行中的任务。智能体使用团队服务账户运行，后续操作按接手人的权限执行，审批请求、代码提交署名和用量账单也归接手人。",
           "url": "https://cursor.com/changelog/multiplayer-slack"
+        },
+        {
+          "date": "2026-12-08",
+          "point": "平台为每个智能体签发独立的短期凭证。企业可以限定它能访问哪些系统，追踪每次请求。管理员撤销一个智能体的权限时，其他智能体仍可工作。这项功能已在Claude Tag公开测试，使用Claude Managed Agents的团队需申请测试资格。",
+          "url": "https://claude.com/resources/articles/workload-authorization-grant"
         }
       ]
     },

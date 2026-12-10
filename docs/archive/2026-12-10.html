@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Perp DEX 日报由 Doris 开发并维护，追踪永续合约交易所、加密市场基础设施与 AI 产品进展。" />
+<title>Perp DEX 日报 · 2026-12-10</title>
+<style>
+  :root{ --ink:#16140f; --paper:#fbfaf6; --muted:#a3987f; }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:#f4f1ea; color:#16140f;
+    font-family:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+    line-height:1.7; padding:48px 16px; -webkit-font-smoothing:antialiased;
+  }
+  .mag{max-width:720px; margin:0 auto; background:#fbfaf6;
+    border:1px solid #e4ded0; padding:56px 56px 64px; }
+
+  .masthead{border-bottom:3px double #16140f; padding-bottom:20px; margin-bottom:8px;}
+  .mast-row{display:flex; justify-content:space-between; align-items:baseline;
+    font-family:-apple-system,sans-serif; font-size:12px;
+    letter-spacing:.08em; color:#6b6655; text-transform:uppercase;}
+  .mast-title{font-size:44px; font-weight:800; letter-spacing:-.01em;
+    margin:14px 0 6px; line-height:1.05;}
+  .mast-sub{font-family:-apple-system,sans-serif; font-size:13px;
+    color:#6b6655; letter-spacing:.03em;}
+
+  .lead{font-size:18px; line-height:1.85; color:#2c2820;
+    padding:28px 0 8px; border-bottom:1px solid #e4ded0; margin-bottom:8px;}
+  .lead::first-letter{font-size:30px; font-weight:700;}
+
+  .threads{margin:22px 0 6px; padding:18px 22px 8px; background:#f7f4ec;
+    border:1px solid #e4ded0; border-left:3px solid #b03a2e; border-radius:6px;}
+  .threads-h{font-family:-apple-system,sans-serif; font-size:11px;
+    letter-spacing:.16em; text-transform:uppercase; color:#b03a2e; font-weight:700; margin-bottom:12px;}
+  .thread{padding:9px 0 11px; border-bottom:1px dotted #ddd6c6;}
+  .thread:last-child{border-bottom:none;}
+  .thread-t{font-size:16px; font-weight:700; color:#16140f; line-height:1.4;}
+  .thread-meta{font-family:-apple-system,sans-serif; font-size:11px;
+    color:#a3987f; letter-spacing:.04em; margin:2px 0 5px;}
+  .thread-u{font-size:14.5px; color:#403a2e; line-height:1.72;}
+  .thread-source{font-family:-apple-system,sans-serif; font-size:11px;
+    color:#a3987f; margin-top:4px;}
+  .thread-src{color:#8a7f66; text-decoration:none;}
+  .thread-src:hover{color:#b03a2e;}
+  .thread-w{font-family:-apple-system,sans-serif; font-size:12px;
+    color:#8a7f66; margin-top:4px;}
+  .thread-w b{color:#6b6655; font-weight:600;}
+
+  .sec{padding:34px 0; border-bottom:1px solid #ece6d8;}
+  .sec:last-child{border-bottom:none; padding-bottom:8px;}
+  .sec-head{display:flex; gap:18px; align-items:flex-start; margin-bottom:18px;}
+  .sec-no{font-family:-apple-system,sans-serif; font-size:13px;
+    font-weight:700; color:#b03a2e; border:1.5px solid #b03a2e; border-radius:50%;
+    width:30px; height:30px; display:flex; align-items:center; justify-content:center;
+    flex:0 0 30px; margin-top:4px;}
+  .sec-title{font-size:27px; font-weight:800; letter-spacing:-.01em; line-height:1.2;}
+  .sec-perpdex .sec-title{color:#b03a2e;}
+  .sec-launchpad .sec-title{color:#1f7a5a;}
+  .item{padding:14px 0 16px; border-bottom:1px dotted #ddd6c6; min-width:0; overflow-wrap:anywhere;}
+  .item:last-child{border-bottom:none;}
+  .item-h{font-size:19px; font-weight:700; line-height:1.45; margin-bottom:6px;}
+  .item-b{font-size:15.5px; color:#403a2e; line-height:1.8;}
+  .item-b + .item-b{margin-top:7px;}
+  .item-b strong{color:#16140f; font-weight:700;}
+  .item-context{margin-top:9px; padding:7px 10px; background:#f7f4ec; border-left:2px solid #b03a2e;
+    color:#6b6655; font-family:-apple-system,sans-serif; font-size:12.5px; line-height:1.65;}
+  .item-context-label{color:#b03a2e; font-weight:700; margin-right:6px;}
+  .item-meta{margin-top:9px; display:flex; align-items:center; flex-wrap:wrap; gap:8px;
+    font-family:-apple-system,sans-serif; font-size:12px; letter-spacing:.03em;}
+  .item-date{color:#b03a2e; font-weight:600; font-variant-numeric:tabular-nums;
+    border:1px solid #e8d6d2; border-radius:3px; padding:1px 6px;}
+  .item-meta.compact-sources{display:inline-flex; flex-wrap:nowrap; gap:8px; max-width:100%;
+    white-space:nowrap; letter-spacing:0; line-height:1.5;}
+  .source-label{color:#a3987f; flex:none;}
+  .source-number{color:#8a7f66; text-decoration:underline; text-underline-offset:2px;
+    min-width:14px; padding:2px 0; text-align:center; flex:none; font-variant-numeric:tabular-nums;}
+  .source-number:hover,.source-number:focus-visible{color:#b03a2e;}
+  .item-src{color:#8a7f66; text-decoration:none; min-width:0; overflow-wrap:anywhere;}
+  .item-ref{color:#a3987f;}
+  a.item-src:hover{color:#b03a2e;}
+  .research-meta{font-family:-apple-system,sans-serif; font-size:11px; color:#b03a2e; margin-top:12px;}
+  .research-project{font-size:15px; font-weight:700; margin:4px 0 8px;}
+  .research-details{border-top:1px solid #e4ded0; font-size:14px; line-height:1.75;}
+  .research-row{padding:8px 0; display:grid; grid-template-columns:104px minmax(0,1fr); gap:12px;}
+  .research-row + .research-row{border-top:1px dotted #e4ded0;}
+  .research-row dt{font-family:-apple-system,sans-serif; font-size:12px; font-weight:600; color:#6b6655;}
+  .research-row dd{min-width:0; color:#403a2e;}
+  .research-inference{background:#f7f4ec; padding:10px;}
+  .research-discussions{list-style:none;}
+  .research-discussions li + li{margin-top:8px;}
+  .discussion-meta{font-family:-apple-system,sans-serif; font-size:11px; color:#8a7f66;}
+  .discussion-meta a{color:#8a7f66; text-decoration:underline; overflow-wrap:anywhere;}
+  .foot{margin-top:40px; padding-top:18px; border-top:3px double #16140f;
+    font-family:-apple-system,sans-serif; font-size:11px;
+    letter-spacing:.06em; color:#6b6655; text-align:center; line-height:1.8;}
+  .foot a{color:inherit; text-underline-offset:.16em;}
+  @media(max-width:560px){ .mag{padding:32px 22px 40px;} .mast-title{font-size:32px;} .research-row{grid-template-columns:minmax(0,1fr); gap:3px;} }
+</style>
+</head>
+<body>
+  <main class="mag">
+    <header class="masthead">
+      <div class="mast-row">
+        <span>永续合约与市场基础设施</span><span>第 155 期</span>
+      </div>
+      <h1 class="mast-title">PERP DEX 日报</h1>
+      <div class="mast-sub">2026年12月10日 · 星期四</div>
+    </header>
+    <p class="lead">OKX已开放链上永续账户划转，首批八个合约定于北京时间12月10日15时开盘。公测沿用用户现有VIP等级，交易手续费为OKX同级中心化永续标准费率的两成。</p>
+
+
+      <section class="sec sec-perps">
+        <div class="sec-head">
+          <span class="sec-no">01</span>
+          <div>
+            <h2 class="sec-title">永续交易与持仓</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月9日，OKX开放链上永续账户划转，首批八个合约定于次日开盘</h3>
+          <p class="item-b">符合资格的用户可用原有OKX账户开通自托管账户。转入USDC按一比一换成保证金币种USDⓢ，USDT和USDG按实时汇率折算，每笔转入或转出上限为10万USDⓢ。首批八个合约覆盖个股、股指和白银，同一VIP等级的交易手续费为OKX中心化永续标准费率的两成。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.okx.com/en-br/help/okx-launches-exchange-os-onchain-perps-public-beta-with-live-trading" target="_blank" rel="noopener" title="OKX Exchange OS 团队 · 实盘公测公告 · 发布 2026-12-09 · 核验 2026-12-10" aria-label="来源 1：OKX Exchange OS 团队 · 实盘公测公告 · 发布 2026-12-09 · 核验 2026-12-10">1</a><a class="source-number" href="https://www.okx.com/en-gb/help/exchange-os-trade-interface-terms-of-service" target="_blank" rel="noopener" title="OKX · Exchange OS交易界面服务条款与参与资格 · 发布 2026-12-08 · 核验 2026-12-10" aria-label="来源 2：OKX · Exchange OS交易界面服务条款与参与资格 · 发布 2026-12-08 · 核验 2026-12-10">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月9日，Polymarket Perps公布15个永续市场的自动平仓时间</h3>
+          <p class="item-b">北京时间12月11日凌晨1点，ADA、LTC、STRC等15个市场将下架。持仓者可在截止前自行平仓，届时剩余仓位由平台自动平掉。受影响市场中，6个市场的每日做市奖励预算各为325美元，另3个各为100美元。这9个池届时一并停止计分。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://x.com/Poly_Perps/status/2130658655833845845" target="_blank" rel="noopener" title="Polymarket Perps · 项目方下架通知及完整市场清单 · 发布 2026-12-09 · 核验 2026-12-10" aria-label="来源 1：Polymarket Perps · 项目方下架通知及完整市场清单 · 发布 2026-12-09 · 核验 2026-12-10">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月9日凌晨，Robinhood确认美国合资格客户已可交易八种加密永续合约</h3>
+          <p class="item-b">用户在Robinhood衍生品账户下单，订单送往受斯洛文尼亚监管的关联公司Bitstamp，在其境外订单簿撮合，周末也可交易。以比特币合约为例，名义仓位的首100万美元最高可用10倍杠杆，超出部分按下一档的比例计算所需保证金。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://x.com/RobinhoodApp/status/2130354322508496957" target="_blank" rel="noopener" title="Robinhood官方上线公告 · 发布 2026-12-08 · 核验 2026-12-10" aria-label="来源 1：Robinhood官方上线公告 · 发布 2026-12-08 · 核验 2026-12-10">1</a><a class="source-number" href="https://robinhood.com/newsroom/hood-summit-2026/" target="_blank" rel="noopener" title="Robinhood发布会，说明账户及Bitstamp执行安排 · 发布 2026-09-29 · 核验 2026-12-10" aria-label="来源 2：Robinhood发布会，说明账户及Bitstamp执行安排 · 发布 2026-09-29 · 核验 2026-12-10">2</a><a class="source-number" href="https://cryptowatchdesk.com/news/robinhood-crypto-perpetual-futures-live-us-app-eight-contracts-up-to-10x-leverage-collateral-tiers" target="_blank" rel="noopener" title="CryptoWatchDesk对Robinhood现行合约档位表的定时读取 · 发布 2026-12-09 · 核验 2026-12-10" aria-label="来源 3：CryptoWatchDesk对Robinhood现行合约档位表的定时读取 · 发布 2026-12-09 · 核验 2026-12-10">3</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月10日凌晨，Phoenix开始接受JitoSOL作为永续合约保证金</h3>
+          <p class="item-b">Phoenix允许用户将JitoSOL存入账户，作为永续仓位的保证金。JitoSOL代表已质押的SOL，质押奖励会增加每枚凭证可兑回的SOL数量，抵押期间仍能积累收益。Phoenix称，这是平台接入的首种自带收益的抵押品。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://x.com/PhoenixTrade/status/2130731518968668350" target="_blank" rel="noopener" title="Phoenix · JitoSOL抵押品上线公告 · 发布 2026-12-09 · 核验 2026-12-10" aria-label="来源 1：Phoenix · JitoSOL抵押品上线公告 · 发布 2026-12-09 · 核验 2026-12-10">1</a><a class="source-number" href="https://solanahub.de/en/news/phoenix-jitosol-sicherheit/" target="_blank" rel="noopener" title="SOLANA·HUB · 核对Phoenix与Jito两份声明 · 发布 2026-12-09 · 核验 2026-12-10" aria-label="来源 2：SOLANA·HUB · 核对Phoenix与Jito两份声明 · 发布 2026-12-09 · 核验 2026-12-10">2</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-equities">
+        <div class="sec-head">
+          <span class="sec-no">02</span>
+          <div>
+            <h2 class="sec-title">股票对冲与合约结算</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月8日，Kalshi提交股票永续合约普通现金股息结算修订</h3>
+          <p class="item-b">Kalshi计划12月22日调整普通现金股息的处理方式。现行合约通过资金费率反映股息。按拟议规则，若每股派息0.25美元，一张对应100股的多头合约会在除息前最后交易日记入25美元现金，同时因结算价下调支付25美元变动保证金，两项抵销。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.cftc.gov/filings/orgrules/rules12082666038.pdf" target="_blank" rel="noopener" title="KalshiEX · 提交美国商品期货交易委员会的第14章修订 · 发布 2026-12-08 · 核验 2026-12-10" aria-label="来源 1：KalshiEX · 提交美国商品期货交易委员会的第14章修订 · 发布 2026-12-08 · 核验 2026-12-10">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月8日公布的统计显示，美股延长交易首夜的标普500成分股价差约为常规时段的七倍</h3>
+          <p class="item-b">据高盛电子交易团队统计，美股延长交易后的首个夜盘成交约94亿美元，较此前五个夜盘均值高106%。标普500成分股的买卖价差为36.5个基点，此前五天常规时段为5.3个基点。用现货对冲股票永续仓位时，夜间下单仍要核对具体股票的报价。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.benzinga.com/markets/equities/26/12/63946976/nvidia-soxl-dominate-9-4-billion-overnight-debut-as-us-stock-volume-surges-106-on-night-1-of-23x5-trading-goldman-sachs" target="_blank" rel="noopener" title="Benzinga引述高盛电子交易团队的夜盘统计 · 发布 2026-12-08 · 核验 2026-12-10" aria-label="来源 1：Benzinga引述高盛电子交易团队的夜盘统计 · 发布 2026-12-08 · 核验 2026-12-10">1</a><a class="source-number" href="https://www.schwab.com/learn/story/what-to-know-about-235-trading-nyse-nasdaq" target="_blank" rel="noopener" title="嘉信理财说明夜盘可执行场所和报价覆盖 · 发布 2026-12-08 · 核验 2026-12-10" aria-label="来源 2：嘉信理财说明夜盘可执行场所和报价覆盖 · 发布 2026-12-08 · 核验 2026-12-10">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月9日，币安将小米、中际旭创和开市客的股票代币列入三类账户的抵押品名单</h3>
+          <p class="item-b">按币安公告，小米和中际旭创的股票代币从北京时间13时起可用于全仓杠杆、统一账户及专业版统一账户，开市客的起始时间为20时。合资格用户可交存这些代币作抵押，目前无法借入代币本身。普通用户及VIP前两级须先完成适当性问卷。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.binance.com/en/support/announcement/detail/f06c83e4cb8c49b49920120335584004" target="_blank" rel="noopener" title="币安保证金业务抵押品公告 · 发布 2026-12-08 · 核验 2026-12-10" aria-label="来源 1：币安保证金业务抵押品公告 · 发布 2026-12-08 · 核验 2026-12-10">1</a><a class="source-number" href="https://www.binance.com/en-AE/support/announcement/detail/153f84a0fadc4700aa48f1725ad164f9" target="_blank" rel="noopener" title="币安现货交易对与原股转换公告 · 发布 2026-12-08 · 核验 2026-12-10" aria-label="来源 2：币安现货交易对与原股转换公告 · 发布 2026-12-08 · 核验 2026-12-10">2</a><a class="source-number" href="https://www.binance.com/en/square/post/396888402805739" target="_blank" rel="noopener" title="币安广场独立作者Onchain Telescope对首批两个现货报价的观察 · 发布 2026-12-09 · 核验 2026-12-10" aria-label="来源 3：币安广场独立作者Onchain Telescope对首批两个现货报价的观察 · 发布 2026-12-09 · 核验 2026-12-10">3</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-infrastructure">
+        <div class="sec-head">
+          <span class="sec-no">03</span>
+          <div>
+            <h2 class="sec-title">经纪商与市场规则</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月8日，Match-Trader推出供经纪商以自有品牌运营的永续交易系统</h3>
+          <p class="item-b">使用Match-Trader的经纪商可在原有差价合约业务旁增设永续交易，自营交易公司也可用它考核交易员。系统采用Hyperliquid报价，每小时结算资金费，终端显示费率和倒计时。技术商收取固定月费，公告未披露客户订单的实际成交场所。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://match-trader.com/match-trader-introduces-perpetuals-a-white-label-solution-for-brokers-and-prop-firms/" target="_blank" rel="noopener" title="Match-Trade Technologies · 永续合约系统发布公告 · 发布 2026-12-08 · 核验 2026-12-10" aria-label="来源 1：Match-Trade Technologies · 永续合约系统发布公告 · 发布 2026-12-08 · 核验 2026-12-10">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月9日，美国正式刊登预测市场合约审查规则，生效日定为明年2月8日</h3>
+          <p class="item-b">这项终规将于2027年2月8日生效。美国商品期货交易委员会可书面决定对涉及特定法定活动的事件合约启动90天公共利益审查，并可要求平台在审查期间暂停相关交易。延长审查期须由平台提出请求或同意。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations" target="_blank" rel="noopener" title="美国《联邦公报》91 FR 80646，商品期货交易委员会终规 · 发布 2026-12-09 · 核验 2026-12-10" aria-label="来源 1：美国《联邦公报》91 FR 80646，商品期货交易委员会终规 · 发布 2026-12-09 · 核验 2026-12-10">1</a><a class="source-number" href="https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-25000.pdf" target="_blank" rel="noopener" title="美国政府出版局刊登的预测市场公共利益审查终规 · 发布 2026-12-09 · 核验 2026-12-10" aria-label="来源 2：美国政府出版局刊登的预测市场公共利益审查终规 · 发布 2026-12-09 · 核验 2026-12-10">2</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-ai">
+        <div class="sec-head">
+          <span class="sec-no">04</span>
+          <div>
+            <h2 class="sec-title">AI</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月8日，Anthropic开始为企业智能体提供可单独撤销的访问凭证</h3>
+          <p class="item-b">平台为每个智能体签发独立的短期凭证。企业可以限定它能访问哪些系统，追踪每次请求。管理员撤销一个智能体的权限时，其他智能体仍可工作。这项功能已在Claude Tag公开测试，使用Claude Managed Agents的团队需申请测试资格。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://claude.com/resources/articles/workload-authorization-grant" target="_blank" rel="noopener" title="Anthropic 企业智能体授权公告 · 发布 2026-12-08 · 核验 2026-12-10" aria-label="来源 1：Anthropic 企业智能体授权公告 · 发布 2026-12-08 · 核验 2026-12-10">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月8日，Meta公布Muse Ember 1.1费率，缓存输入读取价格减半</h3>
+          <p class="item-b">Muse Ember 1.1已接入Meta模型接口，美西时间12月15日23:59前可免费试用。常规费率按每百万词元计，新输入0.07美元、输出0.35美元，均较上一版低30%。重复读取缓存输入为0.002美元，价格减半，长提示词也按同一单价计费。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://research.meta.ai/blog/muse-ember-1-1" target="_blank" rel="noopener" title="Meta 模型研究团队价格与开放说明 · 发布 2026-12-08 · 核验 2026-12-10" aria-label="来源 1：Meta 模型研究团队价格与开放说明 · 发布 2026-12-08 · 核验 2026-12-10">1</a><a class="source-number" href="https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1" target="_blank" rel="noopener" title="Meta 开发者公告和免费期截止时间 · 发布 2026-12-07 · 核验 2026-12-10" aria-label="来源 2：Meta 开发者公告和免费期截止时间 · 发布 2026-12-07 · 核验 2026-12-10">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月9日，谷歌企业版Gemini智能体开始支持两款Claude模型</h3>
+          <p class="item-b">谷歌开始向全球企业开放新版Gemini智能体。管理员可在谷歌云上启用Claude Opus 5.5和Sonnet 5.5，让员工在同一个工作入口选择模型。OpenAI模型预计下周开始预览。已参加预览的团队还可用自然语言查询获准访问的Snowflake或Databricks数据。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent" target="_blank" rel="noopener" title="Google Cloud 企业智能体更新公告 · 发布 2026-12-09 · 核验 2026-12-10" aria-label="来源 1：Google Cloud 企业智能体更新公告 · 发布 2026-12-09 · 核验 2026-12-10">1</a><a class="source-number" href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/" target="_blank" rel="noopener" title="Google 全球开放与模型接入说明 · 发布 2026-12-09 · 核验 2026-12-10" aria-label="来源 2：Google 全球开放与模型接入说明 · 发布 2026-12-09 · 核验 2026-12-10">2</a>
+          </div>
+        </article>
+        </div>
+      </section>
+    <footer class="foot"><a href="https://github.com/dorischeyy/perp-daily">Doris 开发与维护</a> · 自动化编发 · 仅供研究参考，不构成投资建议</footer>
+  </main>
+</body>
+</html>
