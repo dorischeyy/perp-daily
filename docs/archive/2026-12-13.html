@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Perp DEX 日报由 Doris 开发并维护，追踪永续合约交易所、加密市场基础设施与 AI 产品进展。" />
+<title>Perp DEX 日报 · 2026-12-13</title>
+<style>
+  :root{ --ink:#16140f; --paper:#fbfaf6; --muted:#a3987f; }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:#f4f1ea; color:#16140f;
+    font-family:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+    line-height:1.7; padding:48px 16px; -webkit-font-smoothing:antialiased;
+  }
+  .mag{max-width:720px; margin:0 auto; background:#fbfaf6;
+    border:1px solid #e4ded0; padding:56px 56px 64px; }
+
+  .masthead{border-bottom:3px double #16140f; padding-bottom:20px; margin-bottom:8px;}
+  .mast-row{display:flex; justify-content:space-between; align-items:baseline;
+    font-family:-apple-system,sans-serif; font-size:12px;
+    letter-spacing:.08em; color:#6b6655; text-transform:uppercase;}
+  .mast-title{font-size:44px; font-weight:800; letter-spacing:-.01em;
+    margin:14px 0 6px; line-height:1.05;}
+  .mast-sub{font-family:-apple-system,sans-serif; font-size:13px;
+    color:#6b6655; letter-spacing:.03em;}
+
+  .lead{font-size:18px; line-height:1.85; color:#2c2820;
+    padding:28px 0 8px; border-bottom:1px solid #e4ded0; margin-bottom:8px;}
+  .lead::first-letter{font-size:30px; font-weight:700;}
+
+  .threads{margin:22px 0 6px; padding:18px 22px 8px; background:#f7f4ec;
+    border:1px solid #e4ded0; border-left:3px solid #b03a2e; border-radius:6px;}
+  .threads-h{font-family:-apple-system,sans-serif; font-size:11px;
+    letter-spacing:.16em; text-transform:uppercase; color:#b03a2e; font-weight:700; margin-bottom:12px;}
+  .thread{padding:9px 0 11px; border-bottom:1px dotted #ddd6c6;}
+  .thread:last-child{border-bottom:none;}
+  .thread-t{font-size:16px; font-weight:700; color:#16140f; line-height:1.4;}
+  .thread-meta{font-family:-apple-system,sans-serif; font-size:11px;
+    color:#a3987f; letter-spacing:.04em; margin:2px 0 5px;}
+  .thread-u{font-size:14.5px; color:#403a2e; line-height:1.72;}
+  .thread-source{font-family:-apple-system,sans-serif; font-size:11px;
+    color:#a3987f; margin-top:4px;}
+  .thread-src{color:#8a7f66; text-decoration:none;}
+  .thread-src:hover{color:#b03a2e;}
+  .thread-w{font-family:-apple-system,sans-serif; font-size:12px;
+    color:#8a7f66; margin-top:4px;}
+  .thread-w b{color:#6b6655; font-weight:600;}
+
+  .sec{padding:34px 0; border-bottom:1px solid #ece6d8;}
+  .sec:last-child{border-bottom:none; padding-bottom:8px;}
+  .sec-head{display:flex; gap:18px; align-items:flex-start; margin-bottom:18px;}
+  .sec-no{font-family:-apple-system,sans-serif; font-size:13px;
+    font-weight:700; color:#b03a2e; border:1.5px solid #b03a2e; border-radius:50%;
+    width:30px; height:30px; display:flex; align-items:center; justify-content:center;
+    flex:0 0 30px; margin-top:4px;}
+  .sec-title{font-size:27px; font-weight:800; letter-spacing:-.01em; line-height:1.2;}
+  .sec-perpdex .sec-title{color:#b03a2e;}
+  .sec-launchpad .sec-title{color:#1f7a5a;}
+  .item{padding:14px 0 16px; border-bottom:1px dotted #ddd6c6; min-width:0; overflow-wrap:anywhere;}
+  .item:last-child{border-bottom:none;}
+  .item-h{font-size:19px; font-weight:700; line-height:1.45; margin-bottom:6px;}
+  .item-b{font-size:15.5px; color:#403a2e; line-height:1.8;}
+  .item-b + .item-b{margin-top:7px;}
+  .item-b strong{color:#16140f; font-weight:700;}
+  .item-context{margin-top:9px; padding:7px 10px; background:#f7f4ec; border-left:2px solid #b03a2e;
+    color:#6b6655; font-family:-apple-system,sans-serif; font-size:12.5px; line-height:1.65;}
+  .item-context-label{color:#b03a2e; font-weight:700; margin-right:6px;}
+  .item-meta{margin-top:9px; display:flex; align-items:center; flex-wrap:wrap; gap:8px;
+    font-family:-apple-system,sans-serif; font-size:12px; letter-spacing:.03em;}
+  .item-date{color:#b03a2e; font-weight:600; font-variant-numeric:tabular-nums;
+    border:1px solid #e8d6d2; border-radius:3px; padding:1px 6px;}
+  .item-meta.compact-sources{display:inline-flex; flex-wrap:nowrap; gap:8px; max-width:100%;
+    white-space:nowrap; letter-spacing:0; line-height:1.5;}
+  .source-label{color:#a3987f; flex:none;}
+  .source-number{color:#8a7f66; text-decoration:underline; text-underline-offset:2px;
+    min-width:14px; padding:2px 0; text-align:center; flex:none; font-variant-numeric:tabular-nums;}
+  .source-number:hover,.source-number:focus-visible{color:#b03a2e;}
+  .item-src{color:#8a7f66; text-decoration:none; min-width:0; overflow-wrap:anywhere;}
+  .item-ref{color:#a3987f;}
+  a.item-src:hover{color:#b03a2e;}
+  .research-meta{font-family:-apple-system,sans-serif; font-size:11px; color:#b03a2e; margin-top:12px;}
+  .research-project{font-size:15px; font-weight:700; margin:4px 0 8px;}
+  .research-details{border-top:1px solid #e4ded0; font-size:14px; line-height:1.75;}
+  .research-row{padding:8px 0; display:grid; grid-template-columns:104px minmax(0,1fr); gap:12px;}
+  .research-row + .research-row{border-top:1px dotted #e4ded0;}
+  .research-row dt{font-family:-apple-system,sans-serif; font-size:12px; font-weight:600; color:#6b6655;}
+  .research-row dd{min-width:0; color:#403a2e;}
+  .research-inference{background:#f7f4ec; padding:10px;}
+  .research-discussions{list-style:none;}
+  .research-discussions li + li{margin-top:8px;}
+  .discussion-meta{font-family:-apple-system,sans-serif; font-size:11px; color:#8a7f66;}
+  .discussion-meta a{color:#8a7f66; text-decoration:underline; overflow-wrap:anywhere;}
+  .foot{margin-top:40px; padding-top:18px; border-top:3px double #16140f;
+    font-family:-apple-system,sans-serif; font-size:11px;
+    letter-spacing:.06em; color:#6b6655; text-align:center; line-height:1.8;}
+  .foot a{color:inherit; text-underline-offset:.16em;}
+  @media(max-width:560px){ .mag{padding:32px 22px 40px;} .mast-title{font-size:32px;} .research-row{grid-template-columns:minmax(0,1fr); gap:3px;} }
+</style>
+</head>
+<body>
+  <main class="mag">
+    <header class="masthead">
+      <div class="mast-row">
+        <span>永续合约与市场基础设施</span><span>第 157 期</span>
+      </div>
+      <h1 class="mast-title">PERP DEX 日报</h1>
+      <div class="mast-sub">2026年12月13日 · 星期日</div>
+    </header>
+    <p class="lead">Extended公布第三方交易前端计划。钱包和交易终端通过Extended路由订单，每笔成交可收取最高0.12%的前端费。</p>
+
+
+      <section class="sec sec-perpetuals">
+        <div class="sec-head">
+          <span class="sec-no">01</span>
+          <div>
+            <h2 class="sec-title">永续交易与前端收费</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月12日凌晨，Extended公布前端开发者计划，每笔成交的前端费上限为0.12%</h3>
+          <p class="item-b">钱包和交易终端可接入Extended，并按订单设定前端费。以成交1万美元为例，按上限可收12美元，全部归前端开发者，每天北京时间8时自动转入其Extended账户。原本符合手续费返还条件的交易者仍可获得返还。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://x.com/extendedapp/status/2131418756870185390" target="_blank" rel="noopener" title="Extended开发者计划公告 · 发布 2026-12-11 · 核验 2026-12-13" aria-label="来源 1：Extended开发者计划公告 · 发布 2026-12-11 · 核验 2026-12-13">1</a><a class="source-number" href="https://t.me/extended_updates/423" target="_blank" rel="noopener" title="Extended官方公告频道的开发者计划全文 · 发布 2026-12-11 · 核验 2026-12-13" aria-label="来源 2：Extended官方公告频道的开发者计划全文 · 发布 2026-12-11 · 核验 2026-12-13">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月11日，Lighter将每名受邀用户10亿美元的成交上限计入返佣估算</h3>
+          <p class="item-b">Lighter修正了推荐数据汇总和返佣计算。推荐人查看预计收入时，系统按每名受邀交易者分别计算，累计成交额最高计入10亿美元。同一版还在Plus账户的费用明细中分开展示挂单和吃单费率。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://lighter.exchange/changelog" target="_blank" rel="noopener" title="Lighter官方产品更新日志 v6.0.85 · 发布 2026-12-11 · 核验 2026-12-13" aria-label="来源 1：Lighter官方产品更新日志 v6.0.85 · 发布 2026-12-11 · 核验 2026-12-13">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月11日，Paradex修复新市场上线时其他市场短暂拒单的问题</h3>
+          <p class="item-b">此前Paradex每次上线新市场，其他市场都会在短时间内拒绝新订单。12月11日的更新修复了这个问题。做市商通过接口处理询价时，也可以直接从询价列表和最优报价中读取每项合约对应的交易代码。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://docs.paradex.trade/releases/changelog/2026/12/11" target="_blank" rel="noopener" title="Paradex团队12月11日版本记录 · 发布 2026-12-11 · 核验 2026-12-13" aria-label="来源 1：Paradex团队12月11日版本记录 · 发布 2026-12-11 · 核验 2026-12-13">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">截至12月12日，Phoenix未平仓金额超过Jupiter两倍，日成交额仍低于后者</h3>
+          <p class="item-b">在Solana上，Phoenix的未平仓合约价值约8894万美元，Jupiter约4246万美元。过去24小时的成交额则是Phoenix约4197万美元，Jupiter约6671万美元。Phoenix的未平仓金额按撮合合约单边统计，Jupiter则加总资金池承接的多仓和空仓。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://defillama.com/perps/chain/solana" target="_blank" rel="noopener" title="DefiLlama的Solana永续市场逐协议成交与未平仓余额 · 发布 2026-12-12 · 核验 2026-12-13" aria-label="来源 1：DefiLlama的Solana永续市场逐协议成交与未平仓余额 · 发布 2026-12-12 · 核验 2026-12-13">1</a><a class="source-number" href="https://defillama.com/open-interest/chain/solana" target="_blank" rel="noopener" title="DefiLlama的Solana未平仓余额排名 · 发布 2026-12-12 · 核验 2026-12-13" aria-label="来源 2：DefiLlama的Solana未平仓余额排名 · 发布 2026-12-12 · 核验 2026-12-13">2</a><a class="source-number" href="https://thedefiant.io/news/defi/phoenix-overtakes-jupiter-in-solana-perps-open-interest" target="_blank" rel="noopener" title="The Defiant对Phoenix与Jupiter统计方法的核对 · 发布 2026-12-12 · 核验 2026-12-13" aria-label="来源 3：The Defiant对Phoenix与Jupiter统计方法的核对 · 发布 2026-12-12 · 核验 2026-12-13">3</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-equity">
+        <div class="sec-head">
+          <span class="sec-no">02</span>
+          <div>
+            <h2 class="sec-title">股票合约与复牌</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月11日，Coinbase衍生品交易所申报50份无固定到期日的股票永续合约</h3>
+          <p class="item-b">Coinbase拟最早于12月14日挂牌这50份合约，同日申报的另107份永续式合约则于2036年12月到期。以Spotify为例，两份合约每手都对应0.01股的价格敞口，均收付资金费。持有到期合约的交易者届时按现金结算。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.cftc.gov/filings/ptc/ptc12112668725.pdf" target="_blank" rel="noopener" title="Coinbase向美国商品期货交易委员会提交的股票永续合约自我认证文件 · 发布 2026-12-11 · 核验 2026-12-13" aria-label="来源 1：Coinbase向美国商品期货交易委员会提交的股票永续合约自我认证文件 · 发布 2026-12-11 · 核验 2026-12-13">1</a><a class="source-number" href="https://www.cftc.gov/filings/ptc/ptc12112668838.pdf" target="_blank" rel="noopener" title="Coinbase向美国商品期货交易委员会提交的十年期合约自我认证文件 · 发布 2026-12-11 · 核验 2026-12-13" aria-label="来源 2：Coinbase向美国商品期货交易委员会提交的十年期合约自我认证文件 · 发布 2026-12-11 · 核验 2026-12-13">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月11日，OKX确认CYPH合股后的现货与永续进入只挂单阶段</h3>
+          <p class="item-b">十股合一后，OKX允许用户在恢复撮合前提交、修改或撤销只挂单限价单。这一阶段至少持续10分钟，期间无法下市价单或新设止损。平台提示以具体产品的交易状态为准，现货和永续的恢复情况可分别查看。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.okx.com/help/cyph-corporate-action-update-post-only-phase" target="_blank" rel="noopener" title="OKX关于CYPH只挂单阶段的公告 · 发布 2026-12-11 · 核验 2026-12-13" aria-label="来源 1：OKX关于CYPH只挂单阶段的公告 · 发布 2026-12-11 · 核验 2026-12-13">1</a><a class="source-number" href="https://www.okx.com/help/okx-to-adjust-cyph-spot-and-perpetual-futures-due-to-a-reverse-stock-split" target="_blank" rel="noopener" title="OKX合股和恢复交易规则 · 发布 2026-12-10 · 核验 2026-12-13" aria-label="来源 2：OKX合股和恢复交易规则 · 发布 2026-12-10 · 核验 2026-12-13">2</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-events">
+        <div class="sec-head">
+          <span class="sec-no">03</span>
+          <div>
+            <h2 class="sec-title">事件合约与结算</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月12日，Predict.fun公布35轮涨跌预测市场的赔付方案</h3>
+          <p class="item-b">12月11日北京时间15时57分至16时35分，上游数据中断，影响35轮市场结算。平台拟赔约17.5万USDT，将同一交易者在这些轮次买涨和买跌的仓位合并，按净亏损计算赔款。公告称，符合条件的账户将在48小时内自动收款。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://x.com/predictdotfun/status/2131766183754162500" target="_blank" rel="noopener" title="Predict.fun团队对12月11日结算事故的赔付公告 · 发布 2026-12-12 · 核验 2026-12-13" aria-label="来源 1：Predict.fun团队对12月11日结算事故的赔付公告 · 发布 2026-12-12 · 核验 2026-12-13">1</a><a class="source-number" href="https://thedefiant.io/news/defi/predict-fun-plans-about-175-000-usdt-payout-after-outage" target="_blank" rel="noopener" title="The Defiant对两次结算赔付口径的报道 · 发布 2026-12-12 · 核验 2026-12-13" aria-label="来源 2：The Defiant对两次结算赔付口径的报道 · 发布 2026-12-12 · 核验 2026-12-13">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月10日，Hyperliquid新增美联储次年1月利率决议预测合约</h3>
+          <p class="item-b">交易者可分别判断加息、降息和利率不变三种结果，每种结果都可用USDC交易“是”或“否”。合约看美联储公布的联邦基金利率目标区间上限。市场列出的决议时刻为北京时间明年1月28日凌晨3时。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://underhyper.com/news/2026-12-10-hip-4-template-policyratedecision/" target="_blank" rel="noopener" title="UnderHyper逐时核对Hyperliquid公开接口的记录 · 发布 2026-12-10 · 核验 2026-12-13" aria-label="来源 1：UnderHyper逐时核对Hyperliquid公开接口的记录 · 发布 2026-12-10 · 核验 2026-12-13">1</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-funds">
+        <div class="sec-head">
+          <span class="sec-no">04</span>
+          <div>
+            <h2 class="sec-title">借款利率与资金流向</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月11日，Rates Exchange在Base开放Aave借款利率互换</h3>
+          <p class="item-b">Aave借款人可以在Base另开一笔利率互换，预付固定利息，再按Aave借款利率收取浮动利息。按同一市场、金额和期限对冲时，收到的利息可抵消原借款的利率波动。贷款和抵押品留在Aave，原仓位仍可能被清算。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://x.com/Rates_Exchange_/status/2131406149127942545" target="_blank" rel="noopener" title="Rates Exchange团队的公开上线公告 · 发布 2026-12-11 · 核验 2026-12-13" aria-label="来源 1：Rates Exchange团队的公开上线公告 · 发布 2026-12-11 · 核验 2026-12-13">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月12日，约6.59万枚比特币转入币安此前公布的五个冷钱包地址</h3>
+          <p class="item-b">北京时间17时21分打包的比特币区块里，约10.59万枚比特币从币安公布的一个地址分至七个地址。其中五个收款地址在12月6日的币安名单内，合计收到约6.59万枚。读取交易所净流入数据时，这部分内部调拨应当单独计算。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://altcoinreporter.com/binance-moves-105901-btc-out-of-new-address-public-key-on-chain/" target="_blank" rel="noopener" title="AltcoinReporter记者Salar Salek对区块979789的逐笔核查 · 发布 2026-12-12 · 核验 2026-12-13" aria-label="来源 1：AltcoinReporter记者Salar Salek对区块979789的逐笔核查 · 发布 2026-12-12 · 核验 2026-12-13">1</a><a class="source-number" href="https://www.binance.com/en/square/post/12-06-2026-binance-will-transfer-btc-to-the-new-cold-wallet-address-in-batches-395897891156004" target="_blank" rel="noopener" title="币安新闻公布的十个收款地址 · 发布 2026-12-06 · 核验 2026-12-13" aria-label="来源 2：币安新闻公布的十个收款地址 · 发布 2026-12-06 · 核验 2026-12-13">2</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-ai">
+        <div class="sec-head">
+          <span class="sec-no">05</span>
+          <div>
+            <h2 class="sec-title">AI</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月12日凌晨，OpenAI发布GPT-6.3 Astra，持续推理接口可运行单项任务最多24小时</h3>
+          <p class="item-b">开发者可用Responses API的持续推理测试功能处理代码迁移等长任务，Codex用户可在设置中开启持续模式。ChatGPT Plus、Pro和Business订户使用新模型的额度，是此前使用GPT-6.2 Astra时的三倍。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener" title="OpenAI 模型发布公告 · 发布 2026-12-11 · 核验 2026-12-13" aria-label="来源 1：OpenAI 模型发布公告 · 发布 2026-12-11 · 核验 2026-12-13">1</a><a class="source-number" href="https://help.openai.com/en/articles/9624314-model-release-notes" target="_blank" rel="noopener" title="OpenAI 模型更新日志 · 发布 2026-12-11 · 核验 2026-12-13" aria-label="来源 2：OpenAI 模型更新日志 · 发布 2026-12-11 · 核验 2026-12-13">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月13日凌晨，MIT数学家公布OpenAI所提交的五个黎曼猜想相关命题的机器核验结果</h3>
+          <p class="item-b">麻省理工学院数学家萨瑟兰在独立环境运行证明检查工具，OpenAI提交的五个形式化命题均通过检查，其中一项对应黎曼猜想。工具核验的是用代码表述的命题。论文中的数学主张与代码是否完全对应，仍需逐项审读。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://math.mit.edu/~drew/erh/" target="_blank" rel="noopener" title="MIT数学家安德鲁·萨瑟兰的独立复核记录 · 发布 2026-12-12 · 核验 2026-12-13" aria-label="来源 1：MIT数学家安德鲁·萨瑟兰的独立复核记录 · 发布 2026-12-12 · 核验 2026-12-13">1</a><a class="source-number" href="https://math.mit.edu/~drew/erh/logs/timeline.txt" target="_blank" rel="noopener" title="萨瑟兰发布的逐步核验时间记录 · 发布 2026-12-12 · 核验 2026-12-13" aria-label="来源 2：萨瑟兰发布的逐步核验时间记录 · 发布 2026-12-12 · 核验 2026-12-13">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月11日凌晨，谷歌开放两款Gemini语音转写模型，批量版可处理最长8小时录音</h3>
+          <p class="item-b">开发者已可通过Gemini API转写客服电话或整段录音。实时版适配8千赫电话音频，批量版能标记每个词出现的时间，在短于15分钟的录音中可分辨至多8名发言人。两款模型每次请求都能传入最多1000个专业词，帮助识别人名、股票代码等易错词。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank" rel="noopener" title="谷歌 Gemini 语音转写模型发布公告 · 发布 2026-12-10 · 核验 2026-12-13" aria-label="来源 1：谷歌 Gemini 语音转写模型发布公告 · 发布 2026-12-10 · 核验 2026-12-13">1</a>
+          </div>
+        </article>
+        </div>
+      </section>
+    <footer class="foot"><a href="https://github.com/dorischeyy/perp-daily">Doris 开发与维护</a> · 自动化编发 · 仅供研究参考，不构成投资建议</footer>
+  </main>
+</body>
+</html>

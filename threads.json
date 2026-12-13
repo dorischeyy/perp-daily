@@ -15,7 +15,7 @@
     "watch_for": "Next milestone or event to monitor",
     "log": "[{date, point, url}] Dated developments in chronological order, recording only new information"
   },
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "threads": [
     {
       "id": "prediction-market-federal-rulebook",
@@ -155,12 +155,12 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-07-09",
-      "last_update": "2026-12-10",
+      "last_update": "2026-12-11",
       "cadence_days": 6,
       "next_check": "2026-12-14",
       "thesis": "On-chain TradFi trading now involves regulatory classification, corporate actions, layered leverage and rights to underlying securities. Under temporary SEC relief, OKXICE launched a permissioned AMM for eligible US users with one-to-one securities entitlements. Access, legal rights, execution and the position lifecycle need to be verified together.",
       "why_us": "Compare changes in volume and open interest across FX, equity index and precious metals perpetuals to see whether demand persists after listing.",
-      "watch_for": "核对Kalshi五个市场实际挂牌、CYPH仓位及止损单处置，并追踪首次普通股息调整。",
+      "watch_for": "核对Kalshi五个市场实际挂牌、CYPH仓位及止损单处置，并追踪首次普通股息调整。核对Coinbase两类合约实际挂牌的代码、日期及首次成交。",
       "log": [
         {
           "date": "2026-07-09",
@@ -641,6 +641,16 @@
           "date": "2026-12-10",
           "point": "按OKX公告，调整定于北京时间11日9时开始。符合条件的限价单的价格乘以十，未成交数量除以十，未触发的止盈止损单会被撤销，恢复正常交易后须重新设置。在币安，同一标的的策略机器人会自动平仓，调整后不恢复这些仓位。",
           "url": "https://www.okx.com/help/okx-to-adjust-cyph-spot-and-perpetual-futures-due-to-a-reverse-stock-split"
+        },
+        {
+          "date": "2026-12-11",
+          "point": "OKX就CYPH合股确认，现货与永续在恢复撮合前先进入只挂单阶段，至少持续十分钟。平台允许提交、修改和撤销只挂单限价单。",
+          "url": "https://www.okx.com/help/cyph-corporate-action-update-post-only-phase"
+        },
+        {
+          "date": "2026-12-11",
+          "point": "Coinbase Derivatives同日申报50份无固定到期日的股票永续及107份于2036年12月到期的永续式合约，拟最早12月14日挂牌。两组Spotify合约每手均为0.01股的价格敞口，持仓期限与合约代码不同。",
+          "url": "https://www.cftc.gov/filings/ptc/ptc12112668725.pdf"
         }
       ]
     },
@@ -1269,12 +1279,12 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-08-25",
-      "last_update": "2026-12-09",
+      "last_update": "2026-12-12",
       "cadence_days": 6,
       "next_check": "2026-12-14",
       "thesis": "Venues increasingly share matching, clearing, risk, data and settlement services. ATLAS is designed to let multiple frontends use one engine while retaining customer relationships. The CFTC has also said on-chain architecture does not remove US retail derivatives registration requirements. Licensing obligations follow the parties as well as the technical design.",
       "why_us": "For wallet or broker integrations, verify customer ownership, allocation of risk, incident responsibilities and execution compatibility.",
-      "watch_for": "核查Robinhood不同保证金档位的实际可用性、Match-Trader合作方的订单路由及首批经纪商。",
+      "watch_for": "核查Robinhood不同保证金档位的实际可用性、Match-Trader合作方的订单路由及首批经纪商。核对接入Extended的前端实际采用的费率及首次费用入账。",
       "log": [
         {
           "date": "2026-08-25",
@@ -1440,6 +1450,11 @@
           "date": "2026-12-09",
           "point": "用户在Robinhood衍生品账户下单，订单送往受斯洛文尼亚监管的关联公司Bitstamp，在其境外订单簿撮合，周末也可交易。以比特币合约为例，名义仓位的首100万美元最高可用10倍杠杆，超出部分按下一档的比例计算所需保证金。",
           "url": "https://x.com/RobinhoodApp/status/2130354322508496957"
+        },
+        {
+          "date": "2026-12-12",
+          "point": "Extended公布交易前端开发者计划，前端可对其路由的每笔成交设定最高0.12%的费用，费用全归开发者并于每日北京时间8时自动入账。交易者原有的合资格返佣继续适用。",
+          "url": "https://x.com/extendedapp/status/2131418756870185390"
         }
       ]
     },
@@ -1521,12 +1536,12 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-09-18",
-      "last_update": "2026-12-08",
+      "last_update": "2026-12-13",
       "cadence_days": 6,
       "next_check": "2026-12-17",
       "thesis": "Frontier evaluations now cover training progress, capability thresholds, chat behavior and production oversight as well as task scores. GPT-6.2 Chat reported internal measurements for image understanding, complex instructions, web research and safety. Independent cross-lab and real-task evaluations remain necessary.",
       "why_us": "Agents that can call trading or wallet tools have real permissions. Check separation of test and production, emergency stops, incident disclosure and independent evaluation before deployment.",
-      "watch_for": "跟踪两家实验室的分阶段迁移进度及独立实验室对科研数据分析评测的复现。",
+      "watch_for": "跟踪两家实验室的分阶段迁移进度及独立实验室对科研数据分析评测的复现。查验数学家对论文原命题与代码表达逐项对应关系的审读。",
       "log": [
         {
           "date": "2026-09-20",
@@ -1727,6 +1742,11 @@
           "date": "2026-12-08",
           "point": "新规适用于所有客户，包括已通过网络安全验证的客户。Anthropic禁止用Claude研究破解广泛使用的加密技术的新方法，已在Opus 5.5、Fable 5.2和Mythos 5.2启用相应限制。开发者仍可用Claude为应用添加加密功能、修复已有实现中的缺陷。",
           "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+        },
+        {
+          "date": "2026-12-13",
+          "point": "MIT数学家萨瑟兰在独立环境中核验OpenAI提交的五个形式命题，公布机器检查通过的记录。核验覆盖代码中所写的命题。其与论文陈述是否完全对应仍需数学家审读。",
+          "url": "https://math.mit.edu/~drew/erh/"
         }
       ]
     },
@@ -1737,12 +1757,12 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-10-21",
-      "last_update": "2026-12-08",
+      "last_update": "2026-12-12",
       "cadence_days": 3,
       "next_check": "2026-12-16",
       "thesis": "Qwen4-Max's production release adds explicit caching, reasoning summaries and multiregion deployment. When the preview retires, its old ID will route to the production model and its discount will end. An unchanged API path can therefore mean different behavior and bills. Compare text agents and video tools on task success, repeated calls and total costs.",
       "why_us": "Use the same real research, support, coding or scheduled-agent tasks to compare completion rates, tool calls, cache hits and full bills. Token prices and vendor benchmarks alone cannot determine the operating budget.",
-      "watch_for": "核对Meta免费期结束后的实际账单、缓存命中与新输入的分别计费，并对照相同任务的自托管成本。",
+      "watch_for": "核对Meta免费期结束后的实际账单、缓存命中与新输入的分别计费，并对照相同任务的自托管成本。核对持续模式长任务的完成率、总用量及费用。",
       "log": [
         {
           "date": "2026-10-19",
@@ -1803,6 +1823,11 @@
           "date": "2026-12-08",
           "point": "Muse Ember 1.1已接入Meta模型接口，美西时间12月15日23:59前可免费试用。常规费率按每百万词元计，新输入0.07美元、输出0.35美元，均较上一版低30%。重复读取缓存输入为0.002美元，价格减半，长提示词也按同一单价计费。",
           "url": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "date": "2026-12-12",
+          "point": "OpenAI发布GPT-6.3 Astra。开发者可通过Responses API的持续推理测试功能处理单项任务最多24小时。单次输入不超过27.2万Token时，每百万输入和输出Token分别为8美元和40美元。ChatGPT Plus、Pro和Business订户使用新模型的额度为此前使用GPT-6.2 Astra时的三倍。",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
         }
       ]
     },
@@ -2111,7 +2136,7 @@
       "status": "active",
       "first_seen": "2026-12-03",
       "last_update": "2026-12-03",
-      "next_check": "2026-12-12",
+      "next_check": "2026-12-20",
       "cadence_days": 7,
       "thesis": "在法国境内或从法国分销符合差价合约定义或可比的加密永续，需要按交易场所资格为零售仓位设置初始保证金。",
       "why_us": "同一名义价值的合约在不同场所需要的保证金相差五倍，产品的分销方也负有客户保护义务。",
@@ -2131,8 +2156,8 @@
       "score": 89,
       "status": "active",
       "first_seen": "2026-12-05",
-      "last_update": "2026-12-05",
-      "next_check": "2026-12-13",
+      "last_update": "2026-12-11",
+      "next_check": "2026-12-19",
       "cadence_days": 6,
       "thesis": "同一推荐关系中，交易者付费与邀请人收入分别受累计成交量门槛约束。",
       "why_us": "推荐人和交易者可分别判断累计成交额对应的费用变化。",
@@ -2142,6 +2167,11 @@
           "date": "2026-12-05",
           "point": "新规从12月7日起按每名受邀用户自推荐计划启动以来的累计成交额计算。超过1亿美元，该用户不再享受手续费折扣。累计成交超过10亿美元，邀请人才停止从这名用户的交易中获得返佣。",
           "url": "https://t.me/lighter_announcements/503"
+        },
+        {
+          "date": "2026-12-11",
+          "point": "Lighter的v6.0.85版本已将每个受邀交易者10亿美元的累计成交上限纳入推荐人返佣估算，并在Plus账户费用明细中分别展示挂单与吃单费率。",
+          "url": "https://lighter.exchange/changelog"
         }
       ]
     },
@@ -2179,7 +2209,7 @@
       "status": "active",
       "first_seen": "2026-12-05",
       "last_update": "2026-12-05",
-      "next_check": "2026-12-13",
+      "next_check": "2026-12-19",
       "cadence_days": 6,
       "thesis": "在此次以太坊市场急跌期间，大额清算依赖做市商承接抵押品。",
       "why_us": "评估大额仓位的清算速度时，需要同时看链上稳定币库存和做市商补充资金所需的时间。",
@@ -2199,8 +2229,8 @@
       "score": 86,
       "status": "active",
       "first_seen": "2026-12-06",
-      "last_update": "2026-12-06",
-      "next_check": "2026-12-12",
+      "last_update": "2026-12-12",
+      "next_check": "2026-12-19",
       "cadence_days": 6,
       "thesis": "币安公布迁入地址后已出现可核对的比特币转账，迁移完成情况仍待储备证明。",
       "why_us": "对照公开的目标地址能区分冷钱包内部资金调拨和用户提币。",
@@ -2210,6 +2240,11 @@
           "date": "2026-12-06",
           "point": "币安公布十个新冷钱包地址，计划分批转入比特币。链上记录显示，北京时间22时19分，其中一个地址收到币安转出的3.8万枚比特币。平台说明这是内部资金调拨，用户无需转账，迁移完成后币安将更新储备证明。",
           "url": "https://blockmetric.io/radar/87077"
+        },
+        {
+          "date": "2026-12-12",
+          "point": "比特币区块979789内，币安公开地址转出的约10.59万枚比特币分至七个收款地址。五个收款地址在币安12月6日公布的名单内，合计收到约6.59万枚。",
+          "url": "https://altcoinreporter.com/binance-moves-105901-btc-out-of-new-address-public-key-on-chain/"
         }
       ]
     },
@@ -2411,6 +2446,90 @@
       ],
       "next_check": "2026-12-18",
       "watch_for": "跟踪监管批准、首批参与券商和首次实际交割。"
+    },
+    {
+      "id": "hyperliquid-policy-decision-settlement",
+      "title": "Hyperliquid利率决议合约的判定依据",
+      "tier": "A",
+      "score": 79,
+      "status": "active",
+      "first_seen": "2026-12-10",
+      "last_update": "2026-12-10",
+      "cadence_days": 6,
+      "next_check": "2026-12-19",
+      "thesis": "利率合约将会议、比较指标和指定发布者写入问题参数。",
+      "why_us": "持仓者可以核对决议的目标利率指标和计划发布时间。",
+      "watch_for": "核查后续会议合约的判定指标、异常情形及首次结算。",
+      "log": [
+        {
+          "date": "2026-12-10",
+          "point": "Hyperliquid公开接口出现指向2027年1月美联储决议的题目，具名结果为升息、降息和不变，均用USDC计价。判定指标为联邦基金目标区间上限。",
+          "url": "https://underhyper.com/news/2026-12-10-hip-4-template-policyratedecision/"
+        }
+      ]
+    },
+    {
+      "id": "predictfun-interrupted-round-settlement",
+      "title": "Predict.fun行情中断后的跨轮次赔付",
+      "tier": "A",
+      "score": 87,
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_update": "2026-12-12",
+      "cadence_days": 6,
+      "next_check": "2026-12-15",
+      "thesis": "短周期预测市场需要处理价格源中断后多个关联轮次的赔付。",
+      "why_us": "持仓者应按受影响的全部轮次核算净亏损，再对照实际入账。",
+      "watch_for": "核查48小时后是否有到账公告，以及数据中断期间的判定规则是否更新。",
+      "log": [
+        {
+          "date": "2026-12-12",
+          "point": "Predict.fun公布约17.5万USDT的赔付方案，覆盖上游数据中断期间的35轮涨跌市场，按同一交易者跨轮次及双向持仓合计的净亏损核算。公告称48小时内自动发放。",
+          "url": "https://x.com/predictdotfun/status/2131766183754162500"
+        }
+      ]
+    },
+    {
+      "id": "rates-exchange-borrow-hedging",
+      "title": "Rates Exchange的借款利率对冲",
+      "tier": "A",
+      "score": 89,
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "last_update": "2026-12-11",
+      "cadence_days": 6,
+      "next_check": "2026-12-19",
+      "thesis": "利率互换与原贷款各自存续，对冲效果依赖两边的利率、金额和期限是否相符。",
+      "why_us": "借款人能比较锁定利息的成本，并评估提前还贷后剩余互换仓位。",
+      "watch_for": "核查实际利息结算、提前退出互换的价格和成交深度。",
+      "log": [
+        {
+          "date": "2026-12-11",
+          "point": "Rates Exchange在Base开放Aave借款利率互换。借款人通过另一笔合约预付固定利息、收取浮动利息，原贷款和抵押品留在Aave。",
+          "url": "https://x.com/Rates_Exchange_/status/2131406149127942545"
+        }
+      ]
+    },
+    {
+      "id": "speech-transcription-production",
+      "title": "电话与长录音的语音转写接口",
+      "tier": "A",
+      "score": 87,
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "last_update": "2026-12-11",
+      "cadence_days": 6,
+      "next_check": "2026-12-19",
+      "thesis": "实时电话和长录音对识别延迟、分人能力与时间戳要求不同。",
+      "why_us": "客服及合规团队可按时长、发言人数和专业词测试同一段录音。",
+      "watch_for": "核对真实电话和长录音中的词错率、延迟及逐词时间戳准确性。",
+      "log": [
+        {
+          "date": "2026-12-11",
+          "point": "谷歌开放Gemini实时与批量语音转写。实时版支持8千赫电话音频，批量版可处理最长8小时录音，少于15分钟的录音可区分最多八名发言人。",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+        }
+      ]
     }
   ]
 }
