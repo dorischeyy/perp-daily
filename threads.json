@@ -15,7 +15,7 @@
     "watch_for": "Next milestone or event to monitor",
     "log": "[{date, point, url}] Dated developments in chronological order, recording only new information"
   },
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "threads": [
     {
       "id": "prediction-market-federal-rulebook",
@@ -155,9 +155,9 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-07-09",
-      "last_update": "2026-12-11",
+      "last_update": "2026-12-13",
       "cadence_days": 6,
-      "next_check": "2026-12-14",
+      "next_check": "2026-12-15",
       "thesis": "On-chain TradFi trading now involves regulatory classification, corporate actions, layered leverage and rights to underlying securities. Under temporary SEC relief, OKXICE launched a permissioned AMM for eligible US users with one-to-one securities entitlements. Access, legal rights, execution and the position lifecycle need to be verified together.",
       "why_us": "Compare changes in volume and open interest across FX, equity index and precious metals perpetuals to see whether demand persists after listing.",
       "watch_for": "核对Kalshi五个市场实际挂牌、CYPH仓位及止损单处置，并追踪首次普通股息调整。核对Coinbase两类合约实际挂牌的代码、日期及首次成交。",
@@ -651,6 +651,11 @@
           "date": "2026-12-11",
           "point": "Coinbase Derivatives同日申报50份无固定到期日的股票永续及107份于2036年12月到期的永续式合约，拟最早12月14日挂牌。两组Spotify合约每手均为0.01股的价格敞口，持仓期限与合约代码不同。",
           "url": "https://www.cftc.gov/filings/ptc/ptc12112668725.pdf"
+        },
+        {
+          "date": "2026-12-13",
+          "point": "美国区域银行ETF的KRE永续合约在周日已有成交，只支持逐仓，最高10倍。北京时间次日5时04分，24小时名义成交12.7万美元，未平仓22.84万美元。",
+          "url": "https://ironflow.sh/markets/xyz-kre/price-history"
         }
       ]
     },
@@ -1281,7 +1286,7 @@
       "first_seen": "2026-08-25",
       "last_update": "2026-12-12",
       "cadence_days": 6,
-      "next_check": "2026-12-14",
+      "next_check": "2026-12-20",
       "thesis": "Venues increasingly share matching, clearing, risk, data and settlement services. ATLAS is designed to let multiple frontends use one engine while retaining customer relationships. The CFTC has also said on-chain architecture does not remove US retail derivatives registration requirements. Licensing obligations follow the parties as well as the technical design.",
       "why_us": "For wallet or broker integrations, verify customer ownership, allocation of risk, incident responsibilities and execution compatibility.",
       "watch_for": "核查Robinhood不同保证金档位的实际可用性、Match-Trader合作方的订单路由及首批经纪商。核对接入Extended的前端实际采用的费率及首次费用入账。",
@@ -1840,7 +1845,7 @@
       "first_seen": "2026-10-21",
       "last_update": "2026-12-10",
       "cadence_days": 7,
-      "next_check": "2026-12-14",
+      "next_check": "2026-12-21",
       "thesis": "Collateral reuse now extends beyond yield-bearing assets and stock lending to tokenized securities. Binance accepts five bStocks for cross and portfolio margin. These are financial instrument certificates rather than direct shareholdings. Evaluate haircuts, legal rights, liquidation and exit terms together.",
       "why_us": "Separate trading liquidity, margin risk and withdrawal dependencies. A shared order book does not guarantee cross-market margin efficiency, and lending yield does not guarantee immediate withdrawals. These distinctions affect accounts, risk disclosures and exits.",
       "watch_for": "核对ICE会员是否已公告接收USDC、折价和托管人，核实SNXXB账户实际结算。",
@@ -1941,7 +1946,7 @@
       "first_seen": "2026-11-08",
       "last_update": "2026-12-08",
       "cadence_days": 3,
-      "next_check": "2026-12-14",
+      "next_check": "2026-12-17",
       "thesis": "美国金融机构对涉及MEXC的特定资金划转限制推迟至2027年1月9日实施。交易所自身和第三方合作方的通道调整须分别追踪。",
       "why_us": "When banking and institutional settlement channels are restricted, check cross-platform flows, market-making and withdrawal processing separately. An open trading interface confirms only that the interface is available.",
       "watch_for": "核查美国受令机构的入账、拒收流程，以及新生效日前的执行通知。",
@@ -2024,7 +2029,7 @@
       "first_seen": "2026-11-26",
       "last_update": "2026-12-11",
       "cadence_days": 7,
-      "next_check": "2026-12-14",
+      "next_check": "2026-12-17",
       "thesis": "交易场所停盘会终止在该市场平仓的机会。钱包前端停运后，底层协议若继续运行，持仓者仍可能通过原地址管理仓位。",
       "why_us": "交易者需要知道哪里还能管理仓位、最迟何时能成交，以及保证金何时能提取。",
       "watch_for": "核查ApolloX迁移、Polymarket逐市场结算价与Perpl停盘前提款情况。",
@@ -2069,13 +2074,13 @@
     {
       "id": "venue-outage-hedging",
       "title": "交易所停盘后的基金对冲与索赔",
-      "status": "active",
+      "status": "dormant",
       "tier": "A",
       "score": 88,
       "cadence_days": 6,
       "first_seen": "2026-11-30",
       "last_update": "2026-12-07",
-      "next_check": "2026-12-14",
+      "next_check": "2026-12-20",
       "thesis": "交易和行情连接在下跌期间同时中断，期权策略无法按原定规则对冲。基金管理人已调整场所和仓位约束。",
       "why_us": "使用单一场所对冲的交易者需能在停盘期间取得风险数据并找到替代成交路径。",
       "watch_for": "核对H100最终损益、剩余头寸的处置，以及Deribit是否回应H100定价争议和Hilbert此前的索赔。",
@@ -2099,8 +2104,8 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-12-02",
-      "last_update": "2026-12-10",
-      "next_check": "2026-12-14",
+      "last_update": "2026-12-11",
+      "next_check": "2026-12-17",
       "cadence_days": 3,
       "thesis": "购物助手的付款权限取决于用户的预授权范围。Grok Bot可在限额内代付指定单品，Claude Duet付款前仍会请求确认。",
       "why_us": "授权步骤、卡号可见范围和地域限制决定用户能够把购物流程交给助手的程度。",
@@ -2125,6 +2130,11 @@
           "date": "2026-12-10",
           "point": "Pro、Max、Ultra和Team用户可让Duet主动查看已连接的邮箱和日历，起草回复。用户可以授权它直接在指定Slack频道发消息，付款和删除仍需确认。欧洲经济区、英国和瑞士暂未开放，Enterprise客户可申请内测。",
           "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+        },
+        {
+          "date": "2026-12-11",
+          "point": "Grok Bot 1.11.1允许用户在对话中当场批准单件或多件商品付款，单笔订单超过24小时须重新核价。",
+          "url": "https://grok.com/product/bot/changelog"
         }
       ]
     },
@@ -2255,12 +2265,12 @@
       "tier": "A",
       "status": "active",
       "first_seen": "2026-12-07",
-      "last_update": "2026-12-08",
+      "last_update": "2026-12-12",
       "next_check": "2026-12-15",
       "cadence_days": 6,
       "thesis": "接手运行中的任务会改变后续操作人、审批人和用量的归属。",
       "why_us": "企业需要对应每次操作的身份、仓库权限和账单。",
-      "watch_for": "核查Claude两种测试入口的实际发证、撤权及审计记录。",
+      "watch_for": "核查Claude两种测试入口的实际发证、撤权及审计记录。 核对DeepSeek Harness插件正式版、群内派单和账号授权边界。",
       "log": [
         {
           "date": "2026-12-07",
@@ -2271,6 +2281,11 @@
           "date": "2026-12-08",
           "point": "平台为每个智能体签发独立的短期凭证。企业可以限定它能访问哪些系统，追踪每次请求。管理员撤销一个智能体的权限时，其他智能体仍可工作。这项功能已在Claude Tag公开测试，使用Claude Managed Agents的团队需申请测试资格。",
           "url": "https://claude.com/resources/articles/workload-authorization-grant"
+        },
+        {
+          "date": "2026-12-12",
+          "point": "使用0.3.0首个候选版的团队，可以在实验性即时通讯插件里扫码绑定机器人，从群聊或私聊发送任务，接收文字、图片等回复。新版也提供连接器管理入口，可统一管理飞书、企业微信和腾讯文档等工具的账号授权。",
+          "url": "https://registry.npmjs.org/@deepseek-ai%2Fdsh"
         }
       ]
     },
@@ -2282,7 +2297,7 @@
       "status": "active",
       "first_seen": "2026-12-08",
       "last_update": "2026-12-08",
-      "next_check": "2026-12-14",
+      "next_check": "2026-12-20",
       "cadence_days": 6,
       "thesis": "每种资产有独立的借款余额和自动补充间隔。",
       "why_us": "大额借款即使低于总上限也可能需要分笔。",
@@ -2303,7 +2318,7 @@
       "status": "active",
       "first_seen": "2026-12-07",
       "last_update": "2026-12-07",
-      "next_check": "2026-12-14",
+      "next_check": "2026-12-20",
       "cadence_days": 6,
       "thesis": "网页版跨链转账在原链先销毁，经核验后才在目标链铸造。",
       "why_us": "交易者需要估算扣费后的到账额并了解无法完成时的资金状态。",
@@ -2345,7 +2360,7 @@
       "status": "active",
       "first_seen": "2026-12-09",
       "last_update": "2026-12-11",
-      "next_check": "2026-12-14",
+      "next_check": "2026-12-21",
       "cadence_days": 7,
       "thesis": "策略资产需要解除仓位后才能补充赎回所需的USDC。",
       "why_us": "存款人需要查看即时可提款额，才能估计能否按计划把资金转到交易账户。",
@@ -2528,6 +2543,132 @@
           "date": "2026-12-11",
           "point": "谷歌开放Gemini实时与批量语音转写。实时版支持8千赫电话音频，批量版可处理最长8小时录音，少于15分钟的录音可区分最多八名发言人。",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+        }
+      ]
+    },
+    {
+      "id": "extended-validator-staking",
+      "title": "Extended质押奖励从默认金库转至验证者",
+      "tier": "A",
+      "score": 86,
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_update": "2026-12-12",
+      "cadence_days": 5,
+      "next_check": "2026-12-19",
+      "thesis": "默认金库的会员资格和质押奖励将分开计算。",
+      "why_us": "质押者可以分别判断继续领取奖励与维持交易费折扣所需的操作。",
+      "watch_for": "核对19日默认金库奖励归零、验证者入账和委托首日的实际记录。",
+      "log": [
+        {
+          "date": "2026-12-12",
+          "point": "Extended计划14日开放验证者委托。质押者可直接指定验证者，无需先解押。按公告，默认金库所获奖励从15日起每天减少20个百分点，19日降至零。北京时间15日8时前完成委托可连续领取奖励。留在默认金库的XTEN仍计入会员等级。",
+          "url": "https://t.me/extended_updates/424"
+        }
+      ]
+    },
+    {
+      "id": "hylo-market-reopenings",
+      "title": "Hylo各市场恢复与收益池份额处置",
+      "tier": "A",
+      "score": 89,
+      "status": "active",
+      "first_seen": "2026-12-14",
+      "last_update": "2026-12-14",
+      "cadence_days": 5,
+      "next_check": "2026-12-19",
+      "thesis": "市场是否能重开取决于抵押资产定价及收益池份额受损情况。",
+      "why_us": "持有杠杆代币与持有收益池份额的用户面临不同的恢复条件，可分别核查退出时间。",
+      "watch_for": "核实四个市场的实际重开顺序、xSOL恢复条件及eHYUSD持有人处置公告。",
+      "log": [
+        {
+          "date": "2026-12-14",
+          "point": "Hylo计划逐个恢复xBTC、xHYPE、xZEC和xONYC。这四个市场分别用Pyth给对应的抵押资产定价。xSOL须等工程调整和安全检查完成后再开，团队称其抵押品未受损。持有收益池份额eHYUSD的用户仍须等待处置方案获批。",
+          "url": "https://x.com/hylo_so/status/2132185322440315248"
+        }
+      ]
+    },
+    {
+      "id": "fdic-payment-stablecoin-redemptions",
+      "title": "受保存款机构子公司的稳定币赎回时限",
+      "tier": "A",
+      "score": 89,
+      "status": "active",
+      "first_seen": "2026-12-11",
+      "last_update": "2026-12-11",
+      "cadence_days": 6,
+      "next_check": "2026-12-20",
+      "thesis": "在开户和法定条件满足后，规则划定银行子公司向申请人发起付款的时限。",
+      "why_us": "对冲交易需要法币补足保证金时，持有人要分别核对发行人付款与收款行到账时间。",
+      "watch_for": "检查正式刊登和生效日期，以及首批发行人的直接赎回条款。",
+      "log": [
+        {
+          "date": "2026-12-11",
+          "point": "美国联邦存款保险公司监管的银行子公司发行支付稳定币时，须在持有人直接申请、完成开户并符合赎回法律条件后，通常于两个工作日内处理赎回。发行人发起转账即可满足付款要求，收款行入账可能更晚。规则于明年1月18日生效。",
+          "url": "https://public-inspection.federalregister.gov/2026-25361.pdf"
+        }
+      ]
+    },
+    {
+      "id": "bith-nav-reset",
+      "title": "三倍比特币期货ETF的跨周末净值重置",
+      "tier": "A",
+      "score": 84,
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_update": "2026-12-12",
+      "cadence_days": 6,
+      "next_check": "2026-12-20",
+      "thesis": "相邻净值之间的基准回报决定杠杆目标所对应的区间。",
+      "why_us": "同一段周末价格变化，在期货交易时段、基金估值时点和券商可卖出时段有不同含义。",
+      "watch_for": "取得周一美东收盘基金净值、基准同期收益和同口径跟踪偏差。",
+      "log": [
+        {
+          "date": "2026-12-12",
+          "point": "BITH以相邻两次基金净值为界，目标是取得同期比特币期货基准涨跌幅的三倍，按扣费前计算。其首个周末从北京时间周六清晨5时算到周二清晨5时。持有人若通过支持夜盘的券商提前卖出，成交价取决于当时买盘，周五的每份39.44美元净值仅供对照。",
+          "url": "https://cryptoslate.com/why-one-day-lasts-72-hours-for-the-new-3x-bitcoin-etf/"
+        }
+      ]
+    },
+    {
+      "id": "federal-ai-security-reviews",
+      "title": "联邦民事机构使用模型开展资产评估",
+      "tier": "A",
+      "score": 89,
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_update": "2026-12-12",
+      "cadence_days": 6,
+      "next_check": "2026-12-20",
+      "thesis": "资产盘点与逐系统风险评估分别设有期限，评估工具另有准入条件。",
+      "why_us": "为联邦机构提供安全工具的团队，可以根据资产清单、评估记录和整改节点核对交付范围。",
+      "watch_for": "核对民事机构盘点、评估交付和实际采用的工具。",
+      "log": [
+        {
+          "date": "2026-12-12",
+          "point": "各机构须在备忘录签署后30天内列出面向互联网的信息系统和工业控制系统，并在90天内逐一评估风险。备忘录要求在获准、适用且有效的情况下使用人工智能模型或工具。暂时无法修补的问题须记录防护措施，业务用不到的外网入口须关闭。",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
+        }
+      ]
+    },
+    {
+      "id": "copilot-decision-models",
+      "title": "Copilot按问题返回概率的决策接口",
+      "tier": "A",
+      "score": 88,
+      "status": "active",
+      "first_seen": "2026-12-12",
+      "last_update": "2026-12-12",
+      "cadence_days": 6,
+      "next_check": "2026-12-20",
+      "thesis": "程序可复用同一份输入进行多项判断，再用返回的概率决定下一步操作。",
+      "why_us": "开发者可以把分类步骤直接接入自动化流程，并保留模型给出的各选项概率。",
+      "watch_for": "核对公开预览后的可用范围、计费和实际分类效果。",
+      "log": [
+        {
+          "date": "2026-12-12",
+          "point": "开发者可通过Copilot开发工具包传入同一份材料，一次询问多项分类、路由或评分问题。模型按备选答案返回概率，脚本可据此分派工单。命令行也能调用模型做是非题或选择题，交互式聊天的模型菜单没有这个入口。",
+          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
         }
       ]
     }
