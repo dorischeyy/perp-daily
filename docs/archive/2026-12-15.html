@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Perp DEX 日报由 Doris 开发并维护，追踪永续合约交易所、加密市场基础设施与 AI 产品进展。" />
+<title>Perp DEX 日报 · 2026-12-15</title>
+<style>
+  :root{ --ink:#16140f; --paper:#fbfaf6; --muted:#a3987f; }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:#f4f1ea; color:#16140f;
+    font-family:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+    line-height:1.7; padding:48px 16px; -webkit-font-smoothing:antialiased;
+  }
+  .mag{max-width:720px; margin:0 auto; background:#fbfaf6;
+    border:1px solid #e4ded0; padding:56px 56px 64px; }
+
+  .masthead{border-bottom:3px double #16140f; padding-bottom:20px; margin-bottom:8px;}
+  .mast-row{display:flex; justify-content:space-between; align-items:baseline;
+    font-family:-apple-system,sans-serif; font-size:12px;
+    letter-spacing:.08em; color:#6b6655; text-transform:uppercase;}
+  .mast-title{font-size:44px; font-weight:800; letter-spacing:-.01em;
+    margin:14px 0 6px; line-height:1.05;}
+  .mast-sub{font-family:-apple-system,sans-serif; font-size:13px;
+    color:#6b6655; letter-spacing:.03em;}
+
+  .lead{font-size:18px; line-height:1.85; color:#2c2820;
+    padding:28px 0 8px; border-bottom:1px solid #e4ded0; margin-bottom:8px;}
+  .lead::first-letter{font-size:30px; font-weight:700;}
+
+  .threads{margin:22px 0 6px; padding:18px 22px 8px; background:#f7f4ec;
+    border:1px solid #e4ded0; border-left:3px solid #b03a2e; border-radius:6px;}
+  .threads-h{font-family:-apple-system,sans-serif; font-size:11px;
+    letter-spacing:.16em; text-transform:uppercase; color:#b03a2e; font-weight:700; margin-bottom:12px;}
+  .thread{padding:9px 0 11px; border-bottom:1px dotted #ddd6c6;}
+  .thread:last-child{border-bottom:none;}
+  .thread-t{font-size:16px; font-weight:700; color:#16140f; line-height:1.4;}
+  .thread-meta{font-family:-apple-system,sans-serif; font-size:11px;
+    color:#a3987f; letter-spacing:.04em; margin:2px 0 5px;}
+  .thread-u{font-size:14.5px; color:#403a2e; line-height:1.72;}
+  .thread-source{font-family:-apple-system,sans-serif; font-size:11px;
+    color:#a3987f; margin-top:4px;}
+  .thread-src{color:#8a7f66; text-decoration:none;}
+  .thread-src:hover{color:#b03a2e;}
+  .thread-w{font-family:-apple-system,sans-serif; font-size:12px;
+    color:#8a7f66; margin-top:4px;}
+  .thread-w b{color:#6b6655; font-weight:600;}
+
+  .sec{padding:34px 0; border-bottom:1px solid #ece6d8;}
+  .sec:last-child{border-bottom:none; padding-bottom:8px;}
+  .sec-head{display:flex; gap:18px; align-items:flex-start; margin-bottom:18px;}
+  .sec-no{font-family:-apple-system,sans-serif; font-size:13px;
+    font-weight:700; color:#b03a2e; border:1.5px solid #b03a2e; border-radius:50%;
+    width:30px; height:30px; display:flex; align-items:center; justify-content:center;
+    flex:0 0 30px; margin-top:4px;}
+  .sec-title{font-size:27px; font-weight:800; letter-spacing:-.01em; line-height:1.2;}
+  .sec-perpdex .sec-title{color:#b03a2e;}
+  .sec-launchpad .sec-title{color:#1f7a5a;}
+  .item{padding:14px 0 16px; border-bottom:1px dotted #ddd6c6; min-width:0; overflow-wrap:anywhere;}
+  .item:last-child{border-bottom:none;}
+  .item-h{font-size:19px; font-weight:700; line-height:1.45; margin-bottom:6px;}
+  .item-b{font-size:15.5px; color:#403a2e; line-height:1.8;}
+  .item-b + .item-b{margin-top:7px;}
+  .item-b strong{color:#16140f; font-weight:700;}
+  .item-context{margin-top:9px; padding:7px 10px; background:#f7f4ec; border-left:2px solid #b03a2e;
+    color:#6b6655; font-family:-apple-system,sans-serif; font-size:12.5px; line-height:1.65;}
+  .item-context-label{color:#b03a2e; font-weight:700; margin-right:6px;}
+  .item-meta{margin-top:9px; display:flex; align-items:center; flex-wrap:wrap; gap:8px;
+    font-family:-apple-system,sans-serif; font-size:12px; letter-spacing:.03em;}
+  .item-date{color:#b03a2e; font-weight:600; font-variant-numeric:tabular-nums;
+    border:1px solid #e8d6d2; border-radius:3px; padding:1px 6px;}
+  .item-meta.compact-sources{display:inline-flex; flex-wrap:nowrap; gap:8px; max-width:100%;
+    white-space:nowrap; letter-spacing:0; line-height:1.5;}
+  .source-label{color:#a3987f; flex:none;}
+  .source-number{color:#8a7f66; text-decoration:underline; text-underline-offset:2px;
+    min-width:14px; padding:2px 0; text-align:center; flex:none; font-variant-numeric:tabular-nums;}
+  .source-number:hover,.source-number:focus-visible{color:#b03a2e;}
+  .item-src{color:#8a7f66; text-decoration:none; min-width:0; overflow-wrap:anywhere;}
+  .item-ref{color:#a3987f;}
+  a.item-src:hover{color:#b03a2e;}
+  .research-meta{font-family:-apple-system,sans-serif; font-size:11px; color:#b03a2e; margin-top:12px;}
+  .research-project{font-size:15px; font-weight:700; margin:4px 0 8px;}
+  .research-details{border-top:1px solid #e4ded0; font-size:14px; line-height:1.75;}
+  .research-row{padding:8px 0; display:grid; grid-template-columns:104px minmax(0,1fr); gap:12px;}
+  .research-row + .research-row{border-top:1px dotted #e4ded0;}
+  .research-row dt{font-family:-apple-system,sans-serif; font-size:12px; font-weight:600; color:#6b6655;}
+  .research-row dd{min-width:0; color:#403a2e;}
+  .research-inference{background:#f7f4ec; padding:10px;}
+  .research-discussions{list-style:none;}
+  .research-discussions li + li{margin-top:8px;}
+  .discussion-meta{font-family:-apple-system,sans-serif; font-size:11px; color:#8a7f66;}
+  .discussion-meta a{color:#8a7f66; text-decoration:underline; overflow-wrap:anywhere;}
+  .foot{margin-top:40px; padding-top:18px; border-top:3px double #16140f;
+    font-family:-apple-system,sans-serif; font-size:11px;
+    letter-spacing:.06em; color:#6b6655; text-align:center; line-height:1.8;}
+  .foot a{color:inherit; text-underline-offset:.16em;}
+  @media(max-width:560px){ .mag{padding:32px 22px 40px;} .mast-title{font-size:32px;} .research-row{grid-template-columns:minmax(0,1fr); gap:3px;} }
+</style>
+</head>
+<body>
+  <main class="mag">
+    <header class="masthead">
+      <div class="mast-row">
+        <span>永续合约与市场基础设施</span><span>第 159 期</span>
+      </div>
+      <h1 class="mast-title">PERP DEX 日报</h1>
+      <div class="mast-sub">2026年12月15日 · 星期二</div>
+    </header>
+    <p class="lead">Velocity将于北京时间12月16日22时停止开仓，现有账户可在12月31日8时前自行提款。Drift在4月受损的用户仍通过独立赔付池赎回。</p>
+
+
+      <section class="sec sec-perps">
+        <div class="sec-head">
+          <span class="sec-no">01</span>
+          <div>
+            <h2 class="sec-title">永续市场与资金退出</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月14日，Velocity公布停运安排，16日晚起只许减仓</h3>
+          <p class="item-b">北京时间16日22时起，Velocity停止入金、开仓和新增借款。用户仍可平仓、还款和提款。保险基金解押需等13天，要自行提款须在18日8时前发起。31日8时应用下线，剩余持仓计划于明年1月1日至7日按届时市价平仓，余额退回原钱包。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://velocity.exchange/blog/velocity-perpetuals-exchange-orderly-wind-down" target="_blank" rel="noopener" title="Velocity永续交易所停运公告 · 发布 2026-12-14 · 核验 2026-12-15" aria-label="来源 1：Velocity永续交易所停运公告 · 发布 2026-12-14 · 核验 2026-12-15">1</a><a class="source-number" href="https://velocity.exchange/blog/velocity-wind-down-faq" target="_blank" rel="noopener" title="Velocity停运、保险基金解押与余额退回问答 · 发布 2026-12-14 · 核验 2026-12-15" aria-label="来源 2：Velocity停运、保险基金解押与余额退回问答 · 发布 2026-12-14 · 核验 2026-12-15">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月14日，Velocity确认收入未达门槛，Drift赔付池失去合作方后续注资</h3>
+          <p class="item-b">Velocity称，近1.5亿美元的合作方支持计划附有收入条件，交易所始终未达门槛，约定的赔付资金从未拨入。Drift基金会仍会把追回的资产放入赔付池。4月事件的受损用户赎回DFX凭证时，按当时池内余额和凭证总量领取USDT，已赎回的部分不再参与后续分配。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://velocity.exchange/blog/velocity-wind-down-faq" target="_blank" rel="noopener" title="Velocity关于恢复资金来源和DFX的停运问答 · 发布 2026-12-14 · 核验 2026-12-15" aria-label="来源 1：Velocity关于恢复资金来源和DFX的停运问答 · 发布 2026-12-14 · 核验 2026-12-15">1</a><a class="source-number" href="https://www.drift.trade/updates/dfx-claim-and-redemptions" target="_blank" rel="noopener" title="Drift基金会关于DFX领取和赎回的说明 · 发布 2026-10-01 · 核验 2026-12-15" aria-label="来源 2：Drift基金会关于DFX领取和赎回的说明 · 发布 2026-10-01 · 核验 2026-12-15">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月14日，Paradex修复成交后只减仓改单方向反转的问题</h3>
+          <p class="item-b">一笔订单刚成交时，若通过接口立即提交只减仓的替换单，旧版本可能反转订单方向。Paradex在新版中改为拒绝这类替换单。同时，交易页把下单比例拉到100%时，计算出的数量会受账户可交易额度限制。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://docs.paradex.trade/releases/changelog/2026/12/14" target="_blank" rel="noopener" title="Paradex 1.176.0版交易页与接口更新记录 · 发布 2026-12-14 · 核验 2026-12-15" aria-label="来源 1：Paradex 1.176.0版交易页与接口更新记录 · 发布 2026-12-14 · 核验 2026-12-15">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">截至12月15日，Hyperliquid原生永续市场84%的成交集中在三个币种</h3>
+          <p class="item-b">北京时间10时23分，BTC、ETH和HYPE占Hyperliquid原生永续市场过去24小时成交额的84.3%。按单个市场成交逾100万美元计算，179个活跃原生市场中有58个达标，第三方部署的192个活跃市场中有91个。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://underhyper.com/data/markets/" target="_blank" rel="noopener" title="UnderHyper按交易市场归集的Hyperliquid接口快照 · 未标发布日期 · 核验 2026-12-15" aria-label="来源 1：UnderHyper按交易市场归集的Hyperliquid接口快照 · 未标发布日期 · 核验 2026-12-15">1</a><a class="source-number" href="https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals" target="_blank" rel="noopener" title="Hyperliquid永续行情接口字段说明 · 未标发布日期 · 核验 2026-12-15" aria-label="来源 2：Hyperliquid永续行情接口字段说明 · 未标发布日期 · 核验 2026-12-15">2</a><a class="source-number" href="https://www.liquidview.app/blog/hyperliquid-execution-cost-december-2026" target="_blank" rel="noopener" title="LiquidView对Hyperliquid订单簿和实际下单规模的采样报告 · 发布 2026-12-08 · 核验 2026-12-15" aria-label="来源 3：LiquidView对Hyperliquid订单簿和实际下单规模的采样报告 · 发布 2026-12-08 · 核验 2026-12-15">3</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-equities">
+        <div class="sec-head">
+          <span class="sec-no">02</span>
+          <div>
+            <h2 class="sec-title">股票永续与基金分配</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月14日，Kalshi开放Spotify等五只美股的永续合约交易</h3>
+          <p class="item-b">北京时间22时05分，追踪Kalshi公开接口的记录显示，Spotify、AT&amp;T、Cloudflare、Moderna和Snowflake的永续合约均已开放。五份合约在12月9日提交自我认证，获得保证金账户准入的交易者现在可以做多或做空这些股票。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://optimistfi.com/perps/venues/kalshi" target="_blank" rel="noopener" title="OptimistFi每五分钟记录的Kalshi永续市场状态变化 · 发布 2026-12-14 · 核验 2026-12-15" aria-label="来源 1：OptimistFi每五分钟记录的Kalshi永续市场状态变化 · 发布 2026-12-14 · 核验 2026-12-15">1</a><a class="source-number" href="https://www.cftc.gov/filings/ptc/ptc12092666603.pdf" target="_blank" rel="noopener" title="Kalshi提交的五份个股永续合约自我认证文件 · 发布 2026-12-09 · 核验 2026-12-15" aria-label="来源 2：Kalshi提交的五份个股永续合约自我认证文件 · 发布 2026-12-09 · 核验 2026-12-15">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月15日，币安上调韩国ETF永续合约的特别分配估值，台湾ETF也获上调</h3>
+          <p class="item-b">币安把韩国ETF合约EWY的每份分配估值从12.4620美元调至16.0816美元，台湾ETF调至7.4519美元，人工智能ETF调低至7.4770美元。三项均计入股息与资本利得。特别资金费按仓位价值结算，常规资金费上下限不适用，基金实际派发额与估值之差也不再补发。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.binance.com/en/support/announcement/detail/a5c5119fe99245e08d5903f1a9e3073c" target="_blank" rel="noopener" title="币安清算所关于三只ETF永续合约分配估值的更新 · 发布 2026-12-15 · 核验 2026-12-15" aria-label="来源 1：币安清算所关于三只ETF永续合约分配估值的更新 · 发布 2026-12-15 · 核验 2026-12-15">1</a><a class="source-number" href="https://www.binance.com/en/support/announcement/detail/838676f930e840e5b8cb5ad4632dd30d" target="_blank" rel="noopener" title="币安清算所三份永续合约的原估值及特别资金费时间表 · 发布 2026-12-14 · 核验 2026-12-15" aria-label="来源 2：币安清算所三份永续合约的原估值及特别资金费时间表 · 发布 2026-12-14 · 核验 2026-12-15">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月14日，币安公布三只ETF代币的分配办法，链上持仓按乘数调整</h3>
+          <p class="item-b">持有EWYB、EWTB或ARTYB的用户按北京时间15日9时的快照确定分配资格。资本利得扣税费后再投同一基金，平台账户以对应代币收取，链上持仓通过调整每枚代币代表的份额体现。三种代币的USDT现货交易照常，公告将充提和一比一兑换的恢复时间定在分配完成后。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.binance.com/en/support/announcement/detail/2f624db7b7af45299cc9701ff3697719" target="_blank" rel="noopener" title="币安三只iShares ETF代币资本利得分配公告 · 发布 2026-12-14 · 核验 2026-12-15" aria-label="来源 1：币安三只iShares ETF代币资本利得分配公告 · 发布 2026-12-14 · 核验 2026-12-15">1</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-prediction">
+        <div class="sec-head">
+          <span class="sec-no">03</span>
+          <div>
+            <h2 class="sec-title">预测市场的交易与赔付</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月14日，Polymarket完成预测市场迁移，当晚再停盘14分钟升级行情推送</h3>
+          <p class="item-b">北京时间16时13分，Polymarket完成链上预测市场向Nex的迁移，比预计时间晚13分钟。23时平台再次暂停交易，升级实时推送服务以承接更多连接。23时14分，官方将Nex交易接口和推送接口的维护标为完成。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://status.polymarket.com/cmxn7o5gb043n13mujq8nxrta" target="_blank" rel="noopener" title="Polymarket的Nex行情服务维护完成记录 · 发布 2026-12-14 · 核验 2026-12-15" aria-label="来源 1：Polymarket的Nex行情服务维护完成记录 · 发布 2026-12-14 · 核验 2026-12-15">1</a><a class="source-number" href="https://status.polymarket.com/cmxlnvv0u0bjq1bpdgmc602gc" target="_blank" rel="noopener" title="Polymarket预测市场迁移完成记录 · 发布 2026-12-14 · 核验 2026-12-15" aria-label="来源 2：Polymarket预测市场迁移完成记录 · 发布 2026-12-14 · 核验 2026-12-15">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月15日凌晨，Predict.fun宣布完成35轮涨跌预测市场的赔付</h3>
+          <p class="item-b">北京时间1时13分，Predict.fun称已向受12月11日数据中断影响且符合赔付条件的用户发放USDT。平台按同一交易者在35轮市场的合计净亏损赔付，款项直接进入其Predict账户。此前预计总额约17.5万USDT，本次公告未披露最终金额。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://x.com/predictdotfun/status/2132524473207386462" target="_blank" rel="noopener" title="Predict.fun团队公布赔付完成的原帖 · 发布 2026-12-14 · 核验 2026-12-15" aria-label="来源 1：Predict.fun团队公布赔付完成的原帖 · 发布 2026-12-14 · 核验 2026-12-15">1</a><a class="source-number" href="https://x.com/predictdotfun/status/2131766183754162500" target="_blank" rel="noopener" title="Predict.fun团队公布损失计算范围和初始预算的原帖 · 发布 2026-12-12 · 核验 2026-12-15" aria-label="来源 2：Predict.fun团队公布损失计算范围和初始预算的原帖 · 发布 2026-12-12 · 核验 2026-12-15">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月14日，美国马萨诸塞州最高法院维持针对Kalshi体育合约的临时禁令</h3>
+          <p class="item-b">马萨诸塞州最高法院维持下级法院的临时禁令。诉讼期间，Kalshi须满足州体育博彩法的要求，包括取得州博彩委员会的许可，才能接受该州客户的线上体育投注及相关事件合约。案件将回到下级法院继续审理。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.mass.gov/doc/commonwealth-v-kalshiex-llc-sjc-m13906/download" target="_blank" rel="noopener" title="马萨诸塞州最高法院对Kalshi案的裁定 · 发布 2026-12-14 · 核验 2026-12-15" aria-label="来源 1：马萨诸塞州最高法院对Kalshi案的裁定 · 发布 2026-12-14 · 核验 2026-12-15">1</a><a class="source-number" href="https://www.mass.gov/news/ag-campbell-issues-statement-after-sjc-upholds-order-temporarily-blocking-kalshi-from-offering-unlawful-sports-wagers-in-massachusetts" target="_blank" rel="noopener" title="马萨诸塞州总检察长办公室对临时禁令的说明 · 发布 2026-12-14 · 核验 2026-12-15" aria-label="来源 2：马萨诸塞州总检察长办公室对临时禁令的说明 · 发布 2026-12-14 · 核验 2026-12-15">2</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-lending">
+        <div class="sec-head">
+          <span class="sec-no">04</span>
+          <div>
+            <h2 class="sec-title">比特币抵押借款</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月14日，Kraken Pro开放比特币抵押借款，借入的USDC直接进入交易账户</h3>
+          <p class="item-b">符合地区条件的用户可在Kraken Pro网页或手机端锁定比特币，从Ink链上的Tydro借出USDC。借款没有固定到期日，发布时年利率为6.5%，已含Kraken服务费。确认前可查看预计清算价，借款后可补抵押品或部分还款，以降低比特币下跌时的清算风险。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://blog.kraken.com/product/borrow/introducing-onchain-borrow" target="_blank" rel="noopener" title="Kraken关于链上借款开放的公告 · 发布 2026-12-14 · 核验 2026-12-15" aria-label="来源 1：Kraken关于链上借款开放的公告 · 发布 2026-12-14 · 核验 2026-12-15">1</a><a class="source-number" href="https://support.kraken.com/articles/onchain-borrow" target="_blank" rel="noopener" title="Kraken Pro链上借款账户与清算说明 · 发布 2026-12-14 · 核验 2026-12-15" aria-label="来源 2：Kraken Pro链上借款账户与清算说明 · 发布 2026-12-14 · 核验 2026-12-15">2</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-ai">
+        <div class="sec-head">
+          <span class="sec-no">05</span>
+          <div>
+            <h2 class="sec-title">AI</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月14日，ChatGPT开始合并聊天和工作入口，并与Codex共用额度</h3>
+          <p class="item-b">Plus、Pro和Business用户陆续可以在同一段对话里提问、改文件或调用浏览器。复杂任务可自动提高推理强度，也可手动选择。ChatGPT和Codex共用额度，用尽后仍可在即时模式下继续文字聊天。企业版将先开放测试。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" target="_blank" rel="noopener" title="OpenAI ChatGPT产品更新日志 · 发布 2026-12-14 · 核验 2026-12-15" aria-label="来源 1：OpenAI ChatGPT产品更新日志 · 发布 2026-12-14 · 核验 2026-12-15">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月14日，DeepSeek更新V4.1 Flash，原接口可调用能并行使用工具的新模型</h3>
+          <p class="item-b">网页、手机应用及接口已切换至新版，开发者沿用原模型名和价格，也可下载权重自行部署。新版可同时调用多个工具，减少等待。若要让模型看屏幕、操作应用，用户需配置支持电脑操作的框架并授权，使用自家Harness须升级至第二个候选版。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://api-docs.deepseek.com/zh-cn/news/news261214/" target="_blank" rel="noopener" title="DeepSeek V4.1 Flash更新公告 · 发布 2026-12-14 · 核验 2026-12-15" aria-label="来源 1：DeepSeek V4.1 Flash更新公告 · 发布 2026-12-14 · 核验 2026-12-15">1</a><a class="source-number" href="https://api-docs.deepseek.com/updates/" target="_blank" rel="noopener" title="DeepSeek接口更新日志 · 发布 2026-12-14 · 核验 2026-12-15" aria-label="来源 2：DeepSeek接口更新日志 · 发布 2026-12-14 · 核验 2026-12-15">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月15日凌晨，谷歌开始在美国等四国免费推送可持续跟进日程的Gemini智能体</h3>
+          <p class="item-b">美国、加拿大、澳大利亚和韩国的合资格用户，可从Gemini的新入口开启长期对话。接入邮箱和日历后，智能体会整理当天要事，发现日程冲突时主动提醒。用户可以查看后台进度、接管屏幕，发送消息或完成购买时仍需确认。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" target="_blank" rel="noopener" title="谷歌Gemini个人智能体发布公告 · 发布 2026-12-14 · 核验 2026-12-15" aria-label="来源 1：谷歌Gemini个人智能体发布公告 · 发布 2026-12-14 · 核验 2026-12-15">1</a>
+          </div>
+        </article>
+        </div>
+      </section>
+    <footer class="foot"><a href="https://github.com/dorischeyy/perp-daily">Doris 开发与维护</a> · 自动化编发 · 仅供研究参考，不构成投资建议</footer>
+  </main>
+</body>
+</html>
