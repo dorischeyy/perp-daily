@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Perp DEX 日报由 Doris 开发并维护，追踪永续合约交易所、加密市场基础设施与 AI 产品进展。" />
+<title>Perp DEX 日报 · 2026-12-16</title>
+<style>
+  :root{ --ink:#16140f; --paper:#fbfaf6; --muted:#a3987f; }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:#f4f1ea; color:#16140f;
+    font-family:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+    line-height:1.7; padding:48px 16px; -webkit-font-smoothing:antialiased;
+  }
+  .mag{max-width:720px; margin:0 auto; background:#fbfaf6;
+    border:1px solid #e4ded0; padding:56px 56px 64px; }
+
+  .masthead{border-bottom:3px double #16140f; padding-bottom:20px; margin-bottom:8px;}
+  .mast-row{display:flex; justify-content:space-between; align-items:baseline;
+    font-family:-apple-system,sans-serif; font-size:12px;
+    letter-spacing:.08em; color:#6b6655; text-transform:uppercase;}
+  .mast-title{font-size:44px; font-weight:800; letter-spacing:-.01em;
+    margin:14px 0 6px; line-height:1.05;}
+  .mast-sub{font-family:-apple-system,sans-serif; font-size:13px;
+    color:#6b6655; letter-spacing:.03em;}
+
+  .lead{font-size:18px; line-height:1.85; color:#2c2820;
+    padding:28px 0 8px; border-bottom:1px solid #e4ded0; margin-bottom:8px;}
+  .lead::first-letter{font-size:30px; font-weight:700;}
+
+  .threads{margin:22px 0 6px; padding:18px 22px 8px; background:#f7f4ec;
+    border:1px solid #e4ded0; border-left:3px solid #b03a2e; border-radius:6px;}
+  .threads-h{font-family:-apple-system,sans-serif; font-size:11px;
+    letter-spacing:.16em; text-transform:uppercase; color:#b03a2e; font-weight:700; margin-bottom:12px;}
+  .thread{padding:9px 0 11px; border-bottom:1px dotted #ddd6c6;}
+  .thread:last-child{border-bottom:none;}
+  .thread-t{font-size:16px; font-weight:700; color:#16140f; line-height:1.4;}
+  .thread-meta{font-family:-apple-system,sans-serif; font-size:11px;
+    color:#a3987f; letter-spacing:.04em; margin:2px 0 5px;}
+  .thread-u{font-size:14.5px; color:#403a2e; line-height:1.72;}
+  .thread-source{font-family:-apple-system,sans-serif; font-size:11px;
+    color:#a3987f; margin-top:4px;}
+  .thread-src{color:#8a7f66; text-decoration:none;}
+  .thread-src:hover{color:#b03a2e;}
+  .thread-w{font-family:-apple-system,sans-serif; font-size:12px;
+    color:#8a7f66; margin-top:4px;}
+  .thread-w b{color:#6b6655; font-weight:600;}
+
+  .sec{padding:34px 0; border-bottom:1px solid #ece6d8;}
+  .sec:last-child{border-bottom:none; padding-bottom:8px;}
+  .sec-head{display:flex; gap:18px; align-items:flex-start; margin-bottom:18px;}
+  .sec-no{font-family:-apple-system,sans-serif; font-size:13px;
+    font-weight:700; color:#b03a2e; border:1.5px solid #b03a2e; border-radius:50%;
+    width:30px; height:30px; display:flex; align-items:center; justify-content:center;
+    flex:0 0 30px; margin-top:4px;}
+  .sec-title{font-size:27px; font-weight:800; letter-spacing:-.01em; line-height:1.2;}
+  .sec-perpdex .sec-title{color:#b03a2e;}
+  .sec-launchpad .sec-title{color:#1f7a5a;}
+  .item{padding:14px 0 16px; border-bottom:1px dotted #ddd6c6; min-width:0; overflow-wrap:anywhere;}
+  .item:last-child{border-bottom:none;}
+  .item-h{font-size:19px; font-weight:700; line-height:1.45; margin-bottom:6px;}
+  .item-b{font-size:15.5px; color:#403a2e; line-height:1.8;}
+  .item-b + .item-b{margin-top:7px;}
+  .item-b strong{color:#16140f; font-weight:700;}
+  .item-context{margin-top:9px; padding:7px 10px; background:#f7f4ec; border-left:2px solid #b03a2e;
+    color:#6b6655; font-family:-apple-system,sans-serif; font-size:12.5px; line-height:1.65;}
+  .item-context-label{color:#b03a2e; font-weight:700; margin-right:6px;}
+  .item-meta{margin-top:9px; display:flex; align-items:center; flex-wrap:wrap; gap:8px;
+    font-family:-apple-system,sans-serif; font-size:12px; letter-spacing:.03em;}
+  .item-date{color:#b03a2e; font-weight:600; font-variant-numeric:tabular-nums;
+    border:1px solid #e8d6d2; border-radius:3px; padding:1px 6px;}
+  .item-meta.compact-sources{display:inline-flex; flex-wrap:nowrap; gap:8px; max-width:100%;
+    white-space:nowrap; letter-spacing:0; line-height:1.5;}
+  .source-label{color:#a3987f; flex:none;}
+  .source-number{color:#8a7f66; text-decoration:underline; text-underline-offset:2px;
+    min-width:14px; padding:2px 0; text-align:center; flex:none; font-variant-numeric:tabular-nums;}
+  .source-number:hover,.source-number:focus-visible{color:#b03a2e;}
+  .item-src{color:#8a7f66; text-decoration:none; min-width:0; overflow-wrap:anywhere;}
+  .item-ref{color:#a3987f;}
+  a.item-src:hover{color:#b03a2e;}
+  .research-meta{font-family:-apple-system,sans-serif; font-size:11px; color:#b03a2e; margin-top:12px;}
+  .research-project{font-size:15px; font-weight:700; margin:4px 0 8px;}
+  .research-details{border-top:1px solid #e4ded0; font-size:14px; line-height:1.75;}
+  .research-row{padding:8px 0; display:grid; grid-template-columns:104px minmax(0,1fr); gap:12px;}
+  .research-row + .research-row{border-top:1px dotted #e4ded0;}
+  .research-row dt{font-family:-apple-system,sans-serif; font-size:12px; font-weight:600; color:#6b6655;}
+  .research-row dd{min-width:0; color:#403a2e;}
+  .research-inference{background:#f7f4ec; padding:10px;}
+  .research-discussions{list-style:none;}
+  .research-discussions li + li{margin-top:8px;}
+  .discussion-meta{font-family:-apple-system,sans-serif; font-size:11px; color:#8a7f66;}
+  .discussion-meta a{color:#8a7f66; text-decoration:underline; overflow-wrap:anywhere;}
+  .foot{margin-top:40px; padding-top:18px; border-top:3px double #16140f;
+    font-family:-apple-system,sans-serif; font-size:11px;
+    letter-spacing:.06em; color:#6b6655; text-align:center; line-height:1.8;}
+  .foot a{color:inherit; text-underline-offset:.16em;}
+  @media(max-width:560px){ .mag{padding:32px 22px 40px;} .mast-title{font-size:32px;} .research-row{grid-template-columns:minmax(0,1fr); gap:3px;} }
+</style>
+</head>
+<body>
+  <main class="mag">
+    <header class="masthead">
+      <div class="mast-row">
+        <span>永续合约与市场基础设施</span><span>第 160 期</span>
+      </div>
+      <h1 class="mast-title">PERP DEX 日报</h1>
+      <div class="mast-sub">2026年12月16日 · 星期三</div>
+    </header>
+    <p class="lead">GMX新开的纳指100、韩国ETF和钯金永续合约可在周末交易。Coinbase在美国挂牌57种股票和ETF永续合约，通过期货经纪商接入，每周五天全天交易。</p>
+
+
+      <section class="sec sec-equity-perps">
+        <div class="sec-head">
+          <span class="sec-no">01</span>
+          <div>
+            <h2 class="sec-title">股票、指数与商品永续</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月15日，GMX上线纳斯达克100、韩国ETF和钯金永续合约</h3>
+          <p class="item-b">三份合约在Arbitrum上全天交易。纳斯达克100和钯金的最高杠杆在参考市场开市时为20倍，休市时降至15倍。三份合约的仓位手续费在休市时都升至0.04%或0.06%，使多空持仓更平衡的交易适用较低一档。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://gmxio.substack.com/p/us100-ewy-and-palladium-are-live" target="_blank" rel="noopener" title="GMX三份合约的交易时段、杠杆和费率 · 发布 2026-12-15 · 核验 2026-12-16" aria-label="来源 1：GMX三份合约的交易时段、杠杆和费率 · 发布 2026-12-15 · 核验 2026-12-16">1</a><a class="source-number" href="https://perpfarms.com/events" target="_blank" rel="noopener" title="PerpFarms在12月15日14时43分UTC记录三份合约已挂牌 · 发布 2026-12-15 · 核验 2026-12-16" aria-label="来源 2：PerpFarms在12月15日14时43分UTC记录三份合约已挂牌 · 发布 2026-12-15 · 核验 2026-12-16">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">美国当地12月15日，Coinbase确认已挂牌55只个股和两只ETF的永续合约</h3>
+          <p class="item-b">美国交易者可通过期货经纪商交易这些合约，包括特斯拉、英伟达，以及跟踪标普500和纳斯达克100的两只ETF。每张合约对应0.01股的价格敞口，每周五天全天可交易，没有固定到期日。资金费率逐小时计算，每天以现金结算两次。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.coinbase.com/blog" target="_blank" rel="noopener" title="Coinbase美国股票永续合约上线公告，见12月15日文章 · 发布 2026-12-15 · 核验 2026-12-16" aria-label="来源 1：Coinbase美国股票永续合约上线公告，见12月15日文章 · 发布 2026-12-15 · 核验 2026-12-16">1</a><a class="source-number" href="https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631" target="_blank" rel="noopener" title="The Block核实首发标的、资金费和美国期货经纪商入口 · 发布 2026-12-15 · 核验 2026-12-16" aria-label="来源 2：The Block核实首发标的、资金费和美国期货经纪商入口 · 发布 2026-12-15 · 核验 2026-12-16">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">截至12月16日，trade.xyz的英伟达永续合约日成交额约为Entropy同类合约的15倍</h3>
+          <p class="item-b">北京时间5时57分，trade.xyz的英伟达永续合约过去24小时成交2.58亿美元，最高杠杆10倍。Entropy的同标的合约成交1743万美元，最高杠杆25倍。两个市场都在Hyperliquid上运行，各有独立订单簿，挂在其中一边的单只能在该市场成交。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://hyperliquidguide.com/markets/hip-3" target="_blank" rel="noopener" title="Hyperliquid Guide的逐市场接口快照 · 发布 2026-12-15 · 核验 2026-12-16" aria-label="来源 1：Hyperliquid Guide的逐市场接口快照 · 发布 2026-12-15 · 核验 2026-12-16">1</a><a class="source-number" href="https://hyperliquid.gitbook.io/hyperliquid-docs/hyperliquid-improvement-proposals-hips/hip-3-builder-deployed-perpetuals" target="_blank" rel="noopener" title="Hyperliquid关于第三方市场独立订单簿和保证金的协议说明 · 未标发布日期 · 核验 2026-12-16" aria-label="来源 2：Hyperliquid关于第三方市场独立订单簿和保证金的协议说明 · 未标发布日期 · 核验 2026-12-16">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月15日，巴西ETF除息，Gate永续按净仓计资金费，美股期权下调行权价</h3>
+          <p class="item-b">持有巴西股票ETF（EWZ）衍生品的交易者遇到两种调整。Gate以北京时间15日9时的净持仓计算分配，净多头收款，净空头付款，和常规资金费分开记账。美国期权清算公司则按每股0.173183美元的特别现金股息下调行权价，原行权价29美元的合约调至28.83美元。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://infomemo.theocc.com/infomemos?number=60515" target="_blank" rel="noopener" title="美国期权清算公司关于巴西ETF现金分配的备忘录60515 · 发布 2026-12-14 · 核验 2026-12-16" aria-label="来源 1：美国期权清算公司关于巴西ETF现金分配的备忘录60515 · 发布 2026-12-14 · 核验 2026-12-16">1</a><a class="source-number" href="https://www.gate.com/announcements/article/103303" target="_blank" rel="noopener" title="Gate关于巴西等ETF永续净持仓结算的公告 · 发布 2026-12-14 · 核验 2026-12-16" aria-label="来源 2：Gate关于巴西等ETF永续净持仓结算的公告 · 发布 2026-12-14 · 核验 2026-12-16">2</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-perps">
+        <div class="sec-head">
+          <span class="sec-no">02</span>
+          <div>
+            <h2 class="sec-title">跟单、盘口与资金费</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月15日，edgeX开放链上跟单，10 USDC起可选同向或反向</h3>
+          <p class="item-b">交易者可用至少10 USDC跟随目标交易，并选择同向或反向。以目标开多为例，同向跟单也做多，反向跟单则做空。两种方式的起步金额相同，选择方向决定跟单账户承担哪一边的价格风险。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://pro.edgex.exchange/announcement" target="_blank" rel="noopener" title="edgeX链上跟单上线公告 · 发布 2026-12-15 · 核验 2026-12-16" aria-label="来源 1：edgeX链上跟单上线公告 · 发布 2026-12-15 · 核验 2026-12-16">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月15日，Paradex调整盘口刷新频率，手机端每100毫秒更新一次</h3>
+          <p class="item-b">桌面端每50毫秒刷新一次订单簿，频率是手机端的两倍。行情接口也改变了慢连接的处理方式。订阅市场摘要的程序如来不及接收推送，会收到各市场最新一份摘要，连接可以继续使用。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://docs.paradex.trade/releases/changelog" target="_blank" rel="noopener" title="Paradex 1.176.1版本记录 · 发布 2026-12-15 · 核验 2026-12-16" aria-label="来源 1：Paradex 1.176.1版本记录 · 发布 2026-12-15 · 核验 2026-12-16">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">截至12月15日，Hyperliquid和Aster有25个同名市场的90天资金费收付方向相反</h3>
+          <p class="item-b">Asterpedia汇总两家平台148个共有永续市场的实际结算记录，其中25个市场的多头在一处累计付费，在另一处累计收款。以始终保持1万美元名义仓位的比特币多头为例，90天内在两处都要付费，Hyperliquid约200美元，Aster约155美元。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://asterpedia.com/compare/aster-vs-hyperliquid-funding-rates" target="_blank" rel="noopener" title="Asterpedia对两家平台90天历史结算记录的配对统计 · 发布 2026-12-15 · 核验 2026-12-16" aria-label="来源 1：Asterpedia对两家平台90天历史结算记录的配对统计 · 发布 2026-12-15 · 核验 2026-12-16">1</a><a class="source-number" href="https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding" target="_blank" rel="noopener" title="Hyperliquid资金费按小时结算的规则 · 未标发布日期 · 核验 2026-12-16" aria-label="来源 2：Hyperliquid资金费按小时结算的规则 · 未标发布日期 · 核验 2026-12-16">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月15日，币安公布三种外汇永续合约的开盘时间，均用USDC结算</h3>
+          <p class="item-b">欧元兑美元、英镑兑美元和美元兑日元将于北京时间18日16时30分至16时40分间依次开盘，每隔五分钟上线一份。三份合约都支持周末交易，最低下单名义金额为5 USDC，资金费每八小时结算一次，最高杠杆为100倍。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.binance.com/zh-CN/support/announcement/detail/fb1d142e0ac148b29bfde744e5f50928" target="_blank" rel="noopener" title="币安外汇永续合约上市公告及三份合约参数表 · 发布 2026-12-15 · 核验 2026-12-16" aria-label="来源 1：币安外汇永续合约上市公告及三份合约参数表 · 发布 2026-12-15 · 核验 2026-12-16">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月15日，币安公布币本位条件单升级安排，旧版应用将无法下单</h3>
+          <p class="item-b">北京时间16日17时起，币安将升级组合保证金账户的币本位合约条件单，预计耗时八小时。已有条件单照常触发，查询记录偶尔可能延迟或暂时缺失。维护结束后，低于3.24.0版的应用提交此类订单会被拒绝，使用接口的交易者也须切换到新接口。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.binance.com/en/support/announcement/detail/830529c225544fd793055a17c7cce514" target="_blank" rel="noopener" title="币安组合保证金账户币本位条件单维护公告 · 发布 2026-12-15 · 核验 2026-12-16" aria-label="来源 1：币安组合保证金账户币本位条件单维护公告 · 发布 2026-12-15 · 核验 2026-12-16">1</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-settlement">
+        <div class="sec-head">
+          <span class="sec-no">03</span>
+          <div>
+            <h2 class="sec-title">保证金、基金份额与赎回</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月15日，港交所确认衍生品夜盘已可通过批发型数码港元预缴保证金</h3>
+          <p class="item-b">合资格的香港期货结算公司参与者可以在香港时间17时至次日1时30分申请预缴当晚保证金。银行常规营业时间结束后，结算参与者仍可用批发型数码港元补足资金，管理以资本额为基础的持仓限额。港交所和香港金管局已完成真实资金测试。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.hkex.com.hk/News/Market-Communications/2026/2612152news?sc_lang=en" target="_blank" rel="noopener" title="港交所与金管局确认衍生品夜盘支付安排已上线 · 发布 2026-12-15 · 核验 2026-12-16" aria-label="来源 1：港交所与金管局确认衍生品夜盘支付安排已上线 · 发布 2026-12-15 · 核验 2026-12-16">1</a><a class="source-number" href="https://www.hkex.com.hk/News/Market-Communications/2026/261113news?sc_lang=en" target="_blank" rel="noopener" title="港交所公布原定启用日期及晚间缴付时间 · 发布 2026-11-13 · 核验 2026-12-16" aria-label="来源 2：港交所公布原定启用日期及晚间缴付时间 · 发布 2026-11-13 · 核验 2026-12-16">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月15日，美国证交会工作人员就WisdomTree的ETF链上份额出具不行动函</h3>
+          <p class="item-b">按WisdomTree提交的方案，同一只基金可用两种方式登记份额，传统份额和代币化份额享有相同的投票和分配权。链上份额只能在通过身份核验的钱包间转移。投资管理部工作人员表示，若基金按来函所述方式发行和交易，将不建议就所列条款采取执法行动。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526" target="_blank" rel="noopener" title="美国证交会投资管理部关于WisdomTree 500 Digital ETF的正式回复 · 发布 2026-12-15 · 核验 2026-12-16" aria-label="来源 1：美国证交会投资管理部关于WisdomTree 500 Digital ETF的正式回复 · 发布 2026-12-15 · 核验 2026-12-16">1</a><a class="source-number" href="https://www.sec.gov/files/investment/no-action/wisdomtree-digital-management-inc-tokenized-exchange-traded-funds-incoming-letter-121526.pdf" target="_blank" rel="noopener" title="WisdomTree就钱包准入、持有人权利及份额登记方式提交的申请 · 发布 2026-12-15 · 核验 2026-12-16" aria-label="来源 2：WisdomTree就钱包准入、持有人权利及份额登记方式提交的申请 · 发布 2026-12-15 · 核验 2026-12-16">2</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月15日，英格兰银行明确系统性英镑稳定币赎回的24小时如何计算</h3>
+          <p class="item-b">按最终规则，发行人收齐赎回申请、完成身份和反洗钱核查、收到持有人交回的币后，通常须在24小时内发出有效付款指令，周末也计时。若发行人自己运营收款账户，则以入账为准。该规则适用于获英国财政部认定具有系统重要性的英镑稳定币发行人。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice" target="_blank" rel="noopener" title="英格兰银行系统性英镑稳定币最终政策及实务准则 · 发布 2026-12-15 · 核验 2026-12-16" aria-label="来源 1：英格兰银行系统性英镑稳定币最终政策及实务准则 · 发布 2026-12-15 · 核验 2026-12-16">1</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="sec sec-ai">
+        <div class="sec-head">
+          <span class="sec-no">04</span>
+          <div>
+            <h2 class="sec-title">AI</h2>
+          </div>
+        </div>
+        <div class="sec-body">
+
+        <article class="item">
+          <h3 class="item-h">12月15日晚，MIT数学家完成对OpenAI所提交比尔猜想形式证明的独立核验</h3>
+          <p class="item-b">数学家安德鲁·萨瑟兰用两套检查器重放全部925个证明模块，两套均通过。代码中的比尔猜想与公开题库表述一致，费马大定理作为其推论也通过检查。随稿论文采用另一种证明，论文推导与代码的对应关系仍需数学审读。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://math.mit.edu/~drew/beal/" target="_blank" rel="noopener" title="MIT数学家萨瑟兰的比尔猜想核验记录 · 发布 2026-12-15 · 核验 2026-12-16" aria-label="来源 1：MIT数学家萨瑟兰的比尔猜想核验记录 · 发布 2026-12-15 · 核验 2026-12-16">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月15日，Anthropic开始按月公开Claude使用数据，编程工具里的文档任务占比上升</h3>
+          <p class="item-b">首批月度数据覆盖至今年10月。Claude Code中，主要产出为文档、报告或分析的会话占比从5月的19%升至10月的23%。新数据每小时抽样，再按月汇总。研究者可下载同口径历史序列，后续数据预计在每个月结束约45天后发布。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://www.anthropic.com/research/economic-index-data-release-december-2026" target="_blank" rel="noopener" title="Anthropic十二月经济指数与抽样说明 · 发布 2026-12-15 · 核验 2026-12-16" aria-label="来源 1：Anthropic十二月经济指数与抽样说明 · 发布 2026-12-15 · 核验 2026-12-16">1</a>
+          </div>
+        </article>
+        <article class="item">
+          <h3 class="item-h">12月15日，Salesforce插件在Claude团队版和企业版正式开放，员工可在对话里更新客户记录</h3>
+          <p class="item-b">管理员先为组织连接Salesforce，员工再安装插件并用自己的Salesforce账号登录。销售人员可以查客户资料、准备通话、检查销售管线并更新记录，读写范围沿用原账号权限。此次也为营销、营收管理和企业间商务增加了相应工具。</p>
+
+
+          <div class="item-meta compact-sources">
+
+            <span class="source-label">来源</span><a class="source-number" href="https://claude.com/changelog/salesforce-in-claude-is-generally-available" target="_blank" rel="noopener" title="Anthropic关于Salesforce插件正式开放的公告 · 发布 2026-12-15 · 核验 2026-12-16" aria-label="来源 1：Anthropic关于Salesforce插件正式开放的公告 · 发布 2026-12-15 · 核验 2026-12-16">1</a>
+          </div>
+        </article>
+        </div>
+      </section>
+    <footer class="foot"><a href="https://github.com/dorischeyy/perp-daily">Doris 开发与维护</a> · 自动化编发 · 仅供研究参考，不构成投资建议</footer>
+  </main>
+</body>
+</html>

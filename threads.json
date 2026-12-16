@@ -15,7 +15,7 @@
     "watch_for": "Next milestone or event to monitor",
     "log": "[{date, point, url}] Dated developments in chronological order, recording only new information"
   },
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "threads": [
     {
       "id": "prediction-market-federal-rulebook",
@@ -165,7 +165,7 @@
       "next_check": "2026-12-18",
       "thesis": "On-chain TradFi trading now involves regulatory classification, corporate actions, layered leverage and rights to underlying securities. Under temporary SEC relief, OKXICE launched a permissioned AMM for eligible US users with one-to-one securities entitlements. Access, legal rights, execution and the position lifecycle need to be verified together.",
       "why_us": "Compare changes in volume and open interest across FX, equity index and precious metals perpetuals to see whether demand persists after listing.",
-      "watch_for": "核对三份ETF合约实际结算记录、Kalshi新增股票合约的首笔成交，以及Coinbase美国场内合约挂牌和成交数据。继续追踪CYPH合股后的订单。",
+      "watch_for": "核对美国57份股票和ETF永续的经纪商接入、GMX休市时的实际费率及ETF除息后净持仓的资金费流水。核对18日三种外汇合约开盘与首笔成交。",
       "log": [
         {
           "date": "2026-07-09",
@@ -671,6 +671,26 @@
           "date": "2026-12-15",
           "point": "币安把韩国ETF合约EWY的每份分配估值从12.4620美元调至16.0816美元，台湾ETF调至7.4519美元，人工智能ETF调低至7.4770美元。三项均计入股息与资本利得。特别资金费按仓位价值结算，常规资金费上下限不适用，基金实际派发额与估值之差也不再补发。",
           "url": "https://www.binance.com/en/support/announcement/detail/a5c5119fe99245e08d5903f1a9e3073c"
+        },
+        {
+          "date": "2026-12-15",
+          "point": "三份合约均可在Arbitrum全天交易。纳斯达克100和钯金在对应传统市场开市时最高可用20倍杠杆，休市时降至15倍。韩国ETF的上限维持10倍，但休市时三个市场的仓位手续费都会从0.01%或0.02%升至0.04%或0.06%。",
+          "url": "https://gmxio.substack.com/p/us100-ewy-and-palladium-are-live"
+        },
+        {
+          "date": "2026-12-15",
+          "point": "美国交易者可通过期货经纪商交易这些合约，包括特斯拉、英伟达，以及跟踪标普500和纳斯达克100的两只ETF。每张合约对应0.01股的价格敞口，每周五天全天可交易，没有固定到期日。资金费率逐小时计算，每天以现金结算两次。",
+          "url": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631"
+        },
+        {
+          "date": "2026-12-15",
+          "point": "持有巴西股票ETF（EWZ）衍生品的交易者遇到两种调整。Gate以北京时间15日9时的净持仓计算分配，净多头收款，净空头付款，和常规资金费分开记账。美国期权清算公司则按每股0.173183美元的特别现金股息下调行权价，原行权价29美元的合约调至28.83美元。",
+          "url": "https://infomemo.theocc.com/infomemos?number=60515"
+        },
+        {
+          "date": "2026-12-15",
+          "point": "欧元兑美元、英镑兑美元和美元兑日元将于北京时间18日16时30分至16时40分间依次开盘，每隔五分钟上线一份。三份合约都支持周末交易，最低下单名义金额为5 USDC，资金费每八小时结算一次，最高杠杆为100倍。",
+          "url": "https://www.binance.com/zh-CN/support/announcement/detail/fb1d142e0ac148b29bfde744e5f50928"
         }
       ]
     },
@@ -1483,14 +1503,14 @@
       "title": "Machine-readable market states from premarket to settlement",
       "score": 86,
       "tier": "A",
-      "status": "dormant",
+      "status": "active",
       "first_seen": "2026-08-28",
-      "last_update": "2026-09-29",
+      "last_update": "2026-12-15",
       "cadence_days": 6,
-      "next_check": "2026-10-14",
+      "next_check": "2026-12-21",
       "thesis": "KuCoin UTA API V2 exposes conversion dates, expiry and settlement times, funding, maximum market orders and trading states through a common contract interface, with a retirement date for V1. Interfaces and risk controls can consume those states directly. How well the same states model on-chain keepers, LPs and liquidation remains unverified.",
       "why_us": "Open, reduce-only, halted, settling and delisted markets accept different orders. Inconsistent state handling across frontends, order APIs and execution services can cause rejected submissions.",
-      "watch_for": "Actual V1 retirement and migration, equivalent APIs at other venues and order errors during conversion from premarket or the transition into settlement.",
+      "watch_for": "核查币安组合保证金账户币本位条件单的新接口启用、旧接口停用及触发记录。",
       "log": [
         {
           "date": "2026-08-28",
@@ -1546,6 +1566,11 @@
           "date": "2026-09-29",
           "point": "Reya v2 entered private beta, giving Season 1 traders and institutional market makers access to its first five markets. Existing positions remained open, but all old stop-loss and take-profit orders were canceled and had to be reset. Notification coverage and recovery from migration failures still required verification.",
           "url": "https://perpdexwars.com/en/perpdex-news"
+        },
+        {
+          "date": "2026-12-15",
+          "point": "北京时间16日17时起，币安将升级组合保证金账户的币本位合约条件单，预计耗时八小时。已有条件单照常触发，查询记录偶尔可能延迟或暂时缺失。维护结束后，低于3.24.0版的应用提交此类订单会被拒绝，使用接口的交易者也须切换到新接口。",
+          "url": "https://www.binance.com/en/support/announcement/detail/830529c225544fd793055a17c7cce514"
         }
       ]
     },
@@ -1556,12 +1581,12 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-09-18",
-      "last_update": "2026-12-13",
+      "last_update": "2026-12-15",
       "cadence_days": 6,
-      "next_check": "2026-12-17",
+      "next_check": "2026-12-19",
       "thesis": "Frontier evaluations now cover training progress, capability thresholds, chat behavior and production oversight as well as task scores. GPT-6.2 Chat reported internal measurements for image understanding, complex instructions, web research and safety. Independent cross-lab and real-task evaluations remain necessary.",
       "why_us": "Agents that can call trading or wallet tools have real permissions. Check separation of test and production, emergency stops, incident disclosure and independent evaluation before deployment.",
-      "watch_for": "跟踪两家实验室的分阶段迁移进度及独立实验室对科研数据分析评测的复现。查验数学家对论文原命题与代码表达逐项对应关系的审读。",
+      "watch_for": "查验独立研究者能否将论文论证与已核验的比尔猜想代码逐项对应，并核对先前黎曼猜想相关命题的复核进展。",
       "log": [
         {
           "date": "2026-09-20",
@@ -1767,6 +1792,11 @@
           "date": "2026-12-13",
           "point": "MIT数学家萨瑟兰在独立环境中核验OpenAI提交的五个形式命题，公布机器检查通过的记录。核验覆盖代码中所写的命题。其与论文陈述是否完全对应仍需数学家审读。",
           "url": "https://math.mit.edu/~drew/erh/"
+        },
+        {
+          "date": "2026-12-15",
+          "point": "数学家安德鲁·萨瑟兰用两套检查器重放全部925个证明模块，两套均通过。代码中的比尔猜想与公开题库表述一致，费马大定理作为其推论也通过检查。随稿论文采用另一种证明，论文推导与代码的对应关系仍需数学审读。",
+          "url": "https://math.mit.edu/~drew/beal/"
         }
       ]
     },
@@ -2305,12 +2335,12 @@
       "tier": "A",
       "status": "active",
       "first_seen": "2026-12-07",
-      "last_update": "2026-12-12",
-      "next_check": "2026-12-20",
+      "last_update": "2026-12-15",
+      "next_check": "2026-12-22",
       "cadence_days": 6,
       "thesis": "接手运行中的任务会改变后续操作人、审批人和用量的归属。",
       "why_us": "企业需要对应每次操作的身份、仓库权限和账单。",
-      "watch_for": "核查Claude两种测试入口的实际发证、撤权及审计记录。 核对DeepSeek Harness插件正式版、群内派单和账号授权边界。",
+      "watch_for": "核对企业撤销Salesforce权限后，员工能否继续读写原客户记录，并跟踪智能体活动审计。",
       "log": [
         {
           "date": "2026-12-07",
@@ -2326,6 +2356,11 @@
           "date": "2026-12-12",
           "point": "使用0.3.0首个候选版的团队，可以在实验性即时通讯插件里扫码绑定机器人，从群聊或私聊发送任务，接收文字、图片等回复。新版也提供连接器管理入口，可统一管理飞书、企业微信和腾讯文档等工具的账号授权。",
           "url": "https://registry.npmjs.org/@deepseek-ai%2Fdsh"
+        },
+        {
+          "date": "2026-12-15",
+          "point": "管理员先为组织连接Salesforce，员工再安装插件并用自己的Salesforce账号登录。销售人员可以查客户资料、准备通话、检查销售管线并更新记录，读写范围沿用原账号权限。此次也为营销、营收管理和企业间商务增加了相应工具。",
+          "url": "https://claude.com/changelog/salesforce-in-claude-is-generally-available"
         }
       ]
     },
@@ -2379,7 +2414,7 @@
       "status": "active",
       "first_seen": "2026-12-08",
       "last_update": "2026-12-08",
-      "next_check": "2026-12-16",
+      "next_check": "2026-12-23",
       "cadence_days": 7,
       "thesis": "英国清算机构公布了跨场所轧差与全天追保的投产计划。",
       "why_us": "机构可据此评估夜间追加保证金的安排，并核对自己的交易场所是否接入。",
@@ -2426,7 +2461,7 @@
       "status": "active",
       "first_seen": "2026-12-08",
       "last_update": "2026-12-08",
-      "next_check": "2026-12-16",
+      "next_check": "2026-12-23",
       "cadence_days": 7,
       "thesis": "美国证交会对券商准备金与混合托管提出新规。",
       "why_us": "客户可以据此区分券商保管义务与券商倒闭时不同资产享有的法定保护。",
@@ -2447,7 +2482,7 @@
       "status": "active",
       "first_seen": "2026-12-07",
       "last_update": "2026-12-07",
-      "next_check": "2026-12-16",
+      "next_check": "2026-12-23",
       "cadence_days": 7,
       "thesis": "随机试验分开观察分配账号、持续订阅、启动项目与完成论文的结果。",
       "why_us": "评估编程智能体采购时，可分别跟踪使用率、启动的项目数和最终交付量。",
@@ -2478,7 +2513,7 @@
           "url": "https://x.com/GMX_IO/status/2130336259910533240"
         }
       ],
-      "next_check": "2026-12-16",
+      "next_check": "2026-12-21",
       "watch_for": "核对GT发放名单、实际到账以及资金池损失的最终分摊。"
     },
     {
@@ -2779,6 +2814,132 @@
         }
       ],
       "next_check": "2026-12-21"
+    },
+    {
+      "id": "edgex-copy-trading",
+      "title": "edgeX同向与反向跟单",
+      "score": 83,
+      "tier": "A",
+      "status": "active",
+      "first_seen": "2026-12-15",
+      "last_update": "2026-12-15",
+      "cadence_days": 6,
+      "thesis": "同向与反向策略共用起投额度，跟随者和带单人可持有相反仓位。",
+      "why_us": "交易者需区分跟单方向、成交价格及执行成本。",
+      "watch_for": "核对跟单账户的实际成交偏差、退出安排及费用。",
+      "log": [
+        {
+          "date": "2026-12-15",
+          "point": "交易者选定跟随方向后，目标交易做多时，同向策略也做多，反向策略则做空。两种模式的起步金额都是10 USDC。公告披露了跟单方向和金额门槛，尚未披露首日跟单人数或实际成交规模。",
+          "url": "https://pro.edgex.exchange/announcement"
+        }
+      ],
+      "next_check": "2026-12-22"
+    },
+    {
+      "id": "wisdomtree-tokenized-etf-share-class",
+      "title": "WisdomTree两种登记形式的ETF份额",
+      "score": 88,
+      "tier": "A",
+      "status": "active",
+      "first_seen": "2026-12-15",
+      "last_update": "2026-12-15",
+      "cadence_days": 7,
+      "thesis": "发行人拟让钱包内的代币份额与传统登记份额属于同一类别，投票和分配权相同。",
+      "why_us": "持有人需核对接收钱包的许可条件，以及可以交易或转换份额的渠道。",
+      "watch_for": "核对正式发行、首笔转换及参与交易的钱包和券商准入。",
+      "log": [
+        {
+          "date": "2026-12-15",
+          "point": "按WisdomTree提交的方案，同一只基金可用两种方式登记份额，传统份额和代币化份额享有相同的投票和分配权。链上份额只能在通过身份核验的钱包间转移。投资管理部工作人员表示，若基金按来函所述方式发行和交易，将不建议就所列条款采取执法行动。",
+          "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526"
+        }
+      ],
+      "next_check": "2026-12-23"
+    },
+    {
+      "id": "hkex-night-margin-deposits",
+      "title": "香港衍生品夜盘用数码港元预缴保证金",
+      "score": 85,
+      "tier": "A",
+      "status": "active",
+      "first_seen": "2026-12-15",
+      "last_update": "2026-12-15",
+      "cadence_days": 7,
+      "thesis": "清算参与者可在银行常规营业结束后，通过批发型数码港元向结算公司预缴保证金。",
+      "why_us": "晚间付款窗口影响参与者管理持仓限额的方式。",
+      "watch_for": "核对首批实际缴付款项、到账时长及夜盘窗口变化。",
+      "log": [
+        {
+          "date": "2026-12-15",
+          "point": "合资格的香港期货结算公司参与者可以在香港时间17时至次日1时30分申请预缴当晚保证金。银行常规营业时间结束后，结算参与者仍可用批发型数码港元补足资金，管理以资本额为基础的持仓限额。港交所和香港金管局已完成真实资金测试。",
+          "url": "https://www.hkex.com.hk/News/Market-Communications/2026/2612152news?sc_lang=en"
+        }
+      ],
+      "next_check": "2026-12-23"
+    },
+    {
+      "id": "sterling-systemic-stablecoin-redemptions",
+      "title": "英国系统性英镑稳定币的赎回时限",
+      "score": 88,
+      "tier": "A",
+      "status": "active",
+      "first_seen": "2026-12-15",
+      "last_update": "2026-12-15",
+      "cadence_days": 6,
+      "thesis": "英国按申请齐备、核查完成和交币确定起算时点，并区分发出付款指令和记入持有人账户。",
+      "why_us": "持有人可以按发行人的付款路径核对计时和到账状态。",
+      "watch_for": "核对首批被认定的英镑稳定币发行人及其公布的赎回流程。",
+      "log": [
+        {
+          "date": "2026-12-15",
+          "point": "按最终规则，发行人收齐赎回申请、完成身份和反洗钱核查、收到持有人交回的币后，通常须在24小时内发出有效付款指令，周末也计时。若发行人自己运营收款账户，则以入账为准。该规则适用于获英国财政部认定具有系统重要性的英镑稳定币发行人。",
+          "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice"
+        }
+      ],
+      "next_check": "2026-12-22"
+    },
+    {
+      "id": "claude-economic-index-monthly-use",
+      "title": "Claude月度使用样本的任务构成",
+      "score": 89,
+      "tier": "A",
+      "status": "active",
+      "first_seen": "2026-12-15",
+      "last_update": "2026-12-15",
+      "cadence_days": 7,
+      "thesis": "固定的按小时抽样和按月汇总方法使不同月份的任务占比可以比较。",
+      "why_us": "研究者可追踪工具用途的变化及其样本范围。",
+      "watch_for": "核对下一批数据的月份、抽样是否延续及文档任务占比。",
+      "log": [
+        {
+          "date": "2026-12-15",
+          "point": "首批月度数据覆盖至今年10月。Claude Code中，主要产出为文档、报告或分析的会话占比从5月的19%升至10月的23%。新数据每小时抽样，再按月汇总。研究者可下载同口径历史序列，后续数据预计在每个月结束约45天后发布。",
+          "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026"
+        }
+      ],
+      "next_check": "2026-12-23"
+    },
+    {
+      "id": "perp-funding-cross-venue",
+      "title": "同一合约在不同交易场所的累计资金费",
+      "tier": "A",
+      "score": 82,
+      "status": "active",
+      "first_seen": "2026-12-15",
+      "last_update": "2026-12-15",
+      "next_check": "2026-12-22",
+      "cadence_days": 6,
+      "thesis": "同名合约按各场所的资金费率和结算间隔记账，方向与累计金额可逐笔比较。",
+      "why_us": "持仓者需要知道在相同名义仓位和时间段下，两处多头各自收款还是付款。",
+      "watch_for": "核对下一观察窗中资金费方向是否持续，以及独立来源能否用原始结算记录复算。",
+      "log": [
+        {
+          "date": "2026-12-15",
+          "point": "Asterpedia对比Hyperliquid和Aster的148个共有市场，25个市场的多头90天累计资金费在两处方向相反。计算使用恒定美元名义仓位；作者披露可从Aster推荐活动获取佣金。",
+          "url": "https://asterpedia.com/compare/aster-vs-hyperliquid-funding-rates"
+        }
+      ]
     }
   ]
 }
