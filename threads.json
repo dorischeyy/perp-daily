@@ -15,7 +15,7 @@
     "watch_for": "Next milestone or event to monitor",
     "log": "[{date, point, url}] Dated developments in chronological order, recording only new information"
   },
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "threads": [
     {
       "id": "prediction-market-federal-rulebook",
@@ -165,12 +165,12 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-07-09",
-      "last_update": "2026-12-16",
+      "last_update": "2026-12-17",
       "cadence_days": 6,
-      "next_check": "2026-12-18",
+      "next_check": "2026-12-19",
       "thesis": "On-chain TradFi trading now involves regulatory classification, corporate actions, layered leverage and rights to underlying securities. Under temporary SEC relief, OKXICE launched a permissioned AMM for eligible US users with one-to-one securities entitlements. Access, legal rights, execution and the position lifecycle need to be verified together.",
       "why_us": "Compare changes in volume and open interest across FX, equity index and precious metals perpetuals to see whether demand persists after listing.",
-      "watch_for": "核对美国57份股票和ETF永续的经纪商接入、GMX休市时的实际费率及ETF除息后净持仓的资金费流水。核对18日三种外汇合约开盘与首笔成交。",
+      "watch_for": "核对美国57份股票和ETF永续的经纪商接入、GMX休市时的实际费率及ETF除息后净持仓的资金费流水。核对18日三种外汇合约开盘与首笔成交。 复查澳洲零售账户实际可交易标的和初始保证金。",
       "log": [
         {
           "date": "2026-07-09",
@@ -701,6 +701,11 @@
           "date": "2026-12-16",
           "point": "币安将台积电合约列入17日的挂牌计划，标的是台湾上市的2330普通股，以USDT结算。Phoenix已有的台积电永续则跟踪纽约上市的存托股，每份对应五股普通股。交易者比较两处报价或计算对冲数量时，须先换算股数和报价币种。",
           "url": "https://www.binance.com/en/support/announcement/detail/345f8f7f1f024beba91ca112fc3ace7d"
+        },
+        {
+          "date": "2026-12-17",
+          "point": "此前仅向批发客户开放的永续合约，现在合资格的澳洲零售客户也能交易，并可选择有到期日的期货。按产品披露书，加密资产合约开仓至少要交名义价值的50%，股票合约至少交20%，平台可按市场情况提高要求。交易股票合约只获得股价敞口，不享有股东权利。",
+          "url": "https://www.coinbase.com/blog/coinbase-australia-launches-retail-derivatives"
         }
       ]
     },
@@ -1515,12 +1520,12 @@
       "tier": "A",
       "status": "active",
       "first_seen": "2026-08-28",
-      "last_update": "2026-12-15",
+      "last_update": "2026-12-17",
       "cadence_days": 6,
-      "next_check": "2026-12-21",
+      "next_check": "2026-12-24",
       "thesis": "KuCoin UTA API V2 exposes conversion dates, expiry and settlement times, funding, maximum market orders and trading states through a common contract interface, with a retirement date for V1. Interfaces and risk controls can consume those states directly. How well the same states model on-chain keepers, LPs and liquidation remains unverified.",
       "why_us": "Open, reduce-only, halted, settling and delisted markets accept different orders. Inconsistent state handling across frontends, order APIs and execution services can cause rejected submissions.",
-      "watch_for": "核查币安组合保证金账户币本位条件单的新接口启用、旧接口停用及触发记录。",
+      "watch_for": "核查币安组合保证金账户币本位条件单的新接口启用、旧接口停用及触发记录。 跟踪Kraken现货接入与旧期货行情接口退役。",
       "log": [
         {
           "date": "2026-08-28",
@@ -1581,6 +1586,11 @@
           "date": "2026-12-15",
           "point": "北京时间16日17时起，币安将升级组合保证金账户的币本位合约条件单，预计耗时八小时。已有条件单照常触发，查询记录偶尔可能延迟或暂时缺失。维护结束后，低于3.24.0版的应用提交此类订单会被拒绝，使用接口的交易者也须切换到新接口。",
           "url": "https://www.binance.com/en/support/announcement/detail/830529c225544fd793055a17c7cce514"
+        },
+        {
+          "date": "2026-12-17",
+          "point": "此前，期货交易者可以用WebSocket接收行情，但下单要另接REST或FIX。现在同一条连接可收取账户更新，也可下单、改单、撤单或批量处理订单。旧版衍生品WebSocket定于2027年3月1日停用，只用FIX的客户不受影响。",
+          "url": "https://blog.kraken.com/product/api/unified-websocket-for-futures-is-live"
         }
       ]
     },
@@ -1817,12 +1827,12 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-10-21",
-      "last_update": "2026-12-14",
+      "last_update": "2026-12-15",
       "cadence_days": 3,
-      "next_check": "2026-12-18",
+      "next_check": "2026-12-21",
       "thesis": "Qwen4-Max's production release adds explicit caching, reasoning summaries and multiregion deployment. When the preview retires, its old ID will route to the production model and its discount will end. An unchanged API path can therefore mean different behavior and bills. Compare text agents and video tools on task success, repeated calls and total costs.",
       "why_us": "Use the same real research, support, coding or scheduled-agent tasks to compare completion rates, tool calls, cache hits and full bills. Token prices and vendor benchmarks alone cannot determine the operating budget.",
-      "watch_for": "核对Meta免费期结束后的实际账单、缓存命中与新输入的分别计费，并对照相同任务的自托管成本。核对持续模式长任务的完成率、总用量及费用。 复查统一额度与不同推理强度的用量，以及Flash并行工具任务的实际费用。",
+      "watch_for": "核对同一组问题在真实任务中的每次请求费用和准确率。",
       "log": [
         {
           "date": "2026-10-19",
@@ -1898,6 +1908,11 @@
           "date": "2026-12-14",
           "point": "网页、手机应用及接口已切换至新版，开发者沿用原模型名和价格，也可下载权重自行部署。新版可同时调用多个工具，减少等待。若要让模型看屏幕、操作应用，用户需配置支持电脑操作的框架并授权，使用自家Harness须升级至第二个候选版。",
           "url": "https://api-docs.deepseek.com/zh-cn/news/news261214/"
+        },
+        {
+          "date": "2026-12-15",
+          "point": "谷歌开放Gemini Decision 2，同一请求可对数百问题分别返回选项概率，共享输入只计费一次，按每百万输入词元0.10美元，无输出词元费。",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
         }
       ]
     },
@@ -2094,7 +2109,7 @@
       "first_seen": "2026-11-26",
       "last_update": "2026-12-14",
       "cadence_days": 7,
-      "next_check": "2026-12-18",
+      "next_check": "2026-12-21",
       "thesis": "交易场所停盘会终止在该市场平仓的机会。钱包前端停运后，底层协议若继续运行，持仓者仍可能通过原地址管理仓位。",
       "why_us": "交易者需要知道哪里还能管理仓位、最迟何时能成交，以及保证金何时能提取。",
       "watch_for": "核查ApolloX迁移、Polymarket逐市场结算价与Perpl停盘前提款情况。 核对Velocity是否按计划只许减仓，以及保险基金解押与余额退还进度。",
@@ -2174,12 +2189,12 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-12-02",
-      "last_update": "2026-12-15",
-      "next_check": "2026-12-18",
+      "last_update": "2026-12-16",
+      "next_check": "2026-12-21",
       "cadence_days": 3,
       "thesis": "购物助手的付款权限取决于用户的预授权范围。Grok Bot可在限额内代付指定单品，Claude Duet付款前仍会请求确认。",
       "why_us": "授权步骤、卡号可见范围和地域限制决定用户能够把购物流程交给助手的程度。",
-      "watch_for": "复查Grok Bot授权上限、付款回执及失败退款，跟踪Duet的确认记录。 跟进Gemini发送消息和购买前的确认及接管。",
+      "watch_for": "观察商户确认、付款及退款各自的授权记录。",
       "log": [
         {
           "date": "2026-12-02",
@@ -2210,6 +2225,11 @@
           "date": "2026-12-15",
           "point": "美国、加拿大、澳大利亚和韩国的合资格用户，可从Gemini的新入口开启长期对话。接入邮箱和日历后，智能体会整理当天要事，发现日程冲突时主动提醒。用户可以查看后台进度、接管屏幕，发送消息或完成购买时仍需确认。",
           "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+        },
+        {
+          "date": "2026-12-16",
+          "point": "Grok Bot 1.12.1版本说明确认完成订单后，助手可以代用户处理商户发来的订单反欺诈核验邮件。未披露新的初始付款上限或退款规则。",
+          "url": "https://grok.com/product/bot/changelog"
         }
       ]
     },
@@ -2544,7 +2564,7 @@
           "url": "https://www.clearstreet.io/news/press-releases/clear-street-selected-as-the-clearing-broker-for-nyse-digital-ats"
         }
       ],
-      "next_check": "2026-12-18",
+      "next_check": "2026-12-25",
       "watch_for": "跟踪监管批准、首批参与券商和首次实际交割。"
     },
     {
@@ -2769,19 +2789,24 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-12-14",
-      "last_update": "2026-12-14",
+      "last_update": "2026-12-16",
       "cadence_days": 3,
       "thesis": "与交易收入挂钩的注资未触发。受损账户每份凭证的赎回额取决于池内资金和剩余凭证。",
       "why_us": "平台余额退回和四月损失的赔付来源不同，DFX持有人可据此核对领取期限和赎回条件。",
-      "watch_for": "核查基金会追回资产、池内可兑余额和流通中的DFX数量。",
+      "watch_for": "核查冻结资产释放后的实际入池转账和DFX累计赎回。",
       "log": [
         {
           "date": "2026-12-14",
           "point": "Velocity称，近1.5亿美元的合作方支持计划附有收入条件，交易所始终未达门槛，约定的赔付资金从未拨入。Drift基金会仍会把追回的资产放入赔付池。4月事件的受损用户赎回DFX凭证时，按当时池内余额和凭证总量领取USDT，已赎回的部分不再参与后续分配。",
           "url": "https://velocity.exchange/blog/velocity-wind-down-faq"
+        },
+        {
+          "date": "2026-12-16",
+          "point": "Drift基金会称，约336万USDC、59.37枚封装比特币等资产仍被冻结或扣留，追回后才会进入赔付池。按Cointelegraph当日读取的数据，受损用户已从池中累计赎回约2.78万美元，高于14日的约6300美元。持有DFX凭证的人估算当下可兑金额时，只能计入已经到账的资产。",
+          "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity"
         }
       ],
-      "next_check": "2026-12-18"
+      "next_check": "2026-12-21"
     },
     {
       "id": "polymarket-nex-rollout",
@@ -2790,19 +2815,24 @@
       "tier": "S",
       "status": "active",
       "first_seen": "2026-12-14",
-      "last_update": "2026-12-14",
+      "last_update": "2026-12-18",
       "cadence_days": 3,
       "thesis": "交易和实时行情共用的迁移期已结束，后续扩容仍可能要求暂停交易。",
       "why_us": "第二次暂停影响订单提交和行情订阅，官方没有披露升级后同时可用的连接数。",
-      "watch_for": "核对实时订阅断连、积压或订单同步是否有新的官方事件。",
+      "watch_for": "核实18日计划维护的实际恢复时间、组合交易和行情订阅是否可用。",
       "log": [
         {
           "date": "2026-12-14",
           "point": "北京时间16时13分，Polymarket完成链上预测市场向Nex的迁移，比预计时间晚13分钟。23时平台再次暂停交易，升级实时推送服务以承接更多连接。23时14分，官方将Nex交易接口和推送接口的维护标为完成。",
           "url": "https://status.polymarket.com/cmxn7o5gb043n13mujq8nxrta"
+        },
+        {
+          "date": "2026-12-18",
+          "point": "为修复Nex上线后的问题，Polymarket计划在北京时间18日23时至19日零时暂停链上预测市场交易，组合合约也在范围内，实时行情连接将暂时中断。上一次维护在17日23时05分开始，15分钟后结束。本次恢复时间以平台完成公告为准。",
+          "url": "https://status.polymarket.com/cmxryb3p601lp13pa8hnub7ce"
         }
       ],
-      "next_check": "2026-12-18"
+      "next_check": "2026-12-19"
     },
     {
       "id": "kraken-pro-tydro-borrow",
@@ -2992,6 +3022,90 @@
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
         }
       ]
+    },
+    {
+      "id": "payward-xpo-private-share-exits",
+      "title": "Payward非上市公司股权代币的发行与退出",
+      "tier": "A",
+      "score": 87,
+      "status": "active",
+      "first_seen": "2026-12-17",
+      "cadence_days": 6,
+      "thesis": "持有人能否退出取决于二级市场买盘、公司上市进展与转换条款。",
+      "why_us": "买方需要区分二级市场卖出与向发行方赎回两条退出路径。",
+      "log": [
+        {
+          "date": "2026-12-17",
+          "point": "按方案，每枚代币由专设实体隔离持有的一股股票支持。持有人享有股价敞口，没有投票权。公司维持非上市状态期间，持有人不能向发行方赎回，只能等待二级市场开放后寻找买方。若公司上市或被上市公司收购，能否换成对应股票代币还取决于锁定期和发行条款。",
+          "url": "https://www.payward.com/press-release/payward-launches-xpo"
+        }
+      ],
+      "last_update": "2026-12-17",
+      "watch_for": "核实首批发行时间、实际成交及上市转换条款。",
+      "next_check": "2026-12-24"
+    },
+    {
+      "id": "claude-enterprise-network-connectors",
+      "title": "Claude企业版连接内网工具的准入和迁移",
+      "tier": "A",
+      "score": 88,
+      "status": "active",
+      "first_seen": "2026-12-16",
+      "cadence_days": 6,
+      "thesis": "企业管理员可以从内网建立到Claude的连接，是否能迁移还取决于组织资格。",
+      "why_us": "企业管理员可以核对组织资格，并在安排迁移前保留现有连接。",
+      "log": [
+        {
+          "date": "2026-12-16",
+          "point": "企业可联系Anthropic客户团队开通，由基础设施团队在公司网络内运行隧道软件，无需对外开放入站端口。员工随后可在Claude中选用内网的MCP服务作为自定义连接器。原研究预览版可以继续运行，转用正式版需单独迁移，HIPAA就绪组织暂不适用。",
+          "url": "https://claude.com/changelog/mcp-tunnels-is-generally-available"
+        }
+      ],
+      "last_update": "2026-12-16",
+      "watch_for": "跟踪预览版向正式版迁移、企业采用与组织资格变更。",
+      "next_check": "2026-12-24"
+    },
+    {
+      "id": "hourly-gpu-model-hosting",
+      "title": "按小时租用显卡运行开放模型",
+      "tier": "A",
+      "score": 86,
+      "status": "active",
+      "first_seen": "2026-12-16",
+      "cadence_days": 6,
+      "thesis": "短任务的实际成本与实例存续时间、硬件配置和最低计费单位有关。",
+      "why_us": "短时试用开源模型的团队可按运行时长估算租金，并在任务结束后删除实例。",
+      "log": [
+        {
+          "date": "2026-12-16",
+          "point": "开发者可选共享或独占显卡，在美国或欧洲机房运行千问、Gemma或DeepSeek。服务每小时0.42美元起，从账户余额扣款，费用含存储和数据传出。Hostinger披露，截至11月底已有超过3400名早期客户租用过显卡，其中一半累计使用不超过六小时。",
+          "url": "https://www.hostinger.com/blog/gpu-hosting-launch/"
+        }
+      ],
+      "last_update": "2026-12-16",
+      "watch_for": "复核同模型短任务的实际账单及美欧之外的可用机房。",
+      "next_check": "2026-12-24"
+    },
+    {
+      "id": "dydx-perps-delisting-votes",
+      "title": "dYdX按批次投票下架低活跃市场",
+      "tier": "S",
+      "score": 92,
+      "status": "active",
+      "first_seen": "2026-12-16",
+      "cadence_days": 3,
+      "thesis": "通过提案的市场会进入最终结算，用户平仓与价格源退出须核对治理执行。",
+      "why_us": "两批市场分开表决，是否结算取决于各自结果。",
+      "log": [
+        {
+          "date": "2026-12-16",
+          "point": "dYdX把27个市场拆成两案表决，包含自身代币DYDX以及SUI、PEPE等美元永续合约。北京时间19日零时52分截止。获通过的一批将停止交易，未平仓合约进入最终结算，相应价格源也会停用。截稿时两案都还在投票，持仓者可按合约分别查对应提案。",
+          "url": "https://dydx-api.polkachu.com/cosmos/gov/v1/proposals/409"
+        }
+      ],
+      "last_update": "2026-12-16",
+      "watch_for": "分别核对409和410号提案结果、链上执行及各市场最终结算。",
+      "next_check": "2026-12-19"
     }
   ]
 }
